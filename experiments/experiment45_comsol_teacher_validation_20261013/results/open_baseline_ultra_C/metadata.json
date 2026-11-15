@@ -1,0 +1,12 @@
+{
+  "elements": 667003,
+  "comparison": {
+    "relative_frobenius": 0.02429954477893164,
+    "maximum_diagonal": 0.02457163501094734,
+    "maximum_important_mutual": 0.029782711353589855,
+    "maximum_all_entries": 0.029782711353589855,
+    "weakest_eigen_relative": 0.003614665506546322,
+    "pass_important": false
+  },
+  "seconds": 102.454084099998
+}

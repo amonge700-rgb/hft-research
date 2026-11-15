@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-16",
+  "repo": "kouroshHakha/circuit-fewshot-code",
+  "checkpoint_folder": "https://drive.google.com/drive/folders/1c0cskzFIPpS5qNcb9gfd5eUSfEk7f8fn",
+  "checkpoint_loaded": false,
+  "forward_probe_run": false,
+  "training_run": false,
+  "packages": {
+    "torch": true,
+    "torch_geometric": false,
+    "torch_scatter": false,
+    "pytorch_lightning": false
+  },
+  "commit": "8d210af3e2ffbe2a5b5b6566dd2d80cab1ac2039",
+  "sources": [
+    {
+      "name": "README.md",
+      "url": "https://raw.githubusercontent.com/kouroshHakha/circuit-fewshot-code/8d210af3e2ffbe2a5b5b6566dd2d80cab1ac2039/README.md",
+      "status": "downloaded_not_executed",
+      "bytes": 4358,
+      "sha256": "c89eb0eeefcd5a8cec548c9eb9729e6c4bba3f1cd92454cc85f1c62eca025ea9"
+    },
+    {
+      "name": "LICENSE",
+      "url": "https://raw.githubusercontent.com/kouroshHakha/circuit-fewshot-code/8d210af3e2ffbe2a5b5b6566dd2d80cab1ac2039/LICENSE",
+      "status": "downloaded_not_executed",
+      "bytes": 1631,
+      "sha256": "3ce8ef69cea054e2340e46b216d7de737aa8f7c8439907b7f4b35e1199fc20c8"
+    },
+    {
+      "name": "requirements.txt",
+      "url": "https://raw.githubusercontent.com/kouroshHakha/circuit-fewshot-code/8d210af3e2ffbe2a5b5b6566dd2d80cab1ac2039/requirements.txt",
+      "status": "downloaded_not_executed",
+      "bytes": 308,
+      "sha256": "49f589b23d4293129fd4240c54277e06c4932a81209143570a4516631701abdf"
+    },
+    {
+      "name": "cgl/models/gnn.py",
+      "url": "https://raw.githubusercontent.com/kouroshHakha/circuit-fewshot-code/8d210af3e2ffbe2a5b5b6566dd2d80cab1ac2039/cgl/models/gnn.py",
+      "status": "downloaded_not_executed",
+      "bytes": 24524,
+      "sha256": "e3b634839c48a6bc69454d85bfd2ab9e2151af21dc5b2a915e78113e94d8a4f5"
+    },
+    {
+      "name": "cgl/models/base.py",
+      "url": "https://raw.githubusercontent.com/kouroshHakha/circuit-fewshot-code/8d210af3e2ffbe2a5b5b6566dd2d80cab1ac2039/cgl/models/base.py",
+      "status": "downloaded_not_executed",
+      "bytes": 7485,
+      "sha256": "46983308b6ac94f355f7802d4e483dba1542710749d0e078277e18116de3a3c3"
+    },
+    {
+      "name": "cgl/data/graph_data.py",
+      "url": "https://raw.githubusercontent.com/kouroshHakha/circuit-fewshot-code/8d210af3e2ffbe2a5b5b6566dd2d80cab1ac2039/cgl/data/graph_data.py",
+      "status": "downloaded_not_executed",
+      "bytes": 27843,
+      "sha256": "82589b17a80cf965017b5d54aa158fbabc259219994f5c9960f21fbec06ef860"
+    },
+    {
+      "name": "cgl/utils/torch.py",
+      "url": "https://raw.githubusercontent.com/kouroshHakha/circuit-fewshot-code/8d210af3e2ffbe2a5b5b6566dd2d80cab1ac2039/cgl/utils/torch.py",
+      "status": "downloaded_not_executed",
+      "bytes": 1414,
+      "sha256": "c8f826e9f72765f0d28adcbf0e907cfb6660cc9783ce5290b177ff41a2253a27"
+    },
+    {
+      "name": "configs/opamp/dc/deep_gen_net/15-layer/config.py",
+      "url": "https://raw.githubusercontent.com/kouroshHakha/circuit-fewshot-code/8d210af3e2ffbe2a5b5b6566dd2d80cab1ac2039/configs/opamp/dc/deep_gen_net/15-layer/config.py",
+      "status": "downloaded_not_executed",
+      "bytes": 1753,
+      "sha256": "d40387a8b20e23ab99a15d720a390fd8cb088515e4cd706207238f2a14048ef0"
+    }
+  ],
+  "folder_access": {
+    "status": "html_only_not_weights",
+    "sha256": "a23c0d0100a34b815f471d78f0960731ab8bd50ef88c9739dd044782c7693696"
+  },
+  "status": "awaiting_checkpoint_and_semantic_input_adapter"
+}

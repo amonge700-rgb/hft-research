@@ -1,0 +1,145 @@
+{
+  "bindings": [
+    {
+      "turn": "P1",
+      "domains": [
+        3
+      ],
+      "boundaries": [
+        9,
+        10,
+        11,
+        21
+      ],
+      "position_mm": [
+        11.0,
+        -2.2249999999999996
+      ]
+    },
+    {
+      "turn": "P2",
+      "domains": [
+        4
+      ],
+      "boundaries": [
+        12,
+        13,
+        14,
+        22
+      ],
+      "position_mm": [
+        11.0,
+        -1.075
+      ]
+    },
+    {
+      "turn": "P3",
+      "domains": [
+        5
+      ],
+      "boundaries": [
+        15,
+        16,
+        17,
+        23
+      ],
+      "position_mm": [
+        11.0,
+        0.07499999999999996
+      ]
+    },
+    {
+      "turn": "P4",
+      "domains": [
+        6
+      ],
+      "boundaries": [
+        18,
+        19,
+        20,
+        24
+      ],
+      "position_mm": [
+        11.0,
+        1.2249999999999999
+      ]
+    },
+    {
+      "turn": "S1",
+      "domains": [
+        7
+      ],
+      "boundaries": [
+        25,
+        26,
+        27,
+        37
+      ],
+      "position_mm": [
+        12.5,
+        -2.2249999999999996
+      ]
+    },
+    {
+      "turn": "S2",
+      "domains": [
+        8
+      ],
+      "boundaries": [
+        28,
+        29,
+        30,
+        38
+      ],
+      "position_mm": [
+        12.5,
+        -1.075
+      ]
+    },
+    {
+      "turn": "S3",
+      "domains": [
+        9
+      ],
+      "boundaries": [
+        31,
+        32,
+        33,
+        39
+      ],
+      "position_mm": [
+        12.5,
+        0.07499999999999996
+      ]
+    },
+    {
+      "turn": "S4",
+      "domains": [
+        10
+      ],
+      "boundaries": [
+        34,
+        35,
+        36,
+        40
+      ],
+      "position_mm": [
+        12.5,
+        1.2249999999999999
+      ]
+    }
+  ],
+  "ground_boundaries": [
+    3,
+    4,
+    6,
+    8,
+    41
+  ],
+  "outer_right": [
+    41
+  ],
+  "domain_scale": 1,
+  "outer_ground": true,
+  "uniform_dielectric_epsilon": 3.5
+}

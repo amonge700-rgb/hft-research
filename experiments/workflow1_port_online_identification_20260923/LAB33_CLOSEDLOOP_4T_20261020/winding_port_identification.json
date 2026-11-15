@@ -1,0 +1,29 @@
+{
+  "source": "last_cycle_100k.csv",
+  "voltage_definition": "winding primary = bridge Vpinv - (0.02+jw*35e-6)*primary current; secondary = Vsinv",
+  "Lext_H": 3.5e-05,
+  "Rext_Ohm": 0.02,
+  "frequency_Hz": 100000.00000005178,
+  "rank": 4,
+  "scaled_condition": 1.6799649459849602,
+  "magnetic_amplitude": 0.9987714294189263,
+  "three_capacitances_pF": [
+    6.434100157271126,
+    10.624116282643735,
+    1.410240010744761
+  ],
+  "internal_100k_reference_pF": [
+    21.3045814394,
+    15.2814479241,
+    39.7971431564
+  ],
+  "relative_error_to_internal_reference": [
+    0.6979945287555798,
+    0.3047703113336074,
+    0.9645642903260012
+  ],
+  "fit_total_current_error": 0.005310500558388331,
+  "heldout_total_current_error": 0.6545486620505373,
+  "full_matrix_two_return_grounded_h1_20_error": 0.01729479863655386,
+  "limitation": "Fixed 100-kHz R/L extrapolated over harmonics; backward-Euler 5-ns waveform, no hardware truth."
+}

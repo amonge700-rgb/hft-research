@@ -1,0 +1,11 @@
+{
+  "source_C": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\hft-worktrees\\experiments\\experiments\\experiment45_comsol_teacher_validation_20261013\\results\\open_baseline_dense2p5\\C.csv",
+  "source_L": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\hft-worktrees\\experiments\\experiments\\experiment45_comsol_teacher_validation_20261013\\results\\open_baseline_fine\\L.csv",
+  "source_C_sha256": "70f9cf6b5ec386663cb517d44686c89442fda900bc40ea3ed95af78fd5119547",
+  "source_L_sha256": "426771b496792cb128fd859ff607395932e41f9e14adced0a54610e368f5bc31",
+  "Cnode_min_eigen_F": -2.3003603165522124e-27,
+  "Cnode_positive_offdiagonals": 8,
+  "Cnode_max_positive_offdiag_F": 1.7086792732036292e-12,
+  "L_min_eigen_H": 1.3040863387663629e-08,
+  "energy_check": "passed"
+}

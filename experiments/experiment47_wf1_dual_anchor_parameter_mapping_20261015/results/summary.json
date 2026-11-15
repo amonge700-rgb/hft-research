@@ -1,0 +1,31 @@
+{
+  "experiment": "EXP-047",
+  "teacher_count": 7,
+  "profile_count": 3,
+  "max_energy_relative_error": 2.1270895083188893e-16,
+  "baseline_Cx_pF": 8.936664397808748,
+  "baseline_Cps_pF": {
+    "both_shorted": 8.936664397808748,
+    "linear_same": 2.85368151729754,
+    "linear_reverse": 1.6146502409853045
+  },
+  "ratios": {
+    "both_shorted": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "linear_same": {
+      "min": 0.3160636077215686,
+      "median": 0.3193228916593597,
+      "max": 0.32177476976248154
+    },
+    "linear_reverse": {
+      "min": 0.17937378468612375,
+      "median": 0.18067705903571957,
+      "max": 0.1821090637674745
+    }
+  },
+  "same_target_unconditionally": false,
+  "scope": "Static Maxwell C projection with assumed turn potentials; no PWM or hardware inference"
+}

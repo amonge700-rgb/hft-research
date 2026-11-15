@@ -1,0 +1,111 @@
+{
+  "gate": {
+    "band_harmonics": [
+      11,
+      20
+    ],
+    "last_adjacent_pairs": 3,
+    "voltage_limit_pct": 1.0,
+    "current_limit_pct": 2.0
+  },
+  "conditions": {
+    "H0": {
+      "file": "D:\\高频变压器\\LAB68B_STEADY_GATE_20261112\\H0_160us.csv",
+      "last_three_pairs": [
+        {
+          "later_cycle": 14,
+          "voltage_pct": 0.0006483018137206693,
+          "current_pct": 0.04041015751028091
+        },
+        {
+          "later_cycle": 15,
+          "voltage_pct": 2.9156426258401527,
+          "current_pct": 5.910411912795401
+        },
+        {
+          "later_cycle": 16,
+          "voltage_pct": 0.8909733257216554,
+          "current_pct": 3.9843459779405523
+        }
+      ],
+      "gate_pass": false,
+      "all_pairs": [
+        {
+          "later_cycle": 2,
+          "voltage_pct": 66.97401716025419,
+          "current_pct": 402.318778983624
+        },
+        {
+          "later_cycle": 3,
+          "voltage_pct": 27.98807780654323,
+          "current_pct": 47.77776050499557
+        },
+        {
+          "later_cycle": 4,
+          "voltage_pct": 4.143067904286099,
+          "current_pct": 14.104516824984376
+        },
+        {
+          "later_cycle": 5,
+          "voltage_pct": 6.245215452138989,
+          "current_pct": 14.890960939383403
+        },
+        {
+          "later_cycle": 6,
+          "voltage_pct": 3.3793702946899846,
+          "current_pct": 11.424760994510748
+        },
+        {
+          "later_cycle": 7,
+          "voltage_pct": 5.859056812769726,
+          "current_pct": 12.584025794860551
+        },
+        {
+          "later_cycle": 8,
+          "voltage_pct": 1.931174771168758,
+          "current_pct": 7.921163021004746
+        },
+        {
+          "later_cycle": 9,
+          "voltage_pct": 2.9500153461984353,
+          "current_pct": 5.59491231116377
+        },
+        {
+          "later_cycle": 10,
+          "voltage_pct": 0.8253830390494588,
+          "current_pct": 3.5512323369489573
+        },
+        {
+          "later_cycle": 11,
+          "voltage_pct": 0.1255345340380862,
+          "current_pct": 0.5867890056970482
+        },
+        {
+          "later_cycle": 12,
+          "voltage_pct": 0.02039319471090864,
+          "current_pct": 0.10712702636517256
+        },
+        {
+          "later_cycle": 13,
+          "voltage_pct": 0.0032639709269086034,
+          "current_pct": 0.044948267673801445
+        },
+        {
+          "later_cycle": 14,
+          "voltage_pct": 0.0006483018137206693,
+          "current_pct": 0.04041015751028091
+        },
+        {
+          "later_cycle": 15,
+          "voltage_pct": 2.9156426258401527,
+          "current_pct": 5.910411912795401
+        },
+        {
+          "later_cycle": 16,
+          "voltage_pct": 0.8909733257216554,
+          "current_pct": 3.9843459779405523
+        }
+      ]
+    }
+  }
+}

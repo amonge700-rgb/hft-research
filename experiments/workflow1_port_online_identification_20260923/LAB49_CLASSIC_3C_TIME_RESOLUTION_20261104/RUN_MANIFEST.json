@@ -1,0 +1,53 @@
+{
+  "experiment": "LAB49_CLASSIC_3C_TIME_RESOLUTION_20261104",
+  "date": "2026-11-04",
+  "git_branch": "work/experiments",
+  "git_head_at_audit": "7c7b19442bd811e795a197d05abbca8a34e56c71",
+  "worktree_was_dirty_before_run": true,
+  "destructive_git_operations": false,
+  "formal_commands": [
+    "run_resolution_convergence.py --noise-trials 100 --noise-bandwidth-hz 20000000 --noise-rms-a 0.00025",
+    "score_results.py",
+    "plot_results.py"
+  ],
+  "random_seeds": {"start": 0, "stop_inclusive": 99, "count": 100},
+  "noise": {
+    "reference_dt_s": 1e-9,
+    "bandwidth_Hz": 20000000,
+    "rms_per_current_channel_A": 0.00025,
+    "construction": "shared continuous-time proxy on 1 ns grid, ideal low-pass, then sampled at 5 ns and 2 ns"
+  },
+  "solver": {
+    "simscape_local_solver": "NE_BACKWARD_EULER_ADVANCER",
+    "outer_solver": "ode15s",
+    "relative_tolerance": 0.001,
+    "local_steps_s": [5e-9, 2e-9],
+    "simulation_stop_s": 8e-5
+  },
+  "physics": {
+    "Fsw_Hz": 100000,
+    "turn_ratio_primary_over_secondary": 1,
+    "leakage_L_H": 0.000035,
+    "leakage_R_Ohm": 0.02,
+    "leakage_parallel_G_S": 1e-9,
+    "variant": "three_c"
+  },
+  "input_sha256": {
+    "ports_5ns.csv": "8A8EF0CD776C2AF014E0BD428227D3422DBB18FD9819C68E7E413A8CBA9AB83D",
+    "ports_2ns.csv": "196B11929966C4B0E3308922BCAEE096F9099C7C78AB4B3243CDA93D2D9D60A6",
+    "background_5ns.json": "7E909D8BC6D3D406205B27B952BA99F57DD9D10971D4DD12E77FB5EDC412EA13",
+    "background_2ns.json": "E819317BD27A1D80C8F5DDB831DE31D90924FFE0E496A0E422851BB9B01D2674",
+    "run_closedloop_source.m": "60C332FF9E3580B75013E4238E7F840E44212AE9BAA48A7793A75892F33D75AB"
+  },
+  "runtime": {
+    "python": "3.11.15 conda-forge, 64-bit",
+    "numpy": "2.4.4",
+    "matplotlib": "3.11.0",
+    "platform": "Windows-10-10.0.26200-SP0"
+  },
+  "truth_isolation": {
+    "estimator_reads_truth": false,
+    "truth_only_in": "scripts/score_results.py"
+  }
+}
+

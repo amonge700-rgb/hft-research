@@ -1,0 +1,63 @@
+{
+  "experiment": "EXP-050",
+  "trials": 140,
+  "noise_after_64_period_mean_A": 0.00025,
+  "true_gains": [
+    1.001,
+    0.999
+  ],
+  "joint_p95_error_pct": {
+    "Cp": 20.923092497445023,
+    "Cs": 33.27276651189074,
+    "Cps": 24.31183013909842
+  },
+  "naive_p95_error_pct": {
+    "Cp": 1130.7862764451113,
+    "Cs": 3324.6190695281794,
+    "Cps": 484.5261295924941
+  },
+  "by_device_joint_p95_error_pct": {
+    "open_baseline": {
+      "Cp": 16.010219349034553,
+      "Cs": 29.55369221424034,
+      "Cps": 21.706407551804617
+    },
+    "P2_z_minus": {
+      "Cp": 16.595815604314154,
+      "Cs": 34.80465278269289,
+      "Cps": 25.786222160881383
+    },
+    "P2_z_plus": {
+      "Cp": 24.973133505680707,
+      "Cs": 28.184094445770477,
+      "Cps": 19.925684515186223
+    },
+    "S2_r_minus": {
+      "Cp": 16.591395049108606,
+      "Cs": 33.99822377231638,
+      "Cps": 24.440147872897413
+    },
+    "S2_r_plus": {
+      "Cp": 19.224113449053004,
+      "Cs": 23.14683398355689,
+      "Cps": 20.522541986628323
+    },
+    "reference_gap_minus": {
+      "Cp": 16.780505624771404,
+      "Cs": 39.968002332661385,
+      "Cps": 28.29659663361399
+    },
+    "reference_gap_plus": {
+      "Cp": 16.466036425800695,
+      "Cs": 32.230625893199935,
+      "Cps": 20.94296401311209
+    }
+  },
+  "gain_max_absolute_error": [
+    2.743329449161891e-06,
+    2.6675062778647174e-06
+  ],
+  "heldout_cap_current_error_p95_pct": 13.226102182613532,
+  "three_cap_passed": false,
+  "scope": "2 V linear circuit teacher; exact magnetics/timing/sensor; fixed gain and Gaussian current noise only"
+}

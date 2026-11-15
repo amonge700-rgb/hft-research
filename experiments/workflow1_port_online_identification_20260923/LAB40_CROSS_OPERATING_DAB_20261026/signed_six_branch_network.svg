@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" role="img" aria-label="Six-branch signed equivalent of the fitted modal capacitance matrix">
+  <style>
+    text { font-family: Arial, 'Microsoft YaHei', sans-serif; fill: #18212c; }
+    .title { font-size: 24px; font-weight: bold; }
+    .sub { font-size: 15px; fill: #526274; }
+    .node { fill: white; stroke: #18212c; stroke-width: 3; }
+    .edge { fill: none; stroke: #247289; stroke-width: 3.5; }
+    .negative { fill: none; stroke: #b33a40; stroke-width: 3.5; stroke-dasharray: 9 6; }
+    .value { font-size: 19px; font-weight: bold; paint-order: stroke; stroke: white; stroke-width: 7px; stroke-linejoin: round; }
+    .negtext { fill: #b33a40; }
+    .note { font-size: 16px; }
+  </style>
+  <rect x="0" y="0" width="1000" height="660" fill="white"/>
+  <text x="500" y="44" text-anchor="middle" class="title">四端六支路带符号等效（拟合结果，单位 pF）</text>
+  <text x="500" y="72" text-anchor="middle" class="sub">由六个模态矩阵系数换算；不是六只已验证的实物电容</text>
+
+  <!-- Four terminal nodes and all six possible pairwise branches. -->
+  <path class="edge" d="M 165 155 L 835 155"/>
+  <path class="edge" d="M 165 465 L 835 465"/>
+  <path class="edge" d="M 165 155 L 835 465"/>
+  <path class="edge" d="M 165 465 L 835 155"/>
+  <path class="negative" d="M 145 175 L 90 175 L 90 445 L 145 445"/>
+  <path class="negative" d="M 855 175 L 910 175 L 910 445 L 855 445"/>
+
+  <rect x="411" y="132" width="178" height="35" rx="6" fill="white"/>
+  <text x="500" y="157" text-anchor="middle" class="value">+47.332</text>
+  <rect x="411" y="453" width="178" height="35" rx="6" fill="white"/>
+  <text x="500" y="478" text-anchor="middle" class="value">+45.722</text>
+  <rect x="300" y="238" width="124" height="34" rx="6" fill="white"/>
+  <text x="362" y="263" text-anchor="middle" class="value">+19.909</text>
+  <rect x="300" y="347" width="124" height="34" rx="6" fill="white"/>
+  <text x="362" y="372" text-anchor="middle" class="value">+19.670</text>
+  <rect x="13" y="293" width="115" height="35" rx="6" fill="white"/>
+  <text x="70" y="318" text-anchor="middle" class="value negtext">−16.512</text>
+  <rect x="872" y="293" width="115" height="35" rx="6" fill="white"/>
+  <text x="930" y="318" text-anchor="middle" class="value negtext">−15.720</text>
+
+  <circle cx="155" cy="155" r="11" class="node"/>
+  <circle cx="155" cy="465" r="11" class="node"/>
+  <circle cx="845" cy="155" r="11" class="node"/>
+  <circle cx="845" cy="465" r="11" class="node"/>
+  <text x="155" y="117" text-anchor="middle" font-size="22">p+</text>
+  <text x="155" y="513" text-anchor="middle" font-size="22">p−</text>
+  <text x="845" y="117" text-anchor="middle" font-size="22">s+</text>
+  <text x="845" y="513" text-anchor="middle" font-size="22">s−</text>
+
+  <line x1="92" y1="569" x2="150" y2="569" class="edge"/>
+  <text x="168" y="575" class="note">正值的等效支路</text>
+  <line x1="520" y1="569" x2="578" y2="569" class="negative"/>
+  <text x="596" y="575" class="note">负值：不能解释为被动实物电容</text>
+  <text x="500" y="624" text-anchor="middle" class="sub">完整预测器还需已知的磁网络与对地背景；本图仅展开六坐标互容项。</text>
+</svg>

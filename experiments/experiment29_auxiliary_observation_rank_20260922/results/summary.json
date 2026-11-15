@@ -1,0 +1,63 @@
+{
+  "experiment": "EXP-029",
+  "scope": "simulation-only local Fisher audit of ideal auxiliary observations",
+  "graphs": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "frequencies_hz": [
+    20000.0,
+    60000.0,
+    100000.0,
+    140000.0,
+    180000.0,
+    220000.0,
+    420000.0,
+    820000.0,
+    1620000.0,
+    2420000.0,
+    4820000.0,
+    8020000.0,
+    10020000.0
+  ],
+  "relative_noise_std_per_normalized_complex_channel": 0.003,
+  "baseline": {
+    "ww_conditional_lambda_min": 5.608429370544018e-05,
+    "ww_conditional_effective_rank": 3,
+    "ww_practical_rank_at_10pct_std": 0,
+    "ww_weakest_crlb_std": 133.53016096000854,
+    "ww_max_abs_correlation": 0.9991803121824007
+  },
+  "best_by_class": {
+    "derived_two_port": {
+      "design": "base_plus_asymmetric",
+      "ww_conditional_lambda_min": 8.254250238745451e-05,
+      "gain_vs_base": 1.4717579010796722,
+      "ww_conditional_effective_rank": 3,
+      "ww_practical_rank_at_10pct_std": 0,
+      "ww_weakest_crlb_std": 110.06802771510829,
+      "ww_max_abs_correlation": 0.9993544275241716
+    },
+    "passive_tap": {
+      "design": "base_plus_tap_P3",
+      "ww_conditional_lambda_min": 0.009317699189025036,
+      "gain_vs_base": 166.1374080587061,
+      "ww_conditional_effective_rank": 3,
+      "ww_practical_rank_at_10pct_std": 0,
+      "ww_weakest_crlb_std": 10.359663695146313,
+      "ww_max_abs_correlation": 0.9704604811226296
+    },
+    "third_port": {
+      "design": "third_P3",
+      "ww_conditional_lambda_min": 0.007421535427594485,
+      "gain_vs_base": 132.3282319747676,
+      "ww_conditional_effective_rank": 3,
+      "ww_practical_rank_at_10pct_std": 0,
+      "ww_weakest_crlb_std": 11.607885552089932,
+      "ww_max_abs_correlation": 0.9568825289469793
+    }
+  },
+  "interpretation_boundary": "Tap and third-port channels are ideal, non-loading observations with equal normalized noise. Common-mode and asymmetric-drive channels are derived from the already complete two-port admittance matrix."
+}

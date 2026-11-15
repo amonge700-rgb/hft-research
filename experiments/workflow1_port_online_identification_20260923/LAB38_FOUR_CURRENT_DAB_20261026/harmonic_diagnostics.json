@@ -1,0 +1,103 @@
+{
+  "source_sha256": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+  "method": "Last 10 us of saved 80 us run, h1–40; exact LAB38 BE symbol and model matrices. No new simulation or frequency selection.",
+  "denominator": "Norm of full-56-turn predicted capacitive increment (full minus zero-C magnetic) in each harmonic/band.",
+  "bands": [
+    {
+      "band_MHz": "0.1–0.5",
+      "harmonics": [
+        1,
+        5
+      ],
+      "teacher_cap_increment_norm_A": 0.004503859880833623,
+      "teacher_cap_to_observed_current": 0.0034623838053849023,
+      "full_replay_over_cap": 0.6829255836469426,
+      "reduction_over_cap": 0.001948415046137283,
+      "reference_observation_over_cap": 0.6829915998279503,
+      "fitted_observation_over_cap": 0.6716430679672557,
+      "scaled_design_rank": 6,
+      "scaled_design_min_singular": 0.002539511996817857,
+      "scaled_design_condition": 649.1950566927687,
+      "design_column_norm_A_per_pF": [
+        0.00035034081982834896,
+        0.00029392060857148377,
+        9.239271600838288e-06,
+        0.0004573051652682604,
+        0.00024807271776321535,
+        0.0002082435841771453
+      ]
+    },
+    {
+      "band_MHz": "0.6–1.0",
+      "harmonics": [
+        6,
+        10
+      ],
+      "teacher_cap_increment_norm_A": 0.004197679573022785,
+      "teacher_cap_to_observed_current": 0.076349073369127,
+      "full_replay_over_cap": 0.17779117195682362,
+      "reduction_over_cap": 0.010804834584168707,
+      "reference_observation_over_cap": 0.17906255539258015,
+      "fitted_observation_over_cap": 0.15326170561297423,
+      "scaled_design_rank": 6,
+      "scaled_design_min_singular": 0.004048193328819496,
+      "scaled_design_condition": 369.0818389212334,
+      "design_column_norm_A_per_pF": [
+        0.000283981729985292,
+        0.00023996957823023144,
+        1.191104730988776e-05,
+        0.0003717943268010345,
+        0.0002015106884975495,
+        0.00017051816716712138
+      ]
+    },
+    {
+      "band_MHz": "1.1–2.0",
+      "harmonics": [
+        11,
+        20
+      ],
+      "teacher_cap_increment_norm_A": 0.008913967161384788,
+      "teacher_cap_to_observed_current": 0.22518668740985295,
+      "full_replay_over_cap": 0.06144273027414108,
+      "reduction_over_cap": 0.06681876307614584,
+      "reference_observation_over_cap": 0.09433180396367537,
+      "fitted_observation_over_cap": 0.06316088536873109,
+      "scaled_design_rank": 6,
+      "scaled_design_min_singular": 0.026643959132877815,
+      "scaled_design_condition": 51.01324718981466,
+      "design_column_norm_A_per_pF": [
+        0.00043961654799482,
+        0.000379348419040212,
+        3.19582791623141e-05,
+        0.0005806616332247121,
+        0.00031412420767822676,
+        0.0002720207248137298
+      ]
+    },
+    {
+      "band_MHz": "2.1–4.0",
+      "harmonics": [
+        21,
+        40
+      ],
+      "teacher_cap_increment_norm_A": 0.0229599451167989,
+      "teacher_cap_to_observed_current": 1.0589423161012976,
+      "full_replay_over_cap": 0.017190079497412216,
+      "reduction_over_cap": 0.250829027841008,
+      "reference_observation_over_cap": 0.2533052921405321,
+      "fitted_observation_over_cap": 0.2204213624585763,
+      "scaled_design_rank": 6,
+      "scaled_design_min_singular": 0.5550835166821896,
+      "scaled_design_condition": 2.403449940566558,
+      "design_column_norm_A_per_pF": [
+        0.0006824994347654393,
+        0.0005360225492419097,
+        6.213182909765989e-05,
+        0.0008678281233924951,
+        0.0004905338597911603,
+        0.00038907687546542685
+      ]
+    }
+  ]
+}

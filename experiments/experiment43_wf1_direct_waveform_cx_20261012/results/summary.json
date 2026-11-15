@@ -1,0 +1,138 @@
+{
+  "experiment": "EXP-043",
+  "n_test": 192,
+  "replay_truth_max_difference_pF": 1.7763568394002505e-15,
+  "training": {
+    "best_epoch": 118,
+    "validation_mse": 0.002805309370160103,
+    "trained_epochs": 159,
+    "parameters": 6657,
+    "train_n": 256,
+    "validation_n": 64
+  },
+  "matched_pass": false,
+  "robust_improvement": false,
+  "metrics": [
+    {
+      "scenario": "matched",
+      "skew_ns": "20/30",
+      "method": "physics",
+      "n": 32,
+      "median": 0.007398487995525107,
+      "p95": 0.02219942302892624,
+      "maximum": 0.025972430890452588,
+      "big_error": 0
+    },
+    {
+      "scenario": "matched",
+      "skew_ns": "20/30",
+      "method": "direct",
+      "n": 32,
+      "median": 0.04334725376837504,
+      "p95": 0.10937223375783409,
+      "maximum": 0.1263645627340941,
+      "big_error": 3
+    },
+    {
+      "scenario": "matched",
+      "skew_ns": "0/0",
+      "method": "physics",
+      "n": 32,
+      "median": 0.01142046978704966,
+      "p95": 0.04336441754038542,
+      "maximum": 0.0546189049611281,
+      "big_error": 0
+    },
+    {
+      "scenario": "matched",
+      "skew_ns": "0/0",
+      "method": "direct",
+      "n": 32,
+      "median": 0.03849959397177656,
+      "p95": 0.1322896523165173,
+      "maximum": 0.18144969423303023,
+      "big_error": 5
+    },
+    {
+      "scenario": "redistribution",
+      "skew_ns": "20/30",
+      "method": "physics",
+      "n": 32,
+      "median": 0.017201868471093024,
+      "p95": 0.05398951729659716,
+      "maximum": 0.057857488386388864,
+      "big_error": 0
+    },
+    {
+      "scenario": "redistribution",
+      "skew_ns": "20/30",
+      "method": "direct",
+      "n": 32,
+      "median": 0.04451163838848883,
+      "p95": 0.1363182855304621,
+      "maximum": 0.1547201655955245,
+      "big_error": 6
+    },
+    {
+      "scenario": "redistribution",
+      "skew_ns": "0/0",
+      "method": "physics",
+      "n": 32,
+      "median": 0.08885885340305115,
+      "p95": 0.26933139781737087,
+      "maximum": 0.3655619726572964,
+      "big_error": 13
+    },
+    {
+      "scenario": "redistribution",
+      "skew_ns": "0/0",
+      "method": "direct",
+      "n": 32,
+      "median": 0.08733333768299806,
+      "p95": 0.22779636560138364,
+      "maximum": 0.3252927908700972,
+      "big_error": 14
+    },
+    {
+      "scenario": "sensor_35MHz_1ns",
+      "skew_ns": "20/30",
+      "method": "physics",
+      "n": 32,
+      "median": 0.02896004515922926,
+      "p95": 0.040113867802872384,
+      "maximum": 0.042491695512564855,
+      "big_error": 0
+    },
+    {
+      "scenario": "sensor_35MHz_1ns",
+      "skew_ns": "20/30",
+      "method": "direct",
+      "n": 32,
+      "median": 0.07650944426349404,
+      "p95": 0.16331419187018023,
+      "maximum": 0.21742572358219522,
+      "big_error": 8
+    },
+    {
+      "scenario": "sensor_35MHz_1ns",
+      "skew_ns": "0/0",
+      "method": "physics",
+      "n": 32,
+      "median": 0.05090469025882814,
+      "p95": 0.07765968329844579,
+      "maximum": 0.091723400962418,
+      "big_error": 0
+    },
+    {
+      "scenario": "sensor_35MHz_1ns",
+      "skew_ns": "0/0",
+      "method": "direct",
+      "n": 32,
+      "median": 0.06766421080618965,
+      "p95": 0.17340699667778664,
+      "maximum": 0.2224218719079616,
+      "big_error": 9
+    }
+  ],
+  "scope": "same COMSOL 4+4 matrix teacher; no measured PWM or independent Cx reference"
+}

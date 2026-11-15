@@ -1,0 +1,8 @@
+错误使用 bdclose
+输入参数太多。
+
+出错 run_conditions (第 64 行)
+    bdclose('all',0);
+
+出错 run (第 91 行)
+evalin('caller', strcat(script, ';'));

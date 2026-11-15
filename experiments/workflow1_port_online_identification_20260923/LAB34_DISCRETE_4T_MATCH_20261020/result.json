@@ -1,0 +1,66 @@
+{
+  "source": "LAB33 80-us closed-loop nonideal DAB with full COMSOL 56-turn R/L/C",
+  "dt_s": 4.999999999999105e-09,
+  "frequency_Hz": 100000.0000000179,
+  "training_harmonics": [
+    1,
+    20
+  ],
+  "heldout_harmonics": [
+    21,
+    40
+  ],
+  "bands": {
+    "h1_5": {
+      "current_spectrum_norm_A": 0.9203327063004153,
+      "full_continuous_error": 0.00392426163486435,
+      "full_be_error": 0.0023631863870389423,
+      "three_c_be_error": 0.0023107480408732675,
+      "passive_three_c_be_error": 0.002301618336315046
+    },
+    "h6_20": {
+      "current_spectrum_norm_A": 0.050498954881238844,
+      "full_continuous_error": 0.023374707200996638,
+      "full_be_error": 0.012961871378361422,
+      "three_c_be_error": 0.022075773033323497,
+      "passive_three_c_be_error": 0.022535275006203004
+    },
+    "h1_20": {
+      "current_spectrum_norm_A": 0.9217171120958664,
+      "full_continuous_error": 0.0041223381004442785,
+      "full_be_error": 0.0024641844219877203,
+      "three_c_be_error": 0.0026050688693176937,
+      "passive_three_c_be_error": 0.002608818204685777
+    },
+    "h21_40": {
+      "current_spectrum_norm_A": 0.01781937357004251,
+      "full_continuous_error": 0.28523452603558186,
+      "full_be_error": 0.01565270459508209,
+      "three_c_be_error": 0.7049167393103878,
+      "passive_three_c_be_error": 0.679870646057995
+    }
+  },
+  "unconstrained_beta_alpha_Cp_Cs_Cps_pF": [
+    0.9995671980162757,
+    9.069429421213012,
+    7.405853349675935,
+    -1.6448156015851856
+  ],
+  "passive_beta_alpha_Cp_Cs_Cps_pF": [
+    0.9995755410429056,
+    8.942053344265368,
+    7.448219615238265,
+    0.0
+  ],
+  "three_c_rank": 4,
+  "three_c_scaled_condition": 1.7695270509970173,
+  "conditional_100k_four_terminal_projection_Cp_Cs_Cps_pF": [
+    9.361342951453477,
+    7.855522971658232,
+    44.68969577728573
+  ],
+  "three_c_full_matrix_relative_residual": 0.7416738195555701,
+  "forward_match_pass": true,
+  "three_c_match_pass": false,
+  "limits": "One already-run numerical DAB condition; 100-kHz conditional reference, not hardware truth; no new excitation."
+}

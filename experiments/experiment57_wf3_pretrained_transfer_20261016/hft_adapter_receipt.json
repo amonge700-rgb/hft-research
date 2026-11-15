@@ -1,0 +1,79 @@
+{
+  "status": "healthy_HFT_DAB_input_and_adapter_gradient_probe_passed",
+  "training_run": false,
+  "physical_estimator_built": false,
+  "transfer_accuracy_evaluated": false,
+  "adapter_initialized_not_trained": true,
+  "inputs": {
+    "teacher": "healthy open_baseline only",
+    "teacher_manifest_sha256": "3b503d355ef716c35ec40d88cc519de6b23f11ed9a5255ed3f4423076727a07d",
+    "replay_loader_sha256": "b6bed1ae3a58cc5bedb55b380003d35bcf076bd29df325630ad37bcf715ae9e9",
+    "dab_window": {
+      "window_start_s": 5.719706701808319e-05,
+      "window_end_s": 7.148278081994786e-05,
+      "frequency_Hz": 70000.00237086319,
+      "adjacent_cycle_rms_mismatch": 0.0035166933213668468,
+      "positive_edge_count": 25,
+      "sample_count": 8192,
+      "voltage_peak_V": [
+        380.6286254636476,
+        300.60515237908464
+      ]
+    },
+    "harmonics": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "maximum_frequency_Hz": 1120000.037933811,
+    "wave_channels": [
+      "Vp",
+      "Vs",
+      "Ip",
+      "Is"
+    ],
+    "current_origin": "healthy full COMSOL-matrix network response to saved DAB voltages, not sensor measurements",
+    "normalization": {
+      "voltage_V": 500,
+      "current_A": 50,
+      "radius_mm": 20,
+      "axial_mm": 5,
+      "inductance_H": 1e-06,
+      "capacitance_F": 1e-11
+    },
+    "not_used": [
+      "perturbed C/L as encoder input",
+      "fault labels",
+      "internal true states",
+      "GB-scale source dataset"
+    ]
+  },
+  "output_shape": [
+    1,
+    8,
+    400
+  ],
+  "adapter_gradient_norms": {
+    "node_adapter.weight": 468.5816345214844,
+    "node_adapter.bias": 644.5958862304688,
+    "wave_adapter.weight": 5617.1962890625,
+    "edge_adapter.weight": 156.3029022216797,
+    "edge_adapter.bias": 218.81578063964844
+  },
+  "backbone_unchanged": true,
+  "trainable_adapter_parameters": 1614,
+  "scope": "input plumbing and differentiability only; no fault detection, localization or sample-efficiency claim"
+}

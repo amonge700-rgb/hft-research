@@ -1,0 +1,25 @@
+{
+  "input": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\last_cycle_100k.csv",
+  "input_sha256": "4a17aa7c5dcadf6a88b717b55734d1cf3e050a88d433f2584404ad6fe63a58ca",
+  "frequency_Hz": 100000.00000005178,
+  "samples": 2000,
+  "fit_harmonics": [
+    1,
+    20
+  ],
+  "heldout_harmonics": [
+    21,
+    40
+  ],
+  "rank": 4,
+  "scaled_condition": 1.7639559055064002,
+  "magnetic_amplitude": 0.7264403244524288,
+  "three_capacitances_pF": [
+    4.635427916153701,
+    11.5410704406578,
+    -0.44836032096394796
+  ],
+  "fit_total_current_error": 0.0019330745417465841,
+  "heldout_total_current_error": 0.4917668652763605,
+  "warning": "One-cycle FFT assumes near-periodic data; current gain must be calibrated for absolute pF."
+}

@@ -1,0 +1,191 @@
+{
+  "source": "LAB33 unchanged 56-turn COMSOL R/L/C + nonideal DAB closed loop; 70-80 us cycle",
+  "input_sha256": {
+    "closedloop_80us_5ns_ports_nodes.csv": "ad4c150a49bfef49f5fb4e18597f29e2b152d1d672c71c863b6bfeffae04407d",
+    "closedloop_80us_5ns_ports_nodes_vterm.csv": "d5b632d74227b16633175c1fa5015decbe6ee875dd24eeb2756b2a1bfcface95"
+  },
+  "dt_s": 4.999999999999105e-09,
+  "frequency_Hz": 100000.0000000179,
+  "selected_harmonics_1based": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19
+  ],
+  "fisher_conditional_eigenvalues_selected": [
+    0.5562472683532038,
+    0.9648931694585261,
+    1.3039448674060699
+  ],
+  "fisher_conditional_eigenvalues_full20": [
+    0.5562472781902068,
+    0.9648931818119183,
+    1.3039448760217147
+  ],
+  "coefficients_alpha_Cp_Cs_Cps_pF": {
+    "no_C": [
+      0.9991602551123295,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "low10": [
+      0.9994485640367894,
+      7.304847401891993,
+      9.258909005009016,
+      18.086565772779654
+    ],
+    "Fisher10": [
+      0.9995755982791703,
+      8.942073910883853,
+      7.448093690767312,
+      0.0
+    ],
+    "full20": [
+      0.9995755410429041,
+      8.942053344314155,
+      7.448219615365499,
+      0.0
+    ]
+  },
+  "metrics": {
+    "no_C": {
+      "h1_10": {
+        "total_current_relative_error": 0.004432650924863865,
+        "incremental_current_relative_error": 0.9837406460478537,
+        "observed_current_norm_A": 0.9212016465030454,
+        "observed_increment_norm_A": 0.004150855560113967
+      },
+      "h11_20": {
+        "total_current_relative_error": 0.11609967357860873,
+        "incremental_current_relative_error": 0.9982729133121737,
+        "observed_current_norm_A": 0.030821440758379996,
+        "observed_increment_norm_A": 0.003584550039926148
+      },
+      "h1_20": {
+        "total_current_relative_error": 0.005890541762440401,
+        "incremental_current_relative_error": 0.9899746511683273,
+        "observed_current_norm_A": 0.9217171120958664,
+        "observed_increment_norm_A": 0.005484396126253426
+      },
+      "h21_40": {
+        "total_current_relative_error": 0.8711573109366252,
+        "incremental_current_relative_error": 0.9992502396411307,
+        "observed_current_norm_A": 0.01781937357004251,
+        "observed_increment_norm_A": 0.015535125182885603
+      }
+    },
+    "low10": {
+      "h1_10": {
+        "total_current_relative_error": 0.0022710579101291057,
+        "incremental_current_relative_error": 0.5040171251001699,
+        "observed_current_norm_A": 0.9212016465030454,
+        "observed_increment_norm_A": 0.004150855560113967
+      },
+      "h11_20": {
+        "total_current_relative_error": 0.06511070087700511,
+        "incremental_current_relative_error": 0.5598486804381616,
+        "observed_current_norm_A": 0.030821440758379996,
+        "observed_increment_norm_A": 0.003584550039926148
+      },
+      "h1_20": {
+        "total_current_relative_error": 0.0031452091066220904,
+        "incremental_current_relative_error": 0.5285892900434477,
+        "observed_current_norm_A": 0.9217171120958664,
+        "observed_increment_norm_A": 0.005484396126253426
+      },
+      "h21_40": {
+        "total_current_relative_error": 0.4724216085055059,
+        "incremental_current_relative_error": 0.5418853742996563,
+        "observed_current_norm_A": 0.01781937357004251,
+        "observed_increment_norm_A": 0.015535125182885603
+      }
+    },
+    "Fisher10": {
+      "h1_10": {
+        "total_current_relative_error": 0.002360366250305369,
+        "incremental_current_relative_error": 0.5238373739200467,
+        "observed_current_norm_A": 0.9212016465030454,
+        "observed_increment_norm_A": 0.004150855560113967
+      },
+      "h11_20": {
+        "total_current_relative_error": 0.0333120560740621,
+        "incremental_current_relative_error": 0.28643080760219797,
+        "observed_current_norm_A": 0.030821440758379996,
+        "observed_increment_norm_A": 0.003584550039926148
+      },
+      "h1_20": {
+        "total_current_relative_error": 0.0026088182055065685,
+        "incremental_current_relative_error": 0.43844250615888536,
+        "observed_current_norm_A": 0.9217171120958664,
+        "observed_increment_norm_A": 0.005484396126253426
+      },
+      "h21_40": {
+        "total_current_relative_error": 0.6798703434988016,
+        "incremental_current_relative_error": 0.7798368849544067,
+        "observed_current_norm_A": 0.01781937357004251,
+        "observed_increment_norm_A": 0.015535125182885603
+      }
+    },
+    "full20": {
+      "h1_10": {
+        "total_current_relative_error": 0.002360362362726366,
+        "incremental_current_relative_error": 0.5238365111475107,
+        "observed_current_norm_A": 0.9212016465030454,
+        "observed_increment_norm_A": 0.004150855560113967
+      },
+      "h11_20": {
+        "total_current_relative_error": 0.03331230208689864,
+        "incremental_current_relative_error": 0.2864329229221078,
+        "observed_current_norm_A": 0.030821440758379996,
+        "observed_increment_norm_A": 0.003584550039926148
+      },
+      "h1_20": {
+        "total_current_relative_error": 0.0026088182046896283,
+        "incremental_current_relative_error": 0.43844250602158896,
+        "observed_current_norm_A": 0.9217171120958664,
+        "observed_increment_norm_A": 0.005484396126253426
+      },
+      "h21_40": {
+        "total_current_relative_error": 0.6798706460571181,
+        "incremental_current_relative_error": 0.779837232000189,
+        "observed_current_norm_A": 0.01781937357004251,
+        "observed_increment_norm_A": 0.015535125182885603
+      }
+    },
+    "full_56turn_BE": {
+      "h1_10": {
+        "total_current_relative_error": 0.002429461042445286,
+        "incremental_current_relative_error": 0.5391716189599609,
+        "observed_current_norm_A": 0.9212016465030454,
+        "observed_increment_norm_A": 0.004150855560113967
+      },
+      "h11_20": {
+        "total_current_relative_error": 0.012564529490841523,
+        "incremental_current_relative_error": 0.10803501054399257,
+        "observed_current_norm_A": 0.030821440758379996,
+        "observed_increment_norm_A": 0.003584550039926148
+      },
+      "h1_20": {
+        "total_current_relative_error": 0.0024641844219883548,
+        "incremental_current_relative_error": 0.41413510199131365,
+        "observed_current_norm_A": 0.9217171120958664,
+        "observed_increment_norm_A": 0.005484396126253426
+      },
+      "h21_40": {
+        "total_current_relative_error": 0.015652704595055578,
+        "incremental_current_relative_error": 0.017954241583330935,
+        "observed_current_norm_A": 0.01781937357004251,
+        "observed_increment_norm_A": 0.015535125182885603
+      }
+    }
+  },
+  "fisher10_predeclared_predictive_gain": false,
+  "caveat": "One numerical operating point, no hardware, no independent physical three-C labels, no CNN transfer."
+}

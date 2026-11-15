@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "generated_at": "2026-10-13T08:31:48.442Z",
+  "request": {
+    "topic": "",
+    "title": "",
+    "dois": [
+      "10.23919/EPE23ECCEEurope58414.2023.10264348"
+    ],
+    "pdf_url": "",
+    "si_requested": true,
+    "language_override": "",
+    "route_override": "open_access",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 0,
+    "seconds": 1.9
+  },
+  "results": [
+    {
+      "doi": "10.23919/epe23ecceeurope58414.2023.10264348",
+      "title": "Fully Analytical Double 2D Model for a Capacitive Equivalent Circuit of Transformers",
+      "language": "",
+      "publisher": "IEEE",
+      "route": "open_access",
+      "route_reason": "explicit_override",
+      "si_requested": true,
+      "status": "oa_not_found",
+      "provider": "open_access",
+      "oaAssessment": "confirmed_oa",
+      "oaChecks": {
+        "pmc": {
+          "checked": true,
+          "pmcid": "",
+          "error": ""
+        },
+        "unpaywall": {
+          "checked": false,
+          "error": "",
+          "is_oa": null
+        },
+        "crossref_license": "https://doi.org/10.15223/policy-029"
+      },
+      "oaAttempts": []
+    }
+  ]
+}

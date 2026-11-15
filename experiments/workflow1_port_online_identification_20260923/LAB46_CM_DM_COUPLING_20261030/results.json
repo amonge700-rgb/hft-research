@@ -1,0 +1,953 @@
+{
+  "input_sha256": {
+    "H0": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+    "H1": "e7133460d694a8c93fe42531ee6f9eaf9969bcc8190cdd7d2982c0f3c8db82a7",
+    "H2": "220fcb8efe7302bbb8da5b8a56281e6babdba9ed9c5d27ab4e1778623dc9c0ef",
+    "H3": "3bda5a1ab8f9c349e655c7f2df7b375f6a63e7480d29b319fea99342742f8b12"
+  },
+  "frequency_contract": "h1-h20 only, 100 kHz-2 MHz, last 10 us cycle",
+  "frozen_M_order": [
+    "Mpp",
+    "Mss",
+    "Mcc",
+    "Mps",
+    "Mpc",
+    "Msc"
+  ],
+  "frozen_M_pF": [
+    16.645852897611995,
+    17.438529545204577,
+    132.63301074362536,
+    -13.368704889327368,
+    0.9249868254031555,
+    -0.6858064660550967
+  ],
+  "three_refit_H0_pF": [
+    6.3245000643024465,
+    3.2629055655938135,
+    127.61941771946447,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ablation": "Mpc=Msc=0 only; Mps and all other coefficients unchanged; no refit",
+  "background": "same oracle 56-turn magnetic and ground projections as LAB43",
+  "results": {
+    "H0": {
+      "frequency_Hz": [
+        100000.0000000179,
+        200000.0000000358,
+        300000.00000005367,
+        400000.0000000716,
+        500000.0000000895,
+        600000.0000001073,
+        700000.0000001253,
+        800000.0000001432,
+        900000.0000001611,
+        1000000.000000179,
+        1100000.000000197,
+        1200000.0000002147,
+        1300000.0000002326,
+        1400000.0000002505,
+        1500000.0000002685,
+        1600000.0000002864,
+        1700000.0000003043,
+        1800000.0000003222,
+        1900000.0000003402,
+        2000000.000000358
+      ],
+      "cm_components": {
+        "component_norm_A": {
+          "Mcc_cdot": 0.004686599764673016,
+          "Mpc_dpdot": 0.00041192926639338636,
+          "Msc_dsdot": 0.0002601910080436253
+        },
+        "sum_norm_A": 0.004510812616836951,
+        "component_norm_over_sum_norm": {
+          "Mcc_cdot": 1.038970172952857,
+          "Mpc_dpdot": 0.09132041194879811,
+          "Msc_dsdot": 0.05768162638200545
+        },
+        "coherent_fraction": {
+          "Mcc_cdot": 1.0386549385293529,
+          "Mpc_dpdot": -0.03809746483126035,
+          "Msc_dsdot": -0.0005574736980929557
+        },
+        "cancellation_ratio": 0.8417705317529712
+      },
+      "Mps_primary_DM_norm_A": 0.0050720093401866225,
+      "Mps_secondary_DM_norm_A": 0.005953555927988586,
+      "non_diagonal_mode_effects": {
+        "Mps": {
+          "primary_CM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "secondary_CM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "primary_DM": {
+            "norm_A": 0.0050720093401866225,
+            "norm_over_pred_cap_increment": 1.4324900176731967
+          },
+          "secondary_DM": {
+            "norm_A": 0.005953555927988586,
+            "norm_over_pred_cap_increment": 2.1146185664107264
+          }
+        },
+        "Mpc": {
+          "primary_CM": {
+            "norm_A": 0.00041192926639338636,
+            "norm_over_pred_cap_increment": 0.09132041194879814
+          },
+          "secondary_CM": {
+            "norm_A": 0.00041192926639338636,
+            "norm_over_pred_cap_increment": 0.09132041194879814
+          },
+          "primary_DM": {
+            "norm_A": 3.268449546575961e-05,
+            "norm_over_pred_cap_increment": 0.00923109764732073
+          },
+          "secondary_DM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          }
+        },
+        "Msc": {
+          "primary_CM": {
+            "norm_A": 0.0002601910080436253,
+            "norm_over_pred_cap_increment": 0.05768162638200547
+          },
+          "secondary_CM": {
+            "norm_A": 0.0002601910080436253,
+            "norm_over_pred_cap_increment": 0.05768162638200547
+          },
+          "primary_DM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "secondary_DM": {
+            "norm_A": 2.4233035233119936e-05,
+            "norm_over_pred_cap_increment": 0.00860723017374146
+          }
+        }
+      },
+      "scores": {
+        "six_frozen": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.006411798669466102,
+            "total_error_absolute_A": 0.0003980306801438174,
+            "total_error_relative": 0.06207785064108394,
+            "cap_increment_observed_norm_A": 0.004700390388698578,
+            "cap_increment_error_absolute_A": 0.00039803068014382246,
+            "cap_increment_error_relative": 0.08468034508385319
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.00433732021559467,
+            "total_error_absolute_A": 0.00023391465181548995,
+            "total_error_relative": 0.05393068535139709,
+            "cap_increment_observed_norm_A": 0.004337561565355038,
+            "cap_increment_error_absolute_A": 0.00023391465181548388,
+            "cap_increment_error_relative": 0.05392768455064856
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.6515094058274596,
+            "total_error_absolute_A": 0.0015626070796056558,
+            "total_error_relative": 0.002398441320461126,
+            "cap_increment_observed_norm_A": 0.003887335414503504,
+            "cap_increment_error_absolute_A": 0.0015626070796056599,
+            "cap_increment_error_relative": 0.4019738234513109
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.6510394345727165,
+            "total_error_absolute_A": 0.0015638675833588508,
+            "total_error_relative": 0.0024021088436604957,
+            "cap_increment_observed_norm_A": 0.0031998703556799946,
+            "cap_increment_error_absolute_A": 0.0015638675833588387,
+            "cap_increment_error_relative": 0.48872842006953937
+          },
+          "four_current": {
+            "total_observed_norm_A": 1.302560426335469,
+            "total_error_absolute_A": 0.003143472228342971,
+            "total_error_relative": 0.002413302419440603,
+            "cap_increment_observed_norm_A": 0.008435351143001285,
+            "cap_increment_error_absolute_A": 0.0031434722283429743,
+            "cap_increment_error_relative": 0.3726545789325057
+          }
+        },
+        "Mpc_Msc_zero_frozen": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.006411798669466102,
+            "total_error_absolute_A": 0.0003876940986840112,
+            "total_error_relative": 0.06046573179695515,
+            "cap_increment_observed_norm_A": 0.004700390388698578,
+            "cap_increment_error_absolute_A": 0.0003876940986840112,
+            "cap_increment_error_relative": 0.08248125509237843
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.00433732021559467,
+            "total_error_absolute_A": 0.0003878164276656206,
+            "total_error_relative": 0.08941383351665882,
+            "cap_increment_observed_norm_A": 0.004337561565355038,
+            "cap_increment_error_absolute_A": 0.00038781642766561936,
+            "cap_increment_error_relative": 0.08940885836945482
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.6515094058274596,
+            "total_error_absolute_A": 0.0015624819169107655,
+            "total_error_relative": 0.0023982492085840436,
+            "cap_increment_observed_norm_A": 0.003887335414503504,
+            "cap_increment_error_absolute_A": 0.001562481916910733,
+            "cap_increment_error_relative": 0.40194162589653853
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.6510394345727165,
+            "total_error_absolute_A": 0.001564513438102439,
+            "total_error_relative": 0.00240310087994784,
+            "cap_increment_observed_norm_A": 0.0031998703556799946,
+            "cap_increment_error_absolute_A": 0.0015645134381024356,
+            "cap_increment_error_relative": 0.4889302578541391
+          },
+          "four_current": {
+            "total_observed_norm_A": 1.302560426335469,
+            "total_error_absolute_A": 0.0031509456081013584,
+            "total_error_relative": 0.0024190398728495114,
+            "cap_increment_observed_norm_A": 0.008435351143001285,
+            "cap_increment_error_absolute_A": 0.003150945608101344,
+            "cap_increment_error_relative": 0.37354053846539015
+          }
+        },
+        "three_refit_H0": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.006411798669466102,
+            "total_error_absolute_A": 0.000425326441234561,
+            "total_error_relative": 0.06633496514168888,
+            "cap_increment_observed_norm_A": 0.004700390388698578,
+            "cap_increment_error_absolute_A": 0.000425326441234564,
+            "cap_increment_error_relative": 0.09048747147836934
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.00433732021559467,
+            "total_error_absolute_A": 0.00023882499127665096,
+            "total_error_relative": 0.055062799010772774,
+            "cap_increment_observed_norm_A": 0.004337561565355038,
+            "cap_increment_error_absolute_A": 0.0002388249912766281,
+            "cap_increment_error_relative": 0.055059735217171446
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.6515094058274596,
+            "total_error_absolute_A": 0.002679286247293288,
+            "total_error_relative": 0.00411242911204086,
+            "cap_increment_observed_norm_A": 0.003887335414503504,
+            "cap_increment_error_absolute_A": 0.002679286247293278,
+            "cap_increment_error_relative": 0.689234645741389
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.6510394345727165,
+            "total_error_absolute_A": 0.002950712758392475,
+            "total_error_relative": 0.004532310335900093,
+            "cap_increment_observed_norm_A": 0.0031998703556799946,
+            "cap_increment_error_absolute_A": 0.0029507127583924715,
+            "cap_increment_error_relative": 0.9221350962406177
+          },
+          "four_current": {
+            "total_observed_norm_A": 1.302560426335469,
+            "total_error_absolute_A": 0.005647081647540234,
+            "total_error_relative": 0.004335370193479109,
+            "cap_increment_observed_norm_A": 0.008435351143001285,
+            "cap_increment_error_absolute_A": 0.005647081647540238,
+            "cap_increment_error_relative": 0.6694542469907204
+          }
+        }
+      }
+    },
+    "H1": {
+      "frequency_Hz": [
+        100000.0000000179,
+        200000.0000000358,
+        300000.00000005367,
+        400000.0000000716,
+        500000.0000000895,
+        600000.0000001073,
+        700000.0000001253,
+        800000.0000001432,
+        900000.0000001611,
+        1000000.000000179,
+        1100000.000000197,
+        1200000.0000002147,
+        1300000.0000002326,
+        1400000.0000002505,
+        1500000.0000002685,
+        1600000.0000002864,
+        1700000.0000003043,
+        1800000.0000003222,
+        1900000.0000003402,
+        2000000.000000358
+      ],
+      "cm_components": {
+        "component_norm_A": {
+          "Mcc_cdot": 0.004750882941690412,
+          "Mpc_dpdot": 0.0004029525630175983,
+          "Msc_dsdot": 0.0002341706063111939
+        },
+        "sum_norm_A": 0.0045574021458119705,
+        "component_norm_over_sum_norm": {
+          "Mcc_cdot": 1.042454185452175,
+          "Mpc_dpdot": 0.08841716182274852,
+          "Msc_dsdot": 0.05138247598500501
+        },
+        "coherent_fraction": {
+          "Mcc_cdot": 1.042207973696256,
+          "Mpc_dpdot": -0.0495136612708403,
+          "Msc_dsdot": 0.007305687574584288
+        },
+        "cancellation_ratio": 0.8458420521260108
+      },
+      "Mps_primary_DM_norm_A": 0.0045647830466470215,
+      "Mps_secondary_DM_norm_A": 0.005823816892778399,
+      "non_diagonal_mode_effects": {
+        "Mps": {
+          "primary_CM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "secondary_CM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "primary_DM": {
+            "norm_A": 0.0045647830466470215,
+            "norm_over_pred_cap_increment": 1.2324826730689422
+          },
+          "secondary_DM": {
+            "norm_A": 0.005823816892778399,
+            "norm_over_pred_cap_increment": 2.209569357573774
+          }
+        },
+        "Mpc": {
+          "primary_CM": {
+            "norm_A": 0.0004029525630175983,
+            "norm_over_pred_cap_increment": 0.08841716182274852
+          },
+          "secondary_CM": {
+            "norm_A": 0.0004029525630175983,
+            "norm_over_pred_cap_increment": 0.08841716182274852
+          },
+          "primary_DM": {
+            "norm_A": 3.31328083819995e-05,
+            "norm_over_pred_cap_increment": 0.008945794755990178
+          },
+          "secondary_DM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          }
+        },
+        "Msc": {
+          "primary_CM": {
+            "norm_A": 0.00023417060631119387,
+            "norm_over_pred_cap_increment": 0.05138247598500501
+          },
+          "secondary_CM": {
+            "norm_A": 0.00023417060631119387,
+            "norm_over_pred_cap_increment": 0.05138247598500501
+          },
+          "primary_DM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "secondary_DM": {
+            "norm_A": 2.456542472054785e-05,
+            "norm_over_pred_cap_increment": 0.009320177937876864
+          }
+        }
+      },
+      "scores": {
+        "six_frozen": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.006456936001883882,
+            "total_error_absolute_A": 0.0003991106834513324,
+            "total_error_relative": 0.06181115676768168,
+            "cap_increment_observed_norm_A": 0.004722395672020197,
+            "cap_increment_error_absolute_A": 0.00039911068345134087,
+            "cap_increment_error_relative": 0.08451445223364881
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.004377678954500027,
+            "total_error_absolute_A": 0.00023875726626785797,
+            "total_error_relative": 0.05453969300842125,
+            "cap_increment_observed_norm_A": 0.004377909205883448,
+            "cap_increment_error_absolute_A": 0.00023875726626788822,
+            "cap_increment_error_relative": 0.054536824552465286
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.884197176043071,
+            "total_error_absolute_A": 0.0013703378317355753,
+            "total_error_relative": 0.001549810233355488,
+            "cap_increment_observed_norm_A": 0.0039039157786890303,
+            "cap_increment_error_absolute_A": 0.0013703378317355696,
+            "cap_increment_error_relative": 0.35101623841786395
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.8837898026057976,
+            "total_error_absolute_A": 0.0013731439608138266,
+            "total_error_relative": 0.0015536997109099919,
+            "cap_increment_observed_norm_A": 0.002925656092684846,
+            "cap_increment_error_absolute_A": 0.0013731439608138548,
+            "cap_increment_error_relative": 0.46934565010808704
+          },
+          "four_current": {
+            "total_observed_norm_A": 1.767995630840997,
+            "total_error_absolute_A": 0.002763122763347836,
+            "total_error_relative": 0.001562856103911003,
+            "cap_increment_observed_norm_A": 0.008266413908615957,
+            "cap_increment_error_absolute_A": 0.0027631227633478327,
+            "cap_increment_error_relative": 0.334258941530604
+          }
+        },
+        "Mpc_Msc_zero_frozen": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.006456936001883882,
+            "total_error_absolute_A": 0.0004066612499143758,
+            "total_error_relative": 0.06298052974285759,
+            "cap_increment_observed_norm_A": 0.004722395672020197,
+            "cap_increment_error_absolute_A": 0.00040666124991436937,
+            "cap_increment_error_relative": 0.08611333699202792
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.004377678954500027,
+            "total_error_absolute_A": 0.00041356090549909014,
+            "total_error_relative": 0.09447035970373546,
+            "cap_increment_observed_norm_A": 0.004377909205883448,
+            "cap_increment_error_absolute_A": 0.00041356090549910386,
+            "cap_increment_error_relative": 0.09446539113769689
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.884197176043071,
+            "total_error_absolute_A": 0.0013715109829744645,
+            "total_error_relative": 0.00155113703157502,
+            "cap_increment_observed_norm_A": 0.0039039157786890303,
+            "cap_increment_error_absolute_A": 0.0013715109829744714,
+            "cap_increment_error_relative": 0.3513167447057572
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.8837898026057976,
+            "total_error_absolute_A": 0.0013748470685022226,
+            "total_error_relative": 0.0015556267615315022,
+            "cap_increment_observed_norm_A": 0.002925656092684846,
+            "cap_increment_error_absolute_A": 0.0013748470685022221,
+            "cap_increment_error_relative": 0.4699277785724085
+          },
+          "four_current": {
+            "total_observed_norm_A": 1.767995630840997,
+            "total_error_absolute_A": 0.00277681412300988,
+            "total_error_relative": 0.0015706001047576174,
+            "cap_increment_observed_norm_A": 0.008266413908615957,
+            "cap_increment_error_absolute_A": 0.0027768141230098725,
+            "cap_increment_error_relative": 0.3359152050341493
+          }
+        },
+        "three_refit_H0": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.006456936001883882,
+            "total_error_absolute_A": 0.00042564312275629365,
+            "total_error_relative": 0.06592029449139772,
+            "cap_increment_observed_norm_A": 0.004722395672020197,
+            "cap_increment_error_absolute_A": 0.00042564312275629804,
+            "cap_increment_error_relative": 0.09013288007148539
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.004377678954500027,
+            "total_error_absolute_A": 0.000260989328822192,
+            "total_error_relative": 0.059618197573375845,
+            "cap_increment_observed_norm_A": 0.004377909205883448,
+            "cap_increment_error_absolute_A": 0.0002609893288222243,
+            "cap_increment_error_relative": 0.059615062018984366
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.884197176043071,
+            "total_error_absolute_A": 0.00243634087762728,
+            "total_error_relative": 0.0027554271192431414,
+            "cap_increment_observed_norm_A": 0.0039039157786890303,
+            "cap_increment_error_absolute_A": 0.0024363408776272738,
+            "cap_increment_error_relative": 0.6240761880486619
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.8837898026057976,
+            "total_error_absolute_A": 0.002837058699201267,
+            "total_error_relative": 0.003210105718391841,
+            "cap_increment_observed_norm_A": 0.002925656092684846,
+            "cap_increment_error_absolute_A": 0.0028370586992012823,
+            "cap_increment_error_relative": 0.9697170854410784
+          },
+          "four_current": {
+            "total_observed_norm_A": 1.767995630840997,
+            "total_error_absolute_A": 0.005300373724396892,
+            "total_error_relative": 0.0029979563478194906,
+            "cap_increment_observed_norm_A": 0.008266413908615957,
+            "cap_increment_error_absolute_A": 0.0053003737243968955,
+            "cap_increment_error_relative": 0.6411938457221936
+          }
+        }
+      }
+    },
+    "H2": {
+      "frequency_Hz": [
+        100000.0000000179,
+        200000.0000000358,
+        300000.00000005367,
+        400000.0000000716,
+        500000.0000000895,
+        600000.0000001073,
+        700000.0000001253,
+        800000.0000001432,
+        900000.0000001611,
+        1000000.000000179,
+        1100000.000000197,
+        1200000.0000002147,
+        1300000.0000002326,
+        1400000.0000002505,
+        1500000.0000002685,
+        1600000.0000002864,
+        1700000.0000003043,
+        1800000.0000003222,
+        1900000.0000003402,
+        2000000.000000358
+      ],
+      "cm_components": {
+        "component_norm_A": {
+          "Mcc_cdot": 0.004730591992587268,
+          "Mpc_dpdot": 0.0004209471579258035,
+          "Msc_dsdot": 0.00028621184547797943
+        },
+        "sum_norm_A": 0.004571694658931577,
+        "component_norm_over_sum_norm": {
+          "Mcc_cdot": 1.0347567686624166,
+          "Mpc_dpdot": 0.09207683131317884,
+          "Msc_dsdot": 0.06260519716005448
+        },
+        "coherent_fraction": {
+          "Mcc_cdot": 1.034396266836723,
+          "Mpc_dpdot": -0.024313406441769412,
+          "Msc_dsdot": -0.010082860394953793
+        },
+        "cancellation_ratio": 0.8407326231565276
+      },
+      "Mps_primary_DM_norm_A": 0.005579244127041337,
+      "Mps_secondary_DM_norm_A": 0.006083890249851283,
+      "non_diagonal_mode_effects": {
+        "Mps": {
+          "primary_CM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "secondary_CM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "primary_DM": {
+            "norm_A": 0.005579244127041338,
+            "norm_over_pred_cap_increment": 1.6405338531401557
+          },
+          "secondary_DM": {
+            "norm_A": 0.006083890249851283,
+            "norm_over_pred_cap_increment": 1.980458441411274
+          }
+        },
+        "Mpc": {
+          "primary_CM": {
+            "norm_A": 0.0004209471579258035,
+            "norm_over_pred_cap_increment": 0.09207683131317887
+          },
+          "secondary_CM": {
+            "norm_A": 0.0004209471579258035,
+            "norm_over_pred_cap_increment": 0.09207683131317886
+          },
+          "primary_DM": {
+            "norm_A": 3.29912986591175e-05,
+            "norm_over_pred_cap_increment": 0.009700837797546095
+          },
+          "secondary_DM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          }
+        },
+        "Msc": {
+          "primary_CM": {
+            "norm_A": 0.00028621184547797943,
+            "norm_over_pred_cap_increment": 0.06260519716005451
+          },
+          "secondary_CM": {
+            "norm_A": 0.00028621184547797943,
+            "norm_over_pred_cap_increment": 0.0626051971600545
+          },
+          "primary_DM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "secondary_DM": {
+            "norm_A": 2.446050616355128e-05,
+            "norm_over_pred_cap_increment": 0.007962506541596769
+          }
+        }
+      },
+      "scores": {
+        "six_frozen": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.006503497198380717,
+            "total_error_absolute_A": 0.0004066353419115801,
+            "total_error_relative": 0.06252564266696799,
+            "cap_increment_observed_norm_A": 0.0047757220795936065,
+            "cap_increment_error_absolute_A": 0.0004066353419115799,
+            "cap_increment_error_relative": 0.08514635800293112
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.004392142765630849,
+            "total_error_absolute_A": 0.0002442208995338423,
+            "total_error_relative": 0.05560404398620785,
+            "cap_increment_observed_norm_A": 0.004392391158681681,
+            "cap_increment_error_absolute_A": 0.00024422089953384223,
+            "cap_increment_error_relative": 0.05560089953535512
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.42496625866619203,
+            "total_error_absolute_A": 0.0019286198301945408,
+            "total_error_relative": 0.004538289313245121,
+            "cap_increment_observed_norm_A": 0.0040082384771154295,
+            "cap_increment_error_absolute_A": 0.001928619830194538,
+            "cap_increment_error_relative": 0.4811639430153091
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.4244536375724163,
+            "total_error_absolute_A": 0.001928227655185993,
+            "total_error_relative": 0.004542846342922475,
+            "cap_increment_observed_norm_A": 0.0036394821270796397,
+            "cap_increment_error_absolute_A": 0.0019282276551859945,
+            "cap_increment_error_relative": 0.5298082495965506
+          },
+          "four_current": {
+            "total_observed_norm_A": 0.8494381767399763,
+            "total_error_absolute_A": 0.003871404235392854,
+            "total_error_relative": 0.004557605652068472,
+            "cap_increment_observed_norm_A": 0.00892602500678286,
+            "cap_increment_error_absolute_A": 0.0038714042353928516,
+            "cap_increment_error_relative": 0.4337209712555122
+          }
+        },
+        "Mpc_Msc_zero_frozen": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.006503497198380717,
+            "total_error_absolute_A": 0.0003810790752324205,
+            "total_error_relative": 0.05859602358671025,
+            "cap_increment_observed_norm_A": 0.0047757220795936065,
+            "cap_increment_error_absolute_A": 0.0003810790752324291,
+            "cap_increment_error_relative": 0.0797950694955133
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.004392142765630849,
+            "total_error_absolute_A": 0.00037566711193348217,
+            "total_error_relative": 0.08553162590094557,
+            "cap_increment_observed_norm_A": 0.004392391158681681,
+            "cap_increment_error_absolute_A": 0.000375667111933485,
+            "cap_increment_error_relative": 0.08552678902264173
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.42496625866619203,
+            "total_error_absolute_A": 0.0019272135575177935,
+            "total_error_relative": 0.004534980173641517,
+            "cap_increment_observed_norm_A": 0.0040082384771154295,
+            "cap_increment_error_absolute_A": 0.0019272135575178146,
+            "cap_increment_error_relative": 0.4808130974544094
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.4244536375724163,
+            "total_error_absolute_A": 0.001927819313648455,
+            "total_error_relative": 0.0045418843025454075,
+            "cap_increment_observed_norm_A": 0.0036394821270796397,
+            "cap_increment_error_absolute_A": 0.0019278193136484626,
+            "cap_increment_error_relative": 0.5296960518927911
+          },
+          "four_current": {
+            "total_observed_norm_A": 0.8494381767399763,
+            "total_error_absolute_A": 0.003873558096246547,
+            "total_error_relative": 0.004560141281985601,
+            "cap_increment_observed_norm_A": 0.00892602500678286,
+            "cap_increment_error_absolute_A": 0.0038735580962465533,
+            "cap_increment_error_relative": 0.43396227249005553
+          }
+        },
+        "three_refit_H0": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.006503497198380717,
+            "total_error_absolute_A": 0.00043350334678013793,
+            "total_error_relative": 0.06665695910318442,
+            "cap_increment_observed_norm_A": 0.0047757220795936065,
+            "cap_increment_error_absolute_A": 0.0004335033467801378,
+            "cap_increment_error_relative": 0.09077231454327575
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.004392142765630849,
+            "total_error_absolute_A": 0.00022613630279672245,
+            "total_error_relative": 0.05148655562070333,
+            "cap_increment_observed_norm_A": 0.004392391158681681,
+            "cap_increment_error_absolute_A": 0.0002261363027967266,
+            "cap_increment_error_relative": 0.05148364401694098
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.42496625866619203,
+            "total_error_absolute_A": 0.0030856461541296167,
+            "total_error_relative": 0.007260920346510074,
+            "cap_increment_observed_norm_A": 0.0040082384771154295,
+            "cap_increment_error_absolute_A": 0.00308564615412962,
+            "cap_increment_error_relative": 0.7698259900818669
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.4244536375724163,
+            "total_error_absolute_A": 0.0032379021672152074,
+            "total_error_relative": 0.007628400090369792,
+            "cap_increment_observed_norm_A": 0.0036394821270796397,
+            "cap_increment_error_absolute_A": 0.0032379021672152156,
+            "cap_increment_error_relative": 0.88966013684297
+          },
+          "four_current": {
+            "total_observed_norm_A": 0.8494381767399763,
+            "total_error_absolute_A": 0.006334822543328259,
+            "total_error_relative": 0.007457661683679455,
+            "cap_increment_observed_norm_A": 0.00892602500678286,
+            "cap_increment_error_absolute_A": 0.006334822543328258,
+            "cap_increment_error_relative": 0.7097025314755947
+          }
+        }
+      }
+    },
+    "H3": {
+      "frequency_Hz": [
+        100000.0000000179,
+        200000.0000000358,
+        300000.00000005367,
+        400000.0000000716,
+        500000.0000000895,
+        600000.0000001073,
+        700000.0000001253,
+        800000.0000001432,
+        900000.0000001611,
+        1000000.000000179,
+        1100000.000000197,
+        1200000.0000002147,
+        1300000.0000002326,
+        1400000.0000002505,
+        1500000.0000002685,
+        1600000.0000002864,
+        1700000.0000003043,
+        1800000.0000003222,
+        1900000.0000003402,
+        2000000.000000358
+      ],
+      "cm_components": {
+        "component_norm_A": {
+          "Mcc_cdot": 0.005830461901389394,
+          "Mpc_dpdot": 0.0004040507800517345,
+          "Msc_dsdot": 0.00026022308119782637
+        },
+        "sum_norm_A": 0.005628956035829632,
+        "component_norm_over_sum_norm": {
+          "Mcc_cdot": 1.0357980883625897,
+          "Mpc_dpdot": 0.07178076671408624,
+          "Msc_dsdot": 0.04622936820636813
+        },
+        "coherent_fraction": {
+          "Mcc_cdot": 1.0356039681317208,
+          "Mpc_dpdot": -0.029053199496225597,
+          "Msc_dsdot": -0.006550768635495098
+        },
+        "cancellation_ratio": 0.8666951576706582
+      },
+      "Mps_primary_DM_norm_A": 0.0050726345552503565,
+      "Mps_secondary_DM_norm_A": 0.005839689269584848,
+      "non_diagonal_mode_effects": {
+        "Mps": {
+          "primary_CM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "secondary_CM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "primary_DM": {
+            "norm_A": 0.0050726345552503565,
+            "norm_over_pred_cap_increment": 1.274641580982896
+          },
+          "secondary_DM": {
+            "norm_A": 0.005839689269584848,
+            "norm_over_pred_cap_increment": 1.668608514368032
+          }
+        },
+        "Mpc": {
+          "primary_CM": {
+            "norm_A": 0.0004040507800517345,
+            "norm_over_pred_cap_increment": 0.07178076671408623
+          },
+          "secondary_CM": {
+            "norm_A": 0.0004040507800517345,
+            "norm_over_pred_cap_increment": 0.07178076671408623
+          },
+          "primary_DM": {
+            "norm_A": 4.066182630223846e-05,
+            "norm_over_pred_cap_increment": 0.010217423313077425
+          },
+          "secondary_DM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          }
+        },
+        "Msc": {
+          "primary_CM": {
+            "norm_A": 0.0002602230811978263,
+            "norm_over_pred_cap_increment": 0.04622936820636811
+          },
+          "secondary_CM": {
+            "norm_A": 0.0002602230811978263,
+            "norm_over_pred_cap_increment": 0.04622936820636811
+          },
+          "primary_DM": {
+            "norm_A": 0.0,
+            "norm_over_pred_cap_increment": 0.0
+          },
+          "secondary_DM": {
+            "norm_A": 3.0147611440336098e-05,
+            "norm_over_pred_cap_increment": 0.008614253056101412
+          }
+        }
+      },
+      "scores": {
+        "six_frozen": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.007994156366238568,
+            "total_error_absolute_A": 0.0005174315957191446,
+            "total_error_relative": 0.06472622901203119,
+            "cap_increment_observed_norm_A": 0.005865955677216767,
+            "cap_increment_error_absolute_A": 0.0005174315957191414,
+            "cap_increment_error_relative": 0.08820925765409948
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.005405620542128537,
+            "total_error_absolute_A": 0.0003060091324389121,
+            "total_error_relative": 0.056609436428998176,
+            "cap_increment_observed_norm_A": 0.005405231653492912,
+            "cap_increment_error_absolute_A": 0.00030600913243889957,
+            "cap_increment_error_relative": 0.05661350929171622
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.661605682683537,
+            "total_error_absolute_A": 0.002576548920346735,
+            "total_error_relative": 0.003894387529889408,
+            "cap_increment_observed_norm_A": 0.0045025733174007265,
+            "cap_increment_error_absolute_A": 0.0025765489203467373,
+            "cap_increment_error_relative": 0.5722391927277141
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.6611096781916863,
+            "total_error_absolute_A": 0.00258158072446767,
+            "total_error_relative": 0.0039049204838885296,
+            "cap_increment_observed_norm_A": 0.004357783794118469,
+            "cap_increment_error_absolute_A": 0.0025815807244676655,
+            "cap_increment_error_relative": 0.5924067935522465
+          },
+          "four_current": {
+            "total_observed_norm_A": 1.3227330552875944,
+            "total_error_absolute_A": 0.005175617380995046,
+            "total_error_relative": 0.003912820776879837,
+            "cap_increment_observed_norm_A": 0.010504278878971072,
+            "cap_increment_error_absolute_A": 0.0051756173809950545,
+            "cap_increment_error_relative": 0.4927151535700681
+          }
+        },
+        "Mpc_Msc_zero_frozen": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.007994156366238568,
+            "total_error_absolute_A": 0.0004754458097249987,
+            "total_error_relative": 0.05947416937363545,
+            "cap_increment_observed_norm_A": 0.005865955677216767,
+            "cap_increment_error_absolute_A": 0.00047544580972499095,
+            "cap_increment_error_relative": 0.08105172215528515
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.005405620542128537,
+            "total_error_absolute_A": 0.00047242882412559475,
+            "total_error_relative": 0.08739585408256745,
+            "cap_increment_observed_norm_A": 0.005405231653492912,
+            "cap_increment_error_absolute_A": 0.00047242882412559144,
+            "cap_increment_error_relative": 0.08740214192675784
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.661605682683537,
+            "total_error_absolute_A": 0.0025786326244370116,
+            "total_error_relative": 0.003897536995114411,
+            "cap_increment_observed_norm_A": 0.0045025733174007265,
+            "cap_increment_error_absolute_A": 0.002578632624437004,
+            "cap_increment_error_relative": 0.5727019734407374
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.6611096781916863,
+            "total_error_absolute_A": 0.002583799347659812,
+            "total_error_relative": 0.003908276391789032,
+            "cap_increment_observed_norm_A": 0.004357783794118469,
+            "cap_increment_error_absolute_A": 0.0025837993476598075,
+            "cap_increment_error_relative": 0.5929159108689744
+          },
+          "four_current": {
+            "total_observed_norm_A": 1.3227330552875944,
+            "total_error_absolute_A": 0.005184144039036824,
+            "total_error_relative": 0.003919267019383337,
+            "cap_increment_observed_norm_A": 0.010504278878971072,
+            "cap_increment_error_absolute_A": 0.005184144039036831,
+            "cap_increment_error_relative": 0.49352688545000195
+          }
+        },
+        "three_refit_H0": {
+          "primary_CM": {
+            "total_observed_norm_A": 0.007994156366238568,
+            "total_error_absolute_A": 0.0005308205907945779,
+            "total_error_relative": 0.06640107679609238,
+            "cap_increment_observed_norm_A": 0.005865955677216767,
+            "cap_increment_error_absolute_A": 0.0005308205907945685,
+            "cap_increment_error_relative": 0.09049174934210007
+          },
+          "secondary_CM": {
+            "total_observed_norm_A": 0.005405620542128537,
+            "total_error_absolute_A": 0.0002876185751493647,
+            "total_error_relative": 0.053207318735715575,
+            "cap_increment_observed_norm_A": 0.005405231653492912,
+            "cap_increment_error_absolute_A": 0.0002876185751493545,
+            "cap_increment_error_relative": 0.05321114682725812
+          },
+          "primary_DM": {
+            "total_observed_norm_A": 0.661605682683537,
+            "total_error_absolute_A": 0.0037608033383996356,
+            "total_error_relative": 0.005684357672300291,
+            "cap_increment_observed_norm_A": 0.0045025733174007265,
+            "cap_increment_error_absolute_A": 0.003760803338399621,
+            "cap_increment_error_relative": 0.8352564352179568
+          },
+          "secondary_DM": {
+            "total_observed_norm_A": 0.6611096781916863,
+            "total_error_absolute_A": 0.0039144402146518925,
+            "total_error_relative": 0.005921014838806996,
+            "cap_increment_observed_norm_A": 0.004357783794118469,
+            "cap_increment_error_absolute_A": 0.003914440214651895,
+            "cap_increment_error_relative": 0.898263979946656
+          },
+          "four_current": {
+            "total_observed_norm_A": 1.3227330552875944,
+            "total_error_absolute_A": 0.007688641971154248,
+            "total_error_relative": 0.005812693604668819,
+            "cap_increment_observed_norm_A": 0.010504278878971072,
+            "cap_increment_error_absolute_A": 0.007688641971154246,
+            "cap_increment_error_relative": 0.7319533363252988
+          }
+        }
+      }
+    }
+  }
+}

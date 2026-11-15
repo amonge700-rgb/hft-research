@@ -1,0 +1,20 @@
+{
+  "selected_files": 1230,
+  "selected_MiB": 149.69,
+  "excluded_files": 3261,
+  "excluded_MiB": 8814.11,
+  "excluded_by_reason": {
+    "large_models_binary_data_or_unsupported_format": 212,
+    "dependencies_external_sources_or_render_cache": 2914,
+    "unpublished_manuscript_private": 124,
+    "render_cache": 1,
+    "manuscript_only_assets_private": 8,
+    "third_party_fulltext": 2
+  },
+  "redacted_text_files": 6,
+  "copy_completed": true,
+  "source_worktree_unchanged": true,
+  "public_manuscripts_allowed": false,
+  "final_cleanup_excluded_files": 5,
+  "final_cleanup_note": "Removed three external-page crops, a local font cache and an unused IEEE template; original local source files retained."
+}

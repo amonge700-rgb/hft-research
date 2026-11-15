@@ -1,0 +1,170 @@
+{
+  "input_sha256": {
+    "closedloop_80us_5ns_ports_nodes.csv": "ad4c150a49bfef49f5fb4e18597f29e2b152d1d672c71c863b6bfeffae04407d",
+    "closedloop_80us_5ns_ports_nodes_vterm.csv": "d5b632d74227b16633175c1fa5015decbe6ee875dd24eeb2756b2a1bfcface95",
+    "LAB30_L56_100KHZ_20261020.csv": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+    "LAB30_R56_100KHZ_20261020.csv": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61",
+    "LAB29_CNODE_IW56_20261020.csv": "27f1120abd9642d346ad68c7944cf2f459c963dced7b22f35c06418da7334f79"
+  },
+  "frequency_Hz": 100000.0000000179,
+  "time_step_s": 4.999999999999105e-09,
+  "measured_current_channels": [
+    "primary_positive",
+    "secondary_positive"
+  ],
+  "fit_harmonics": [
+    1,
+    20
+  ],
+  "holdout_harmonics": [
+    21,
+    40
+  ],
+  "projected_reference_pF": {
+    "Cx": 114.06747315905213,
+    "Cd1": 14.546069665538845,
+    "Cd2": 6.440928018024531
+  },
+  "fitted_pF": {
+    "Cx": 112.06383653088713,
+    "Cd1": 6.228983769395496,
+    "Cd2": 6.336206126510193
+  },
+  "relative_parameter_error": {
+    "Cx": 0.017565363487724417,
+    "Cd1": 0.5717754752575805,
+    "Cd2": 0.016258820347204606
+  },
+  "reference_M_pF": [
+    [
+      14.546069665538845,
+      -11.099614388024868,
+      6.57370162669405e-08
+    ],
+    [
+      -11.099614388024868,
+      14.910668806818203,
+      -4.7265802981683245e-08
+    ],
+    [
+      6.57370162669405e-08,
+      -4.7265802981683245e-08,
+      114.06747315905213
+    ]
+  ],
+  "fitted_M_pF": [
+    [
+      9.077554981910557,
+      -6.268066545787787,
+      17.866779751983255
+    ],
+    [
+      -6.268066545787787,
+      10.914537060100207,
+      -16.723544850187043
+    ],
+    [
+      17.866779751983255,
+      -16.723544850187043,
+      112.06383653088713
+    ]
+  ],
+  "fitted_M_min_eigenvalue_pF": 3.5536202570441677,
+  "scaled_design_rank": 5,
+  "scaled_design_singular_values": [
+    1.7339416062339728,
+    1.37370645729751,
+    1.0209930224193975,
+    0.24844225630411404,
+    0.04718865121296057,
+    1.9928733311020254e-16
+  ],
+  "scaled_design_condition_number": 8700711576460970.0,
+  "two_current_singular_values": [
+    1.7339416062339728,
+    1.3737064572975108,
+    1.0209930224193973,
+    0.24844225630411415,
+    0.04718865121296058,
+    1.9928733311020254e-16
+  ],
+  "unmeasured_four_current_singular_values": [
+    1.4178640649683902,
+    1.3751754914771472,
+    1.0000516165074262,
+    0.9942481400473251,
+    0.32983197534724945,
+    0.03364712890789633
+  ],
+  "interwinding_cm_harmonic_1_40_norm_V": 9.60640983133347,
+  "two_current_exact_null_modal_vector": [
+    -0.5,
+    0.5,
+    1.0
+  ],
+  "fit_to_full_replay_reference_error": {
+    "Cx": 0.08897039769647863,
+    "Cd1": 0.6252274100584871,
+    "Cd2": 0.049569501696866136
+  },
+  "scores": {
+    "full_56turn_BE": {
+      "fit_h1_20": {
+        "total_current_relative_error": 0.0024641844219883548,
+        "increment_relative_error": 0.41413510199131365,
+        "observed_current_norm_A": 0.9217171120958664,
+        "observed_increment_norm_A": 0.005484396126253426
+      },
+      "holdout_h21_40": {
+        "total_current_relative_error": 0.015652704595055578,
+        "increment_relative_error": 0.017954241583330935,
+        "observed_current_norm_A": 0.01781937357004251,
+        "observed_increment_norm_A": 0.015535125182885603
+      }
+    },
+    "projected_reference": {
+      "fit_h1_20": {
+        "total_current_relative_error": 0.002459279567726731,
+        "increment_relative_error": 0.4133107836887691,
+        "observed_current_norm_A": 0.9217171120958664,
+        "observed_increment_norm_A": 0.005484396126253426
+      },
+      "holdout_h21_40": {
+        "total_current_relative_error": 0.2398635739010221,
+        "increment_relative_error": 0.2751325514838167,
+        "observed_current_norm_A": 0.01781937357004251,
+        "observed_increment_norm_A": 0.015535125182885603
+      }
+    },
+    "fitted_six_coefficients": {
+      "fit_h1_20": {
+        "total_current_relative_error": 0.00244278361780015,
+        "increment_relative_error": 0.4105384457726906,
+        "observed_current_norm_A": 0.9217171120958664,
+        "observed_increment_norm_A": 0.005484396126253426
+      },
+      "holdout_h21_40": {
+        "total_current_relative_error": 0.1952546004601733,
+        "increment_relative_error": 0.2239643791671687,
+        "observed_current_norm_A": 0.01781937357004251,
+        "observed_increment_norm_A": 0.015535125182885603
+      }
+    },
+    "fit_to_full_replay": {
+      "fit_h1_20": {
+        "total_current_relative_error": 0.002502925499043305,
+        "increment_relative_error": 0.4206459945017286,
+        "observed_current_norm_A": 0.9217171120958664,
+        "observed_increment_norm_A": 0.005484396126253426
+      },
+      "holdout_h21_40": {
+        "total_current_relative_error": 0.2162201116313125,
+        "increment_relative_error": 0.24801260995046487,
+        "observed_current_norm_A": 0.01781937357004251,
+        "observed_increment_norm_A": 0.015535125182885603
+      }
+    }
+  },
+  "strict_success": false,
+  "caveat": "Two-current fixed-background adaptation; IW-only C and 100-kHz R/L are model-defined, not hardware truth."
+}

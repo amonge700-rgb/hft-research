@@ -1,0 +1,66 @@
+{
+  "status": "VERIFIED",
+  "input_checks": [
+    {
+      "config_id": 1,
+      "input_ok": true,
+      "rows": 35001
+    },
+    {
+      "config_id": 2,
+      "input_ok": true,
+      "rows": 35001
+    },
+    {
+      "config_id": 3,
+      "input_ok": true,
+      "rows": 35001
+    },
+    {
+      "config_id": 4,
+      "input_ok": true,
+      "rows": 35001
+    },
+    {
+      "config_id": 5,
+      "input_ok": true,
+      "rows": 35001
+    },
+    {
+      "config_id": 6,
+      "input_ok": true,
+      "rows": 35001
+    },
+    {
+      "config_id": 7,
+      "input_ok": true,
+      "rows": 35001
+    },
+    {
+      "config_id": 8,
+      "input_ok": true,
+      "rows": 35001
+    }
+  ],
+  "structural_checks": {
+    "trial_rows": 320,
+    "scenario_counts": {
+      "clean": 160,
+      "calibrated_chain": 160
+    },
+    "rank_min": 3,
+    "finite_positive_caps": true
+  },
+  "results_gate": true,
+  "input_hashes_match_results": true,
+  "deterministic_rerun_exact_match": {
+    "RESULTS.json": true,
+    "TRIAL_RESULTS.csv": true,
+    "CALIBRATION_RECORDS.json": true
+  },
+  "output_sha256": {
+    "RESULTS.json": "ba7e9a3ba4254c21b484b0db1352c9dceaac68c338b9dfd45efc9edd090ad799",
+    "TRIAL_RESULTS.csv": "7de9cc9a1f93329a97dfb9b7f2129b5380e8c561a3385fef4a7738329308c47a",
+    "CALIBRATION_RECORDS.json": "b90be283b5e41454629c82b36f417e55901238848e49ef6b342c9bee12bd6ee4"
+  }
+}

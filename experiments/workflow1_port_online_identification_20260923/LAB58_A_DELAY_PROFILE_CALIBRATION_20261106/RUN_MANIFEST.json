@@ -1,0 +1,19 @@
+{
+  "experiment": "LAB58_A_DELAY_PROFILE_CALIBRATION_20261106",
+  "status": "complete_partial_gate",
+  "primary_command": "D:\\高频变压器\\.venv-gnn\\Scripts\\python.exe run_delay_profile.py",
+  "configs": 4,
+  "noise_seeds": 10,
+  "budget": 160,
+  "truth_blind_parameter_selection": true,
+  "runtime_s": 245.5786807,
+  "gates": {
+    "delay_median_le_1ns": true,
+    "calibrated_p95_le_5pct": false,
+    "p95_improvement_ge_10x": false
+  },
+  "anomalies": [
+    "gain-capacitance scale degeneracy",
+    "post-sampling linear-delay injection is not exactly invertible"
+  ]
+}

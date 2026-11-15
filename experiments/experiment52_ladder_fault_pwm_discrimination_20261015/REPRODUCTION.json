@@ -1,0 +1,15 @@
+{
+  "experiment": "EXP-052",
+  "independent_rerun_exit_code": 0,
+  "all_summary_fields_except_runtime_exact_match": true,
+  "dictionary_arrays_exact_match": true,
+  "archived_noiseless_rows": 360,
+  "dm_mirror_fault_signature_max_relative_error": 8.44988994759081e-15,
+  "sampled_primary_secondary_phase_degrees": 30.23437499999999,
+  "nominal_phase_degrees": 30,
+  "implementation_sha256": "b8d4255b036c2966d0ce5765d5a1984968d705ef036c773c174d6187cdb1d5ab",
+  "cache_directory": "C:/Users/Administrator/AppData/Local/Temp/hft_exp052_pdpi4x8v",
+  "rerun_directory": "C:/Users/Administrator/AppData/Local/Temp/hft_exp052_pdpi4x8v/rerun",
+  "primary_results_archived": ["summary.json", "noiseless.csv"],
+  "binary_dictionary_cache_temporary": true
+}

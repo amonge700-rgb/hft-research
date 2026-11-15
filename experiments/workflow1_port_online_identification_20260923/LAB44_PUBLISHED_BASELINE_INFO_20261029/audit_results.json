@@ -1,0 +1,134 @@
+{
+  "doi": "10.1109/IECON43393.2020.9255142",
+  "baseline": "Ostergaard et al. Fig. 4 symmetric C1/C2/C12 capacitive subnetwork only",
+  "mapping_pF": {
+    "C1": 6.3245000643024465,
+    "C2": 3.2629055655938135,
+    "C12": 127.61941771946447
+  },
+  "terminal_matrix_max_gap_pF": 0.0,
+  "boundary": "Published capacitive topology, not the paper's offline extraction or ideal magnetic model; both predictors share the same numerical magnetic/ground background.",
+  "information_protocol": "H0/H1/H2/H3 four-voltage spectra h1-20; four-current design; fixed background; equal per-channel noise; all six M coefficients in pF. H1-H3 information does not re-estimate parameters.",
+  "energy_gradient": [
+    [
+      0.0,
+      0.0,
+      1.0000000000047748,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0000000000012221,
+      0.0,
+      4.863711922098446e-05,
+      0.0,
+      -0.013948063461555193,
+      0.0
+    ],
+    [
+      0.645048605072418,
+      1.0000000000012221,
+      1.8531398637833263e-07,
+      1.606298356770175,
+      -0.000691480341430406,
+      -0.0008609612711651948
+    ]
+  ],
+  "waveform_sha256": {
+    "H0": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+    "H1": "e7133460d694a8c93fe42531ee6f9eaf9969bcc8190cdd7d2982c0f3c8db82a7",
+    "H2": "220fcb8efe7302bbb8da5b8a56281e6babdba9ed9c5d27ab4e1778623dc9c0ef",
+    "H3": "3bda5a1ab8f9c349e655c7f2df7b375f6a63e7480d29b319fea99342742f8b12"
+  },
+  "information": {
+    "H0": {
+      "singular_A_per_pF": [
+        0.0009897104415950264,
+        0.0005915638646959505,
+        0.0005712700700498603,
+        0.00021383235964435323,
+        0.0001264740716375039,
+        4.0296152721069945e-06
+      ],
+      "condition_number": 245.6091648366046,
+      "energy_top3_principal_angles_deg": [
+        0.5864818555477737,
+        29.09322248751332,
+        89.05068217021189
+      ],
+      "top3_fraction_trace_F": 0.9640558716169361,
+      "energy_coordinate_top3_fraction": [
+        0.00027456926183543485,
+        0.7747720378066303,
+        0.9970919554549516
+      ]
+    },
+    "H1": {
+      "singular_A_per_pF": [
+        0.0009332900045138101,
+        0.0005655032944662477,
+        0.0005402442952553697,
+        0.00020245638505217293,
+        0.00012060341391343574,
+        3.7278316513157077e-06
+      ],
+      "condition_number": 250.35733686750933,
+      "energy_top3_principal_angles_deg": [
+        1.09475901510126,
+        25.089713284263745,
+        88.36092972665891
+      ],
+      "top3_fraction_trace_F": 0.9638887165921802,
+      "energy_coordinate_top3_fraction": [
+        0.0008185179861135395,
+        0.8247853593746255,
+        0.9946261094622729
+      ]
+    },
+    "H2": {
+      "singular_A_per_pF": [
+        0.0010469660834436987,
+        0.0006208177836489475,
+        0.0006033355405988623,
+        0.00022323997529035276,
+        0.000131514780279088,
+        4.331947473243362e-06
+      ],
+      "condition_number": 241.68485188483308,
+      "energy_top3_principal_angles_deg": [
+        0.28263245210256976,
+        32.88275662723253,
+        89.66762036356123
+      ],
+      "top3_fraction_trace_F": 0.9648923633480099,
+      "energy_coordinate_top3_fraction": [
+        3.3660212422655766e-05,
+        0.7242169359965335,
+        0.998452489840873
+      ]
+    },
+    "H3": {
+      "singular_A_per_pF": [
+        0.0009666176774377283,
+        0.0005857638675212668,
+        0.0005566567922494176,
+        0.0002670422726338595,
+        0.00015788684027671581,
+        3.6135106496955337e-06
+      ],
+      "condition_number": 267.5009903510796,
+      "energy_top3_principal_angles_deg": [
+        0.736294950972263,
+        29.461580042051214,
+        89.10592462837099
+      ],
+      "top3_fraction_trace_F": 0.942828740567836,
+      "energy_coordinate_top3_fraction": [
+        0.00024357077112611096,
+        0.7677241155401118,
+        0.9959213344535524
+      ]
+    }
+  }
+}

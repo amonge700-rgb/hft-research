@@ -1,0 +1,1 @@
+{"id":"config_03","config_id":3,"split":"id","truth_pF":[351.30574535813884,21.62071270865254,80.921714764394565],"requested_leakage_L_H":3.5E-5,"Fsw_Hz":70000,"amplitude_A":5.5,"phase_rad":0.7,"sample_dt_s":1E-9,"rows":35001,"csv":"config_03.csv"}

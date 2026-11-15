@@ -1,0 +1,53 @@
+{
+  "frequency_Hz": 100000.0000000179,
+  "topology": "Cp across p1-n1; Cs across p2-n2; Cps between p1 and p2",
+  "rank": 4,
+  "scaled_condition": 1.7671958799967644,
+  "magnetic_amplitude": 0.9991371667144949,
+  "identified_three_c_pF": [
+    7.192341318148034,
+    9.660167988923472,
+    2.3377039686508923
+  ],
+  "independent_100k_four_terminal_projection_pF": [
+    9.361342948344909,
+    7.855522968274684,
+    44.68969577856414
+  ],
+  "four_terminal_capacitance_matrix_pF": [
+    [
+      61.202117532147575,
+      20.134583692379582,
+      -39.798167447160196,
+      -17.25286275007538
+    ],
+    [
+      20.134583701021192,
+      61.20211743319699,
+      -17.25286280925799,
+      -39.798167222401005
+    ],
+    [
+      -39.7981674542281,
+      -17.252862812333632,
+      55.17719659734031,
+      17.12130255193464
+    ],
+    [
+      -17.252862751599395,
+      -39.79816721621659,
+      17.12130254297828,
+      55.1771961492355
+    ]
+  ],
+  "four_terminal_capacitance_eigenvalues_pF": [
+    16.966177714599763,
+    19.587867285585908,
+    62.15724989720361,
+    134.04733281453116
+  ],
+  "four_terminal_projection_matrix_relative_error": 0.7416738195729732,
+  "fit_total_current_error": 0.003912116800690196,
+  "heldout_total_current_error": 0.6476802732356253,
+  "warning": "Reference is an internal 100-kHz matrix projection, not measured capacitance; R/L held constant to 4 MHz."
+}

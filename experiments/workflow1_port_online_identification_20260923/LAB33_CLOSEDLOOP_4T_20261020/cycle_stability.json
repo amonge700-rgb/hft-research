@@ -1,0 +1,14 @@
+{
+  "sample_interval_s": 4.999999999999105e-09,
+  "last_cycle_start_s": 7e-05,
+  "last_cycle_end_exclusive_s": 8e-05,
+  "samples": 2000,
+  "frequency_Hz": 100000.0000000179,
+  "adjacent_cycle_relative_l2": {
+    "vp": 8.116404389391383e-06,
+    "vs": 9.910621983724246e-06,
+    "ip": 0.009177913610776413,
+    "is": 0.009024628997483367
+  },
+  "near_periodic_5pct": true
+}

@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETED",
+  "samples": 16001,
+  "stop_time_s": 8E-5,
+  "switching_frequency_Hz": 100000,
+  "primary_diff_voltage_rms_V": 359.56624193579552,
+  "secondary_diff_voltage_rms_V": 299.83615296429264,
+  "primary_diff_current_rms_A": 0.92269137081260166,
+  "secondary_diff_current_rms_A": 0.93255112153603326,
+  "primary_diff_voltage_peak_V": 518.29775470925676,
+  "secondary_diff_voltage_peak_V": 300.08996772870375,
+  "primary_port_power_W": -64.73770595464309,
+  "secondary_port_power_W": 67.105314893342182,
+  "max_abs_terminal_voltage_V": 518.25556808651527,
+  "max_abs_terminal_current_A": 2.2684931281801286
+}

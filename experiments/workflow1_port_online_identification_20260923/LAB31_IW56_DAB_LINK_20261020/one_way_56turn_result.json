@@ -1,0 +1,97 @@
+{
+  "status": "one_way_replay_only",
+  "source_voltage_sha256": {
+    "Vpinv.csv": "42b88949db5b5dd8c1a6d0f00f3f316b67fba4988b8fbeda313d2f2956b633bd",
+    "Vsinv.csv": "d71c61a7ade32c32cf63a8b1fbbc09df9bd4fd950c875f0d86a76615d565f57b"
+  },
+  "source_L_sha256": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+  "source_R_sha256": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61",
+  "source_C_sha256": "27f1120abd9642d346ad68c7944cf2f459c963dced7b22f35c06418da7334f79",
+  "COMSOL_magnetic_frequency_Hz": 100000,
+  "magnetic_frequency_extrapolation": true,
+  "frequency_Hz": 70000.00237086319,
+  "harmonics": 142,
+  "fit_harmonics": 71,
+  "heldout_harmonics": 71,
+  "rank": 3,
+  "condition_number": 3.108245930704937,
+  "three_C_reference_pF": [
+    21.304581439432816,
+    15.281447924054085,
+    39.79714315641623
+  ],
+  "effective_three_C_vs_frequency": [
+    {
+      "frequency_Hz": 70000.0,
+      "Cp_pF": 21.300974639535156,
+      "Cs_pF": 15.2810634157929,
+      "Cps_pF": 39.79233345841972,
+      "loss_to_reactive_ratio": 8.573017425976456e-05
+    },
+    {
+      "frequency_Hz": 100000.0,
+      "Cp_pF": 21.304581439432816,
+      "Cs_pF": 15.281447924054085,
+      "Cps_pF": 39.79714315641623,
+      "loss_to_reactive_ratio": 5.864650955198555e-05
+    },
+    {
+      "frequency_Hz": 300000.0,
+      "Cp_pF": 21.361891091022777,
+      "Cs_pF": 15.287414375113947,
+      "Cps_pF": 39.87229234072436,
+      "loss_to_reactive_ratio": 1.2570299108751817e-05
+    },
+    {
+      "frequency_Hz": 500000.0,
+      "Cp_pF": 21.48017251055476,
+      "Cs_pF": 15.299567434592618,
+      "Cps_pF": 40.023899191904306,
+      "loss_to_reactive_ratio": 4.667241279079718e-06
+    },
+    {
+      "frequency_Hz": 1000000.0,
+      "Cp_pF": 22.109104829306062,
+      "Cs_pF": 15.361138318735762,
+      "Cps_pF": 40.75964374619058,
+      "loss_to_reactive_ratio": 2.5093205661981333e-05
+    },
+    {
+      "frequency_Hz": 2000000.0,
+      "Cp_pF": 27.151411248501653,
+      "Cs_pF": 15.745479310615302,
+      "Cps_pF": 44.15501576422445,
+      "loss_to_reactive_ratio": 8.819257203697925e-05
+    },
+    {
+      "frequency_Hz": 5000000.0,
+      "Cp_pF": 28.90114834568186,
+      "Cs_pF": 1.473223549325013,
+      "Cps_pF": -215.87211309595696,
+      "loss_to_reactive_ratio": 0.0034318630309637817
+    },
+    {
+      "frequency_Hz": 10000000.0,
+      "Cp_pF": 15.022159836504645,
+      "Cs_pF": 12.76874771538422,
+      "Cps_pF": -3.9208227802577937,
+      "loss_to_reactive_ratio": 0.0019675926801751443
+    }
+  ],
+  "three_C_fit_pF": [
+    29.71908593430414,
+    6.405299858964245,
+    -18.05225948487596
+  ],
+  "relative_errors": [
+    0.39496220654665626,
+    0.580844701968205,
+    1.4536069188163703
+  ],
+  "heldout_cap_current_relative_error": 1.004953846623034,
+  "port_current_peak_A": [
+    3.985951209677754,
+    3.9551913744714695
+  ],
+  "note": "Reference uses same field network at 100 kHz; not independent hardware truth."
+}

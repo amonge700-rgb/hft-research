@@ -1,0 +1,62 @@
+{
+  "truth_pF": [
+    351.30574535813884,
+    21.62071270865254,
+    80.92171476439457
+  ],
+  "seeds_per_config": 20,
+  "budget": 160,
+  "input_sha256": {
+    "D:\\高频变压器\\LAB67_FINAL_3C_PREHARDWARE_20261112\\config_01.csv": "ff0ed98e88afca115284d863a10394dc35533f8bab4d00ebfb4d40cf7669fe36",
+    "D:\\高频变压器\\LAB67_FINAL_3C_PREHARDWARE_20261112\\config_02.csv": "bec108ab5ce3e08d098ff36ad0497ca4b4a98c06b7a23e2224febbc38d8268ab",
+    "D:\\高频变压器\\LAB67_FINAL_3C_PREHARDWARE_20261112\\config_03.csv": "f5eb241fad25a156ec75b1c56739769a7211b04df9e091e8ca5ac5ea14a330b6",
+    "D:\\高频变压器\\LAB67_FINAL_3C_PREHARDWARE_20261112\\config_04.csv": "5445b870906eddfe9ea79dc06a768576a21ac0d3d2362a931ac16c9958300a2f",
+    "D:\\高频变压器\\LAB67_FINAL_3C_PREHARDWARE_20261112\\config_05.csv": "954399104c984efdacbf991bc0dae6518a938de3d1cf69bddee97e0cbb9700d8",
+    "D:\\高频变压器\\LAB67_FINAL_3C_PREHARDWARE_20261112\\config_06.csv": "4ce27251e5db621b2ccb67b66f610ca5d3ec624a38a860b982a313cf587c7edf",
+    "D:\\高频变压器\\LAB67_FINAL_3C_PREHARDWARE_20261112\\config_07.csv": "8466660483c2d0c57a0b4b14ddbb3ed4bfcf5ef5b7247bfaf2acd42c4cf0c3ee",
+    "D:\\高频变压器\\LAB67_FINAL_3C_PREHARDWARE_20261112\\config_08.csv": "763f74e136f7180fb226d33f0a95c50aeeec87b9e6a65bbc50b1f9d4dae06754"
+  },
+  "gates": {
+    "clean": {
+      "max_cap_relative_error": {
+        "median": 3.960271979021199e-05,
+        "p95": 0.00010848127597554188,
+        "max": 0.00016054946697115595
+      },
+      "holdout_event_relative_error_max": {
+        "median": 0.00018311467694759705,
+        "p95": 0.00020763235534605786,
+        "max": 0.0002492741707935959
+      },
+      "rank_min": 3,
+      "condition": {
+        "median": 2.3984524050052713,
+        "p95": 2.4064035863125777,
+        "max": 2.4064035863125777
+      },
+      "cases": 160,
+      "pass": true
+    },
+    "calibrated_chain": {
+      "max_cap_relative_error": {
+        "median": 0.007516935140170282,
+        "p95": 0.020041959226420464,
+        "max": 0.02711449741618797
+      },
+      "holdout_event_relative_error_max": {
+        "median": 0.010143620325035643,
+        "p95": 0.017106529395660527,
+        "max": 0.02372109656289074
+      },
+      "rank_min": 3,
+      "condition": {
+        "median": 2.3984524050052713,
+        "p95": 2.4064035863125777,
+        "max": 2.4064035863125777
+      },
+      "cases": 160,
+      "pass": true
+    }
+  },
+  "all_pre_hardware_gates_pass": true
+}

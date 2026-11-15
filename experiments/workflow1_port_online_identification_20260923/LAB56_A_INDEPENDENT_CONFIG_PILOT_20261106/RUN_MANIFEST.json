@@ -1,0 +1,26 @@
+{
+  "experiment": "LAB56_A_INDEPENDENT_CONFIG_PILOT_20261106",
+  "status": "invalid_physical_configuration",
+  "command": "python scripts/analyze_pilot.py",
+  "configs": 12,
+  "noise_seeds": 10,
+  "strict_unique_budget": true,
+  "runtime_s": 4.576691899999787,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "inputs": {
+    "pilot_01.csv": "6591ababa0f9cbb41f2f1930adcc711818e9648a1fbf9254baf1ec132608d0bb",
+    "pilot_02.csv": "535c756b0bf73736a57fed090eac8f0beb364ee39bb95f8aa51eb21713b8a928",
+    "pilot_03.csv": "0b24642de6c360f048b7c9e230eef9eeda42c5323ef6597b6c2e9e27cc5e6870",
+    "pilot_04.csv": "787c08be58caf0007505bb9cbe42776fafff2d9d24d165bbb419a6ffbb5e5178",
+    "pilot_05.csv": "2b5aaf02db632c9413a6ef2839448d69f109a7b3ceae6b3db3024f81849849e9",
+    "pilot_06.csv": "e3bf8ed32530e1f58c57bc3bc4f185c0664df84514e06ae8bd268c8914b80131",
+    "pilot_07.csv": "34cb1fe1d83b4e506841d6cd6998417b586cf1944c5129c098b6b4b5b82d2cc3",
+    "pilot_08.csv": "0c4ee148c68a48842256f92c49efb7fcff18eaf8c7bcb420eee29fc835136d4a",
+    "pilot_09.csv": "8b5bbfe707faac8fc87a8bef3639531ed4ec59ed46140f475ec722cc9bf0b397",
+    "pilot_10.csv": "573ee72d3b89afacf6d72f14c647a2e4a9969d926569571cedbd2dddf1e938e2",
+    "pilot_11.csv": "76257b72792623f9cd9e7cd0a16456a684563bd1d11b212113db94fca1053837",
+    "pilot_12.csv": "2be250e7c9a3f696323ac8bfc54d3017319dfafc9803b00217b1e858fdd25d66"
+  }
+}

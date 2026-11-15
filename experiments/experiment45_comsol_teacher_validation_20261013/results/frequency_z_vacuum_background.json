@@ -1,0 +1,26 @@
+[
+  {
+    "frequency_Hz": 100000,
+    "reciprocity_error": 6.177057904721882e-12,
+    "minimum_real_eigenvalue_ohm": 0.0035496642121380234,
+    "R11_ohm": 0.005203493623135463,
+    "L11_effective_H": 9.879489394811021e-08,
+    "seconds": 131.3578739000077
+  },
+  {
+    "frequency_Hz": 1000000,
+    "reciprocity_error": 1.6467812497259596e-11,
+    "minimum_real_eigenvalue_ohm": 0.010726157741772283,
+    "R11_ohm": 0.018224931508210137,
+    "L11_effective_H": 9.287967560310948e-08,
+    "seconds": 127.72261689999141
+  },
+  {
+    "frequency_Hz": 10000000,
+    "reciprocity_error": 1.7370195517631306e-12,
+    "minimum_real_eigenvalue_ohm": 0.033909800188471693,
+    "R11_ohm": 0.060734834256500364,
+    "L11_effective_H": 9.07729669310731e-08,
+    "seconds": 136.59199500000977
+  }
+]

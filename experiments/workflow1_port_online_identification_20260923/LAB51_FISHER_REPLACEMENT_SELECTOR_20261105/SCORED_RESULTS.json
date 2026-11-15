@@ -1,0 +1,179 @@
+{
+  "truth_pF": [
+    5.31,
+    215.59,
+    28.36
+  ],
+  "summary": {
+    "5ns": {
+      "Fixed_E3": {
+        "row_count": 100,
+        "independent_noise_seed_count": 100,
+        "max_parameter_error_p50": 0.0003509449233584724,
+        "max_parameter_error_p95": 0.0009422774289262698,
+        "holdout_cycle_cap_increment_error_p50": 0.0005492322364295972,
+        "holdout_cycle_cap_increment_error_p95": 0.0006978815135847781,
+        "holdout_worst_event_error_p95": 0.0017168237460433629,
+        "rank3_fraction": 1.0,
+        "selected_pair_counts": {
+          "primary_rise+secondary_fall": 100
+        }
+      },
+      "All_E5": {
+        "row_count": 100,
+        "independent_noise_seed_count": 100,
+        "max_parameter_error_p50": 0.00020695892466089476,
+        "max_parameter_error_p95": 0.0007427030869328337,
+        "holdout_cycle_cap_increment_error_p50": 0.000549169777887352,
+        "holdout_cycle_cap_increment_error_p95": 0.0006978748330137223,
+        "holdout_worst_event_error_p95": 0.0017129711827063704,
+        "rank3_fraction": 1.0,
+        "selected_pair_counts": {
+          "primary_rise+primary_fall+secondary_rise+secondary_fall": 100
+        }
+      },
+      "Random_2": {
+        "row_count": 600,
+        "independent_noise_seed_count": 100,
+        "max_parameter_error_p50": 0.0005773347875904253,
+        "max_parameter_error_p95": 3.728533043815114,
+        "holdout_cycle_cap_increment_error_p50": 0.0005825910400730832,
+        "holdout_cycle_cap_increment_error_p95": 0.1198121826406102,
+        "holdout_worst_event_error_p95": 0.8215080565887697,
+        "rank3_fraction": 1.0,
+        "selected_pair_counts": {
+          "primary_fall+secondary_fall": 100,
+          "primary_fall+secondary_rise": 100,
+          "primary_rise+primary_fall": 100,
+          "primary_rise+secondary_fall": 100,
+          "primary_rise+secondary_rise": 100,
+          "secondary_rise+secondary_fall": 100
+        }
+      },
+      "Fisher_D": {
+        "row_count": 100,
+        "independent_noise_seed_count": 100,
+        "max_parameter_error_p50": 0.0003056126130515662,
+        "max_parameter_error_p95": 0.0008369088880553382,
+        "holdout_cycle_cap_increment_error_p50": 0.0005492696928091335,
+        "holdout_cycle_cap_increment_error_p95": 0.0006978975447587051,
+        "holdout_worst_event_error_p95": 0.0017247961635649912,
+        "rank3_fraction": 1.0,
+        "selected_pair_counts": {
+          "primary_rise+secondary_rise": 100
+        }
+      },
+      "CEPR": {
+        "row_count": 100,
+        "independent_noise_seed_count": 100,
+        "max_parameter_error_p50": 0.00029083011945182084,
+        "max_parameter_error_p95": 0.001014573935042214,
+        "holdout_cycle_cap_increment_error_p50": 0.0005492500912921425,
+        "holdout_cycle_cap_increment_error_p95": 0.0006979484805650093,
+        "holdout_worst_event_error_p95": 0.0017092431247969857,
+        "rank3_fraction": 1.0,
+        "selected_pair_counts": {
+          "primary_fall+secondary_fall": 19,
+          "primary_fall+secondary_rise": 28,
+          "primary_rise+secondary_fall": 29,
+          "primary_rise+secondary_rise": 24
+        }
+      }
+    },
+    "2ns": {
+      "Fixed_E3": {
+        "row_count": 100,
+        "independent_noise_seed_count": 100,
+        "max_parameter_error_p50": 8.896828220814095e-05,
+        "max_parameter_error_p95": 0.00028889842853564544,
+        "holdout_cycle_cap_increment_error_p50": 0.0003328250563333912,
+        "holdout_cycle_cap_increment_error_p95": 0.0004239097202205987,
+        "holdout_worst_event_error_p95": 0.0009732337142633244,
+        "rank3_fraction": 1.0,
+        "selected_pair_counts": {
+          "primary_rise+secondary_fall": 100
+        }
+      },
+      "All_E5": {
+        "row_count": 100,
+        "independent_noise_seed_count": 100,
+        "max_parameter_error_p50": 7.134425696556033e-05,
+        "max_parameter_error_p95": 0.00024846130232660505,
+        "holdout_cycle_cap_increment_error_p50": 0.000332853926381971,
+        "holdout_cycle_cap_increment_error_p95": 0.00042391638186138896,
+        "holdout_worst_event_error_p95": 0.0009738797474519043,
+        "rank3_fraction": 1.0,
+        "selected_pair_counts": {
+          "primary_rise+primary_fall+secondary_rise+secondary_fall": 100
+        }
+      },
+      "Random_2": {
+        "row_count": 600,
+        "independent_noise_seed_count": 100,
+        "max_parameter_error_p50": 9.840914134080867e-05,
+        "max_parameter_error_p95": 0.00033821126509933283,
+        "holdout_cycle_cap_increment_error_p50": 0.0003331679272731401,
+        "holdout_cycle_cap_increment_error_p95": 0.00042501629421744464,
+        "holdout_worst_event_error_p95": 0.0009749598291985881,
+        "rank3_fraction": 1.0,
+        "selected_pair_counts": {
+          "primary_fall+secondary_fall": 100,
+          "primary_fall+secondary_rise": 100,
+          "primary_rise+primary_fall": 100,
+          "primary_rise+secondary_fall": 100,
+          "primary_rise+secondary_rise": 100,
+          "secondary_rise+secondary_fall": 100
+        }
+      },
+      "Fisher_D": {
+        "row_count": 100,
+        "independent_noise_seed_count": 100,
+        "max_parameter_error_p50": 8.896828220814095e-05,
+        "max_parameter_error_p95": 0.00028889842853564544,
+        "holdout_cycle_cap_increment_error_p50": 0.0003328250563333912,
+        "holdout_cycle_cap_increment_error_p95": 0.0004239097202205987,
+        "holdout_worst_event_error_p95": 0.0009732337142633244,
+        "rank3_fraction": 1.0,
+        "selected_pair_counts": {
+          "primary_rise+secondary_fall": 100
+        }
+      },
+      "CEPR": {
+        "row_count": 100,
+        "independent_noise_seed_count": 100,
+        "max_parameter_error_p50": 0.00010053144364683246,
+        "max_parameter_error_p95": 0.0004009040781421455,
+        "holdout_cycle_cap_increment_error_p50": 0.0003336644267652962,
+        "holdout_cycle_cap_increment_error_p95": 0.00042501672717866484,
+        "holdout_worst_event_error_p95": 0.0009740842199212982,
+        "rank3_fraction": 1.0,
+        "selected_pair_counts": {
+          "primary_fall+secondary_fall": 17,
+          "primary_fall+secondary_rise": 21,
+          "primary_rise+primary_fall": 16,
+          "primary_rise+secondary_fall": 21,
+          "primary_rise+secondary_rise": 25
+        }
+      }
+    }
+  },
+  "gates": {
+    "5ns": {
+      "cycle_p95_10pct_better_than_fisher": false,
+      "parameter_p95_10pct_better_than_fisher": false,
+      "cycle_not_over_10pct_worse_than_all_e5": true,
+      "parameter_not_over_10pct_worse_than_all_e5": false,
+      "rank3_all": true,
+      "pass": false
+    },
+    "2ns": {
+      "cycle_p95_10pct_better_than_fisher": false,
+      "parameter_p95_10pct_better_than_fisher": false,
+      "cycle_not_over_10pct_worse_than_all_e5": true,
+      "parameter_not_over_10pct_worse_than_all_e5": false,
+      "rank3_all": true,
+      "pass": false
+    }
+  },
+  "replacement_gate_pass": false
+}

@@ -1,0 +1,67 @@
+{
+  "all_pass": true,
+  "devices_checked": 12,
+  "trials_checked": 1944,
+  "checks": [
+    {
+      "device": "g00_gps1_gt0p15_zo0",
+      "power_error": 0.0,
+      "linear_recovery_max_pF": 2.3092638912203256e-14
+    },
+    {
+      "device": "g01_gps1_gt0p15_zo0p625",
+      "power_error": 8.077935669463161e-28,
+      "linear_recovery_max_pF": 2.7533531010703882e-14
+    },
+    {
+      "device": "g02_gps1_gt0p25_zo0",
+      "power_error": 0.0,
+      "linear_recovery_max_pF": 2.1760371282653068e-14
+    },
+    {
+      "device": "g03_gps1_gt0p25_zo0p625",
+      "power_error": 0.0,
+      "linear_recovery_max_pF": 1.9984014443252818e-14
+    },
+    {
+      "device": "g04_gps1p5_gt0p15_zo0",
+      "power_error": 0.0,
+      "linear_recovery_max_pF": 1.4210854715202004e-14
+    },
+    {
+      "device": "g05_gps1p5_gt0p15_zo0p625",
+      "power_error": 2.0194839173657902e-28,
+      "linear_recovery_max_pF": 8.215650382226158e-15
+    },
+    {
+      "device": "g06_gps1p5_gt0p25_zo0",
+      "power_error": 6.058451752097371e-28,
+      "linear_recovery_max_pF": 2.042810365310288e-14
+    },
+    {
+      "device": "g07_gps1p5_gt0p25_zo0p625",
+      "power_error": 0.0,
+      "linear_recovery_max_pF": 3.375077994860476e-14
+    },
+    {
+      "device": "g08_gps2_gt0p15_zo0",
+      "power_error": 0.0,
+      "linear_recovery_max_pF": 7.993605777301127e-15
+    },
+    {
+      "device": "g09_gps2_gt0p15_zo0p625",
+      "power_error": 1.6155871338926322e-27,
+      "linear_recovery_max_pF": 6.328271240363392e-15
+    },
+    {
+      "device": "g10_gps2_gt0p25_zo0",
+      "power_error": 0.0,
+      "linear_recovery_max_pF": 2.7533531010703882e-14
+    },
+    {
+      "device": "g11_gps2_gt0p25_zo0p625",
+      "power_error": 1.6155871338926322e-27,
+      "linear_recovery_max_pF": 6.5503158452884236e-15
+    }
+  ]
+}

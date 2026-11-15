@@ -1,0 +1,310 @@
+{
+  "experiment": "LAB55",
+  "loss": "sum of isotropic complex-group Huber residual losses",
+  "protocol": "H0 h1-20 four-block CV; H2/H3 h11-20 frozen; same LAB53 data and 5ns BE",
+  "limitations": "Nominal magnetic and ground responses still derived from the 56-turn teacher; no independent calibration or physical measurements.",
+  "input_sha256": {
+    "H0": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+    "H2": "220fcb8efe7302bbb8da5b8a56281e6babdba9ed9c5d27ab4e1778623dc9c0ef",
+    "H3": "3bda5a1ab8f9c349e655c7f2df7b375f6a63e7480d29b319fea99342742f8b12"
+  },
+  "cv": [
+    {
+      "multiplier": 0.5,
+      "fold_relative_error_pct": [
+        0.7245644378616992,
+        1.2087156840356117,
+        1.0472366521127032,
+        2.961802528426588
+      ],
+      "mean_squared_relative_error": 0.00029637415130924667
+    },
+    {
+      "multiplier": 1.0,
+      "fold_relative_error_pct": [
+        0.7001876495701203,
+        1.204812320985976,
+        0.9976602649497214,
+        3.110684783173635
+      ],
+      "mean_squared_relative_error": 0.0003153380324484424
+    },
+    {
+      "multiplier": 2.0,
+      "fold_relative_error_pct": [
+        0.6843334864300522,
+        1.1990943636240823,
+        1.0487111700627578,
+        3.3370852489449065
+      ],
+      "mean_squared_relative_error": 0.00035355181726161604
+    },
+    {
+      "multiplier": 4.0,
+      "fold_relative_error_pct": [
+        0.6726438911202166,
+        1.190992471901544,
+        1.1008988309974785,
+        3.501518079159872
+      ],
+      "mean_squared_relative_error": 0.0003835879991790637
+    },
+    {
+      "multiplier": 8.0,
+      "fold_relative_error_pct": [
+        0.6726438911202166,
+        1.1940272543544346,
+        1.2146583009263818,
+        3.7435992757894776
+      ],
+      "mean_squared_relative_error": 0.00043420203035258504
+    },
+    {
+      "multiplier": "inf",
+      "fold_relative_error_pct": [
+        0.6726438911202166,
+        1.1997687309520673,
+        1.2146583009263818,
+        3.752641220951422
+      ],
+      "mean_squared_relative_error": 0.0004362401433306206
+    }
+  ],
+  "selected_multiplier": 0.5,
+  "selected_cv_relative_error_pct": 1.7215520651703995,
+  "baseline_reproduction_max_abs": 0.0,
+  "fits": {
+    "LAB53_joint_LS": {
+      "capacitance_coefficients_pF": [
+        16.93225948755281,
+        18.380354801853468,
+        152.97211425850628,
+        -13.95851516349214,
+        4.712079201141863,
+        -4.691659424585984
+      ],
+      "gamma_m": -0.0005268364195119726,
+      "energy_eigenvalues_pF": [
+        3.678789890847651,
+        31.27056885889874,
+        153.3353697981662
+      ]
+    },
+    "LAB55_Huber": {
+      "capacitance_coefficients_pF": [
+        16.249693467396753,
+        16.99528862067328,
+        134.34656136733193,
+        -12.946444041994301,
+        1.3578109657600614,
+        -1.2653633237901323
+      ],
+      "gamma_m": -0.0006556219483499459,
+      "energy_eigenvalues_pF": [
+        3.6706157703548823,
+        29.54151376624542,
+        134.37941391880165
+      ]
+    }
+  },
+  "huber_diagnostics": {
+    "iterations": 30,
+    "delta_A": 5.9485766756259956e-05,
+    "weight_min": 0.047660798487592096,
+    "downweighted_groups": 66,
+    "groups": 80,
+    "converged": true,
+    "mean_weight_by_harmonic": {
+      "1": 0.047803596013761676,
+      "2": 0.09358894053291016,
+      "3": 0.15978294898916254,
+      "4": 0.18717780133198628,
+      "5": 0.3071656859544346,
+      "6": 0.28077120111547005,
+      "7": 0.5765047285991346,
+      "8": 0.3743699929925118,
+      "9": 0.8005728225921998,
+      "10": 0.467974363433123,
+      "11": 0.9892846736049974,
+      "12": 0.561583216634855,
+      "13": 1.0,
+      "14": 0.6551937091702381,
+      "15": 0.9577660417663585,
+      "16": 0.7488006700733184,
+      "17": 0.8225666939256531,
+      "18": 0.8423956933429003,
+      "19": 0.5934269059898833,
+      "20": 0.9359653595676691
+    }
+  },
+  "scores": {
+    "H0": {
+      "LAB53_joint_LS": {
+        "four_terminal": {
+          "absolute_error_mA": 3.0796876125084856,
+          "reference_norm_mA": 1302.5604263354692,
+          "relative_error_pct": 0.23643337769539488
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.41227673080411537,
+          "reference_norm_mA": 6.411798669466102,
+          "relative_error_pct": 6.429969998394301
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.2562196801992642,
+          "reference_norm_mA": 4.33732021559467,
+          "relative_error_pct": 5.907326816176406
+        },
+        "primary_DM": {
+          "absolute_error_mA": 3.061246410565799,
+          "reference_norm_mA": 1303.0188116549193,
+          "relative_error_pct": 0.23493493594906856
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 3.059755115657276,
+          "reference_norm_mA": 1302.078869145433,
+          "relative_error_pct": 0.2349899985448211
+        }
+      },
+      "LAB55_Huber": {
+        "four_terminal": {
+          "absolute_error_mA": 3.1002218146217815,
+          "reference_norm_mA": 1302.5604263354692,
+          "relative_error_pct": 0.23800982679503976
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.4168752696818335,
+          "reference_norm_mA": 6.411798669466102,
+          "relative_error_pct": 6.501689949608881
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.21661370777483194,
+          "reference_norm_mA": 4.33732021559467,
+          "relative_error_pct": 4.994182974916298
+        },
+        "primary_DM": {
+          "absolute_error_mA": 3.086101166158352,
+          "reference_norm_mA": 1303.0188116549193,
+          "relative_error_pct": 0.23684241075835286
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 3.0786399112402894,
+          "reference_norm_mA": 1302.078869145433,
+          "relative_error_pct": 0.23644035581814105
+        }
+      }
+    },
+    "H2": {
+      "LAB53_joint_LS": {
+        "four_terminal": {
+          "absolute_error_mA": 0.6610497812758432,
+          "reference_norm_mA": 39.65330188544723,
+          "relative_error_pct": 1.667073736218796
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.38596915519564384,
+          "reference_norm_mA": 6.095988347508833,
+          "relative_error_pct": 6.331527115752653
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.20712375514000206,
+          "reference_norm_mA": 4.097480435959308,
+          "relative_error_pct": 5.054905285752999
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.5472458703782254,
+          "reference_norm_mA": 38.23136366593766,
+          "relative_error_pct": 1.4314055736018532
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.6185653929035515,
+          "reference_norm_mA": 40.3631157521767,
+          "relative_error_pct": 1.532501595519651
+        }
+      },
+      "LAB55_Huber": {
+        "four_terminal": {
+          "absolute_error_mA": 0.5840297566974203,
+          "reference_norm_mA": 39.65330188544723,
+          "relative_error_pct": 1.4728401644448164
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.4042231719321432,
+          "reference_norm_mA": 6.095988347508833,
+          "relative_error_pct": 6.630970219904238
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.15720086821041895,
+          "reference_norm_mA": 4.097480435959308,
+          "relative_error_pct": 3.836525168755684
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.49120205817548984,
+          "reference_norm_mA": 38.23136366593766,
+          "relative_error_pct": 1.2848143803280754
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.5027858050574473,
+          "reference_norm_mA": 40.3631157521767,
+          "relative_error_pct": 1.2456565745431412
+        }
+      }
+    },
+    "H3": {
+      "LAB53_joint_LS": {
+        "four_terminal": {
+          "absolute_error_mA": 1.0070131621457803,
+          "reference_norm_mA": 48.562596719985464,
+          "relative_error_pct": 2.0736394471495667
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.49395920774944857,
+          "reference_norm_mA": 7.434433143244561,
+          "relative_error_pct": 6.644208081934183
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.25350036450572866,
+          "reference_norm_mA": 5.000682480417372,
+          "relative_error_pct": 5.069315348423617
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.8518821749946524,
+          "reference_norm_mA": 47.3646900670223,
+          "relative_error_pct": 1.7985595889875268
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.997090589500809,
+          "reference_norm_mA": 48.91789155104172,
+          "relative_error_pct": 2.038294288420891
+        }
+      },
+      "LAB55_Huber": {
+        "four_terminal": {
+          "absolute_error_mA": 0.9942973708264038,
+          "reference_norm_mA": 48.562596719985464,
+          "relative_error_pct": 2.0474551156306067
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.5062823371193406,
+          "reference_norm_mA": 7.434433143244561,
+          "relative_error_pct": 6.8099655664989545
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.20206271652507488,
+          "reference_norm_mA": 5.000682480417372,
+          "relative_error_pct": 4.040702790396124
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.8911143615180805,
+          "reference_norm_mA": 47.3646900670223,
+          "relative_error_pct": 1.8813896179984073
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.9412855951688122,
+          "reference_norm_mA": 48.91789155104172,
+          "relative_error_pct": 1.924215384848833
+        }
+      }
+    }
+  }
+}

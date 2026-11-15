@@ -1,0 +1,260 @@
+{
+  "status": "H0_FORWARD_DIAGNOSTIC_ONLY_NOT_IDENTIFICATION",
+  "input_sha256": {
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\approx_dab_80us.csv": "5e3b1e2543ce9637b48e48d571aa5f6efd67a1d1c3ed7672fb20507f6cb705a4",
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\Cnode_approx_58x58_F.csv": "8fef02ecec3774da22de3dd105af5027b8a91ecb53ed107de28beb0010a80116",
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\Cturn_approx_56x56_F.csv": "9c4d8672bb76bf775aefabb560dc3a862fbf7c3c0e90cdc3d5d3b71d77ef855c",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\LAB30_L56_100KHZ_20261020.csv": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\LAB30_R56_100KHZ_20261020.csv": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61",
+    "D:\\高频变压器\\LAB62B_RLC_ON_LAB61_20261112\\results.json": "62bf9b2a1c589993f6097a32a5b7cc57eae46b7ed6a601ee687fe51504f73ffb"
+  },
+  "operator": "s_h=(1-exp(-j*2*pi*h*F0*DT))/DT",
+  "source_frequency_Hz": 100000.0,
+  "sample_step_s": 5e-09,
+  "ground_turn_diag_min_F": 3.761635184825057e-13,
+  "ground_turn_diag_max_F": 1.9525177506461306e-11,
+  "interturn_row_sum_norm_F": 1.603912726261544e-25,
+  "interconductor_min_eigen_F": -1.43067039519925e-26,
+  "mapped_capacitance_reconstruction_norm_F": 2.799626804574023e-26,
+  "legacy_node_row_sum_split_interconductor_min_eigen_F": -1.2181019364329286e-11,
+  "scores_vs_observed": {
+    "full_teacher": {
+      "h1_10": {
+        "absolute_mA": 2.581977358822434,
+        "reference_mA": 1299.5490235160617,
+        "relative_pct": 0.19868256695977754
+      },
+      "h11_20": {
+        "absolute_mA": 0.652227761703199,
+        "reference_mA": 49.391871203617626,
+        "relative_pct": 1.3205164044390927
+      },
+      "h1_20": {
+        "absolute_mA": 2.6630824498329067,
+        "reference_mA": 1300.4873015383669,
+        "relative_pct": 0.204775736501441
+      },
+      "h21_40": {
+        "absolute_mA": 0.326176737309826,
+        "reference_mA": 47.41285037372796,
+        "relative_pct": 0.6879500699467849
+      }
+    },
+    "no_ground_counterfactual": {
+      "h1_10": {
+        "absolute_mA": 16.153450465000127,
+        "reference_mA": 1299.5490235160617,
+        "relative_pct": 1.2430043170895801
+      },
+      "h11_20": {
+        "absolute_mA": 33.177353375244614,
+        "reference_mA": 49.391871203617626,
+        "relative_pct": 67.1716874998949
+      },
+      "h1_20": {
+        "absolute_mA": 36.90082301129703,
+        "reference_mA": 1300.4873015383669,
+        "relative_pct": 2.8374612322355213
+      },
+      "h21_40": {
+        "absolute_mA": 45.89795751427831,
+        "reference_mA": 47.41285037372796,
+        "relative_pct": 96.80488971342444
+      }
+    },
+    "fixed_projection_all": {
+      "h1_10": {
+        "absolute_mA": 2.842262394883754,
+        "reference_mA": 1299.5490235160617,
+        "relative_pct": 0.2187114409269244
+      },
+      "h11_20": {
+        "absolute_mA": 22.886072728720997,
+        "reference_mA": 49.391871203617626,
+        "relative_pct": 46.33570701213836
+      },
+      "h1_20": {
+        "absolute_mA": 23.06189021883673,
+        "reference_mA": 1300.4873015383669,
+        "relative_pct": 1.7733268284554922
+      },
+      "h21_40": {
+        "absolute_mA": 50.281341496475434,
+        "reference_mA": 47.41285037372796,
+        "relative_pct": 106.05002884268046
+      }
+    },
+    "dynamic_interconductor_plus_fixed_ground": {
+      "h1_10": {
+        "absolute_mA": 2.837639078717464,
+        "reference_mA": 1299.5490235160617,
+        "relative_pct": 0.21835567780582402
+      },
+      "h11_20": {
+        "absolute_mA": 22.85792889633856,
+        "reference_mA": 49.391871203617626,
+        "relative_pct": 46.27872631532204
+      },
+      "h1_20": {
+        "absolute_mA": 23.033391173926905,
+        "reference_mA": 1300.4873015383669,
+        "relative_pct": 1.771135415676904
+      },
+      "h21_40": {
+        "absolute_mA": 54.11908782203071,
+        "reference_mA": 47.41285037372796,
+        "relative_pct": 114.14434566882473
+      }
+    },
+    "LAB62B_A0_frozen": {
+      "h1_10": {
+        "absolute_mA": 4.609584763421633,
+        "reference_mA": 1299.5490235160617,
+        "relative_pct": 0.3547064927916251
+      },
+      "h11_20": {
+        "absolute_mA": 18.182362642732276,
+        "reference_mA": 49.391871203617626,
+        "relative_pct": 36.812459620684585
+      },
+      "h1_20": {
+        "absolute_mA": 18.757574015927407,
+        "reference_mA": 1300.4873015383669,
+        "relative_pct": 1.4423496479926239
+      },
+      "h21_40": {
+        "absolute_mA": 165.10016227797317,
+        "reference_mA": 47.41285037372796,
+        "relative_pct": 348.2181749812223
+      }
+    }
+  },
+  "relative_to_full_teacher": {
+    "no_ground_counterfactual": {
+      "h1_10": {
+        "absolute_mA": 15.83786844493601,
+        "reference_mA": 1300.0786449483778,
+        "relative_pct": 1.2182238748768066
+      },
+      "h11_20": {
+        "absolute_mA": 33.06772211255282,
+        "reference_mA": 49.578481009112174,
+        "relative_pct": 66.69773143407764
+      },
+      "h1_20": {
+        "absolute_mA": 36.66486496077839,
+        "reference_mA": 1301.0236388436535,
+        "relative_pct": 2.8181551715206363
+      },
+      "h21_40": {
+        "absolute_mA": 45.79696879163998,
+        "reference_mA": 47.46113666222035,
+        "relative_pct": 96.49361985907711
+      }
+    },
+    "fixed_projection_all": {
+      "h1_10": {
+        "absolute_mA": 1.1434557277535842,
+        "reference_mA": 1300.0786449483778,
+        "relative_pct": 0.08795281210076236
+      },
+      "h11_20": {
+        "absolute_mA": 22.81737625885129,
+        "reference_mA": 49.578481009112174,
+        "relative_pct": 46.02274171057725
+      },
+      "h1_20": {
+        "absolute_mA": 22.846009505804794,
+        "reference_mA": 1301.0236388436535,
+        "relative_pct": 1.756002644664494
+      },
+      "h21_40": {
+        "absolute_mA": 50.255144058330835,
+        "reference_mA": 47.46113666222035,
+        "relative_pct": 105.88693738204242
+      }
+    },
+    "dynamic_interconductor_plus_fixed_ground": {
+      "h1_10": {
+        "absolute_mA": 1.1331012481996432,
+        "reference_mA": 1300.0786449483778,
+        "relative_pct": 0.08715636185568106
+      },
+      "h11_20": {
+        "absolute_mA": 22.78975058611425,
+        "reference_mA": 49.578481009112174,
+        "relative_pct": 45.967020615104474
+      },
+      "h1_20": {
+        "absolute_mA": 22.817901967884037,
+        "reference_mA": 1301.0236388436535,
+        "relative_pct": 1.7538422275066832
+      },
+      "h21_40": {
+        "absolute_mA": 54.095242895683334,
+        "reference_mA": 47.46113666222035,
+        "relative_pct": 113.9779758767215
+      }
+    },
+    "LAB62B_A0_frozen": {
+      "h1_10": {
+        "absolute_mA": 3.7535870772123534,
+        "reference_mA": 1300.0786449483778,
+        "relative_pct": 0.28872000103973683
+      },
+      "h11_20": {
+        "absolute_mA": 18.15627184855863,
+        "reference_mA": 49.578481009112174,
+        "relative_pct": 36.62127495439329
+      },
+      "h1_20": {
+        "absolute_mA": 18.54021637913048,
+        "reference_mA": 1301.0236388436535,
+        "relative_pct": 1.4250483869462187
+      },
+      "h21_40": {
+        "absolute_mA": 165.1100961902917,
+        "reference_mA": 47.46113666222035,
+        "relative_pct": 347.88483336456073
+      }
+    }
+  },
+  "ordered_decomposition": {
+    "h1_10": {
+      "internal_dynamic_minus_static_mA": 0.014540402301759809,
+      "conditional_ground_dynamic_minus_static_mA": 1.1331012481996432,
+      "total_static_projection_mismatch_mA": 1.1434557277535842,
+      "ground_alone_error_mA": 0.9661488957025812,
+      "ground_interconductor_interaction_mA": 0.17469610516792575,
+      "component_cosine": 0.7089553495662212,
+      "component_real_inner_mA2": 0.011680569680896428
+    },
+    "h11_20": {
+      "internal_dynamic_minus_static_mA": 0.1271652364959029,
+      "conditional_ground_dynamic_minus_static_mA": 22.78975058611425,
+      "total_static_projection_mismatch_mA": 22.81737625885129,
+      "ground_alone_error_mA": 18.543217065974293,
+      "ground_interconductor_interaction_mA": 17.005476087232566,
+      "component_cosine": 0.21458403842471027,
+      "component_real_inner_mA2": 0.6218782816613765
+    },
+    "h1_20": {
+      "internal_dynamic_minus_static_mA": 0.12799383060193145,
+      "conditional_ground_dynamic_minus_static_mA": 22.817901967884037,
+      "total_static_projection_mismatch_mA": 22.846009505804794,
+      "ground_alone_error_mA": 18.56836941803204,
+      "ground_interconductor_interaction_mA": 17.00637338419334,
+      "component_cosine": 0.2169312985599621,
+      "component_real_inner_mA2": 0.6335588513422731
+    },
+    "h21_40": {
+      "internal_dynamic_minus_static_mA": 7.014446764774065,
+      "conditional_ground_dynamic_minus_static_mA": 54.095242895683334,
+      "total_static_projection_mismatch_mA": 50.255144058330835,
+      "ground_alone_error_mA": 58.722384746061856,
+      "ground_interconductor_interaction_mA": 10.128057128252149,
+      "component_cosine": -0.5928586052507167,
+      "component_real_inner_mA2": -224.95913151762102
+    }
+  }
+}

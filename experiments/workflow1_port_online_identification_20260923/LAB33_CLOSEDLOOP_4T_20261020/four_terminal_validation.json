@@ -1,0 +1,18 @@
+{
+  "frequency_Hz": 100000.0000000179,
+  "samples_last_cycle": 2000,
+  "h1_1_four_terminal_current_error": 0.003525126995649836,
+  "h1_1_two_return_grounded_current_error": 0.00450437898758752,
+  "h1_10_four_terminal_current_error": 0.004020600056525021,
+  "h1_10_two_return_grounded_current_error": 0.008742169379552883,
+  "h1_20_four_terminal_current_error": 0.0041223381004442785,
+  "h1_20_two_return_grounded_current_error": 0.017008873962512144,
+  "h1_40_four_terminal_current_error": 0.0068836308634336995,
+  "h1_40_two_return_grounded_current_error": 0.054119194788266954,
+  "primary_winding_voltage_correction_h1_20_error": 0.0009132555224174196,
+  "secondary_sensor_differential_time_error": 1.3503639644211832e-15,
+  "return_voltage_rms_V": [
+    268.64069124236283,
+    212.06862262566824
+  ]
+}

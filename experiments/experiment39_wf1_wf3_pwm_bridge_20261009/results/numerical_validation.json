@@ -1,0 +1,515 @@
+{
+  "basis_rms": {
+    "geometric": [
+      0.9999999999999999,
+      1.0,
+      1.0
+    ],
+    "task": [
+      1.0,
+      1.0,
+      0.9999999999999999
+    ]
+  },
+  "fit_samples_per_channel": 656,
+  "heldout_samples_per_channel": 656,
+  "max_relative_spread": 0.0016910018721265744,
+  "rows": [
+    {
+      "graph": 10,
+      "skew": false,
+      "basis": "geometric",
+      "relative_spread": 0.0016910018721265744,
+      "checks": [
+        {
+          "h": 0.0002,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.19763006691407117
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.19763006691407117
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.19763006691407117
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.19796451606486865
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.19796451606486865
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.19796451606486865
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.19775038542764437
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.19775038542764437
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.19775038542764437
+        }
+      ]
+    },
+    {
+      "graph": 10,
+      "skew": false,
+      "basis": "task",
+      "relative_spread": 2.3037200735014585e-05,
+      "checks": [
+        {
+          "h": 0.0002,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02798636701026886
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02798636701026886
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02798636701026886
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.027986668406108927
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.027986668406108927
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.027986668406108927
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02798701174508892
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02798701174508892
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02798701174508892
+        }
+      ]
+    },
+    {
+      "graph": 10,
+      "skew": true,
+      "basis": "geometric",
+      "relative_spread": 0.000351535788322713,
+      "checks": [
+        {
+          "h": 0.0002,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.12116303311250959
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.12116303311250959
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.12116303311250959
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.12120563377750801
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.12120563377750801
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.12120563377750801
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.12118463049983509
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.12118463049983509
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.12118463049983509
+        }
+      ]
+    },
+    {
+      "graph": 10,
+      "skew": true,
+      "basis": "task",
+      "relative_spread": 7.73461188047487e-05,
+      "checks": [
+        {
+          "h": 0.0002,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.024384381581341433
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.024384381581341433
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.024384381581341433
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.024383125709725475
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.024383125709725475
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.024383125709725475
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.024385011730867854
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.024385011730867854
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.024385011730867854
+        }
+      ]
+    },
+    {
+      "graph": 11,
+      "skew": false,
+      "basis": "geometric",
+      "relative_spread": 7.458105906057755e-05,
+      "checks": [
+        {
+          "h": 0.0002,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.08540013563205158
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.08540013563205158
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.08540013563205158
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.08540135517903831
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.08540135517903831
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.08540135517903831
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.08540650505327536
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.08540650505327536
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.08540650505327536
+        }
+      ]
+    },
+    {
+      "graph": 11,
+      "skew": false,
+      "basis": "task",
+      "relative_spread": 9.500869221715425e-05,
+      "checks": [
+        {
+          "h": 0.0002,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.046131105540778296
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.046131105540778296
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.046131105540778296
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.04612876799933429
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.04612876799933429
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.04612876799933429
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.04612672289759565
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.04612672289759565
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.04612672289759565
+        }
+      ]
+    },
+    {
+      "graph": 11,
+      "skew": true,
+      "basis": "geometric",
+      "relative_spread": 9.129103131575391e-05,
+      "checks": [
+        {
+          "h": 0.0002,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.01783325221874816
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.01783325221874816
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.01783325221874816
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.017833473801990497
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.017833473801990497
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.017833473801990497
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.017831845822058014
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.017831845822058014
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.017831845822058014
+        }
+      ]
+    },
+    {
+      "graph": 11,
+      "skew": true,
+      "basis": "task",
+      "relative_spread": 6.646679249132535e-05,
+      "checks": [
+        {
+          "h": 0.0002,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02548712712980459
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02548712712980459
+        },
+        {
+          "h": 0.0002,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02548712712980459
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.025487069166478686
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.025487069166478686
+        },
+        {
+          "h": 0.0001,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.025487069166478686
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-09,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02548543312103044
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-10,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02548543312103044
+        },
+        {
+          "h": 5e-05,
+          "tolerance": 1e-11,
+          "nuisance_rank": 9,
+          "weakest_std": 0.02548543312103044
+        }
+      ]
+    }
+  ]
+}

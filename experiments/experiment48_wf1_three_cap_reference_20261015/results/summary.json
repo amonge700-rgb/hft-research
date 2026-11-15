@@ -1,0 +1,60 @@
+{
+  "question": "Can one fixed DAB waveform separate Cp,Cs,Cps if port-to-reference shunts are unknown?",
+  "truth_pF": [
+    5.31,
+    215.59,
+    28.36
+  ],
+  "unknown_ground_pF": [
+    8.0,
+    12.0
+  ],
+  "known_ground_fit_pF": [
+    5.310000000000181,
+    215.58999999999986,
+    28.360000000000007
+  ],
+  "ignored_ground_fit_pF": [
+    13.31000000000017,
+    227.58999999999972,
+    28.360000000000007
+  ],
+  "rank_three_target": 3,
+  "rank_five_with_ground": 3,
+  "rank_target_after_ground_projection": 1,
+  "target_singular_A_per_pF": [
+    0.18292490436301342,
+    0.07182425652457927,
+    0.026896610169709102
+  ],
+  "conditional_singular_A_per_pF": [
+    0.11451880779467832,
+    4.481234259457605e-16,
+    9.064268790522722e-17
+  ],
+  "null_vectors_order_Cp_Cs_Cps_Cgp_Cgs": [
+    [
+      1,
+      0,
+      0,
+      -1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      -1
+    ]
+  ],
+  "calibrated_noise_p95_relative_error_percent": [
+    0.48193519318058536,
+    0.003695425455491736,
+    0.019587993319980734
+  ],
+  "noise_A_per_sample": 0.002,
+  "averaged_periods": 32,
+  "simulated_trials": 200,
+  "status": "same-model structural result only; no physical or four-path validation"
+}

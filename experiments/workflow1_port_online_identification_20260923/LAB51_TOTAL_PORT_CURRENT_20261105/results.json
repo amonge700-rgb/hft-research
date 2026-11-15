@@ -1,0 +1,3867 @@
+{
+  "protocol": "Saved last 10 us, 5 ns BE, H0 h1-20 fit; H1-H3 frozen. No new DAB/COMSOL run.",
+  "input_sha256": {
+    "H0": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+    "H1": "e7133460d694a8c93fe42531ee6f9eaf9969bcc8190cdd7d2982c0f3c8db82a7",
+    "H2": "220fcb8efe7302bbb8da5b8a56281e6babdba9ed9c5d27ab4e1778623dc9c0ef",
+    "H3": "3bda5a1ab8f9c349e655c7f2df7b375f6a63e7480d29b319fea99342742f8b12"
+  },
+  "teacher_matrix_sha256": {
+    "LAB30_L56_100KHZ_20261020.csv": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+    "LAB30_R56_100KHZ_20261020.csv": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61",
+    "LAB29_CNODE_IW56_20261020.csv": "27f1120abd9642d346ad68c7944cf2f459c963dced7b22f35c06418da7334f79"
+  },
+  "warning": "All three models use fixed teacher R/L and projected ground; this is an oracle-background numerical audit, not online hardware identification.",
+  "fit": {
+    "M1_diagonal3_pF": [
+      6.324500064664955,
+      3.2629055651996386,
+      127.61941771960221
+    ],
+    "M1_info": {
+      "rank": 3,
+      "scaled_singular_values": [
+        1.0000000000000002,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "scaled_condition_number": 1.0000000000000004
+    },
+    "M2_six6_pF": [
+      16.645852897204993,
+      17.4385295439743,
+      132.633010719422,
+      -13.368704888532763,
+      0.9249868208714049,
+      -0.6858064612789151
+    ],
+    "M2_info": {
+      "rank": 6,
+      "scaled_singular_values": [
+        1.417864064968391,
+        1.3751754914771477,
+        1.0000516165074265,
+        0.9942481400473251,
+        0.32983197534724923,
+        0.03364712890789636
+      ],
+      "scaled_condition_number": 42.139228843256355
+    },
+    "projected_reference_pF": [
+      14.546069665538845,
+      14.910668806818203,
+      114.06747315905213,
+      -11.099614388024868,
+      6.57370162669405e-08,
+      -4.7265802981683245e-08
+    ],
+    "fixed_background_A_B_objective_difference_A": 6.5052130349130266e-18,
+    "conditional_rank_after_mag_ground_scale_projection": 6,
+    "conditional_singular_values_after_mag_ground_scale_projection": [
+      1.4100585531402043,
+      1.0323900421794705,
+      0.9627167174120446,
+      0.4490675800646711,
+      0.1837924367131942,
+      0.0333110431972794
+    ],
+    "per_coefficient_retained_fraction": [
+      0.5196117984173736,
+      0.8236435543728832,
+      0.9807422605188416,
+      0.5688393184684514,
+      0.9919648228783404,
+      0.9998279301814648
+    ]
+  },
+  "scores": {
+    "H0": {
+      "h1_20": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.5974090713684596,
+            "reference_norm_mA": 1303.2226199965062,
+            "relative_error_pct": 0.04584090716366335
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.760081036948564,
+            "reference_norm_mA": 6.411731635310497,
+            "relative_error_pct": 11.854536031462521
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.34468336018272655,
+            "reference_norm_mA": 4.337293472113262,
+            "relative_error_pct": 7.946968827423759
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.11161589115425813,
+            "reference_norm_mA": 1303.6802289620746,
+            "relative_error_pct": 0.008561600358327221
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.06933461208394866,
+            "reference_norm_mA": 1302.7418519174403,
+            "relative_error_pct": 0.005322206543214876
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 8.435351143119558,
+            "reference_norm_mA": 1302.5604263354692,
+            "relative_error_pct": 0.6475976831916332
+          },
+          "primary_CM": {
+            "absolute_error_mA": 4.700390388809565,
+            "reference_norm_mA": 6.411798669466102,
+            "relative_error_pct": 73.30845260618511
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 4.33756156524166,
+            "reference_norm_mA": 4.33732021559467,
+            "relative_error_pct": 100.00556448763275
+          },
+          "primary_DM": {
+            "absolute_error_mA": 7.774670829288694,
+            "reference_norm_mA": 1303.0188116549193,
+            "relative_error_pct": 0.5966660465488103
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 6.399740711324921,
+            "reference_norm_mA": 1302.078869145433,
+            "relative_error_pct": 0.4915017717417634
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 8.435351143119558,
+            "reference_norm_mA": 8.435351143119558,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 5.647081647618808,
+            "reference_norm_mA": 1302.5604263354692,
+            "relative_error_pct": 0.43353701935394323
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.42532644108076817,
+            "reference_norm_mA": 6.411798669466102,
+            "relative_error_pct": 6.633496511770297
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.23882499152244036,
+            "reference_norm_mA": 4.33732021559467,
+            "relative_error_pct": 5.506279906744126
+          },
+          "primary_DM": {
+            "absolute_error_mA": 5.3585724946569,
+            "reference_norm_mA": 1303.0188116549193,
+            "relative_error_pct": 0.411242911209483
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 5.901425516872593,
+            "reference_norm_mA": 1302.078869145433,
+            "relative_error_pct": 0.45323103359674033
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.647081647618808,
+            "reference_norm_mA": 8.435351143119558,
+            "relative_error_pct": 66.94542469906483
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 3.1434722284418464,
+            "reference_norm_mA": 1302.5604263354692,
+            "relative_error_pct": 0.24133024195165112
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.39803068004475467,
+            "reference_norm_mA": 6.411798669466102,
+            "relative_error_pct": 6.207785062563387
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.23391465193639446,
+            "reference_norm_mA": 4.33732021559467,
+            "relative_error_pct": 5.393068537927248
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.1252141593949427,
+            "reference_norm_mA": 1303.0188116549193,
+            "relative_error_pct": 0.23984413206020533
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.1277351667365054,
+            "reference_norm_mA": 1302.078869145433,
+            "relative_error_pct": 0.24021088436749363
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.1434722284418464,
+            "reference_norm_mA": 8.435351143119558,
+            "relative_error_pct": 37.26545789390017
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 3.2763422745905446,
+            "reference_norm_mA": 1302.5604263354692,
+            "relative_error_pct": 0.25153092389026227
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.7600942650402763,
+            "reference_norm_mA": 6.411798669466102,
+            "relative_error_pct": 11.854618403100417
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.34468680497180676,
+            "reference_norm_mA": 4.33732021559467,
+            "relative_error_pct": 7.946999249271437
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.224396592005473,
+            "reference_norm_mA": 1303.0188116549193,
+            "relative_error_pct": 0.24745587424868246
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.2211103260728287,
+            "reference_norm_mA": 1302.078869145433,
+            "relative_error_pct": 0.24738212119108227
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.2763422745905446,
+            "reference_norm_mA": 8.435351143119558,
+            "relative_error_pct": 38.840615156405796
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 3.2120873950756645,
+            "reference_norm_mA": 1302.5604263354692,
+            "relative_error_pct": 0.246597956619358
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0003862267829692948,
+            "reference_norm_mA": 6.411798669466102,
+            "relative_error_pct": 0.006023688560412255
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.00016477754096073398,
+            "reference_norm_mA": 4.33732021559467,
+            "relative_error_pct": 0.003799063310296588
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.2115372680900696,
+            "reference_norm_mA": 1303.0188116549193,
+            "relative_error_pct": 0.24646898719836643
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.2126374004163676,
+            "reference_norm_mA": 1302.078869145433,
+            "relative_error_pct": 0.24673139826966495
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.2120873950756645,
+            "reference_norm_mA": 8.435351143119558,
+            "relative_error_pct": 38.078881845904654
+          }
+        }
+      },
+      "h1_5": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.008775388383462543,
+            "reference_norm_mA": 1301.4317754409606,
+            "relative_error_pct": 0.0006742872387981462
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.01029461820059003,
+            "reference_norm_mA": 1.510870700933994,
+            "relative_error_pct": 0.6813699010925339
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.005694993922115459,
+            "reference_norm_mA": 1.0585535980446432,
+            "relative_error_pct": 0.5379976916270687
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.003724058961599224,
+            "reference_norm_mA": 1302.0174353420841,
+            "relative_error_pct": 0.0002860222037365258
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.0013168704351365632,
+            "reference_norm_mA": 1300.844543769181,
+            "relative_error_pct": 0.00010123196053242054
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 4.1120002421847595,
+            "reference_norm_mA": 1300.7974083719303,
+            "relative_error_pct": 0.31611380955404217
+          },
+          "primary_CM": {
+            "absolute_error_mA": 1.0624426292347462,
+            "reference_norm_mA": 1.5109740043301452,
+            "relative_error_pct": 70.31508326351089
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 1.058617729640153,
+            "reference_norm_mA": 1.0586022070000307,
+            "relative_error_pct": 100.00146633362559
+          },
+          "primary_DM": {
+            "absolute_error_mA": 4.367603353962598,
+            "reference_norm_mA": 1301.3835851353222,
+            "relative_error_pct": 0.3356122978536294
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.5343566724350675,
+            "reference_norm_mA": 1300.2096584449455,
+            "relative_error_pct": 0.2718297506466894
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.1120002421847595,
+            "reference_norm_mA": 4.1120002421847595,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 3.4464696774707715,
+            "reference_norm_mA": 1300.7974083719303,
+            "relative_error_pct": 0.2649505338255825
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.1168326443989353,
+            "reference_norm_mA": 1.5109740043301452,
+            "relative_error_pct": 7.732273623776228
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.12054164255859445,
+            "reference_norm_mA": 1.0586022070000307,
+            "relative_error_pct": 11.38686862369171
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.39371467302812,
+            "reference_norm_mA": 1301.3835851353222,
+            "relative_error_pct": 0.2607774304049817
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.4943993817445786,
+            "reference_norm_mA": 1300.2096584449455,
+            "relative_error_pct": 0.2687566085244968
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.4464696774707715,
+            "reference_norm_mA": 4.1120002421847595,
+            "relative_error_pct": 83.81491912655183
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 3.024986268159911,
+            "reference_norm_mA": 1300.7974083719303,
+            "relative_error_pct": 0.23254860816074077
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.08548582825457096,
+            "reference_norm_mA": 1.5109740043301452,
+            "relative_error_pct": 5.657663732770114
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.08930259255309679,
+            "reference_norm_mA": 1.0586022070000307,
+            "relative_error_pct": 8.435897069038909
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.026259559408093,
+            "reference_norm_mA": 1301.3835851353222,
+            "relative_error_pct": 0.23254170361257576
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.021184228797396,
+            "reference_norm_mA": 1300.2096584449455,
+            "relative_error_pct": 0.23236131259098178
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.024986268159911,
+            "reference_norm_mA": 4.1120002421847595,
+            "relative_error_pct": 73.56483681899533
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 3.0760984655283727,
+            "reference_norm_mA": 1300.7974083719303,
+            "relative_error_pct": 0.23647790545480848
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.010361824487458845,
+            "reference_norm_mA": 1.5109740043301452,
+            "relative_error_pct": 0.6857711951207601
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.005726322264425181,
+            "reference_norm_mA": 1.0586022070000307,
+            "relative_error_pct": 0.5409323942987977
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.0756230403655254,
+            "reference_norm_mA": 1301.3835851353222,
+            "relative_error_pct": 0.2363348574160563
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.076551038850381,
+            "reference_norm_mA": 1300.2096584449455,
+            "relative_error_pct": 0.2366196112194663
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.0760984655283727,
+            "reference_norm_mA": 4.1120002421847595,
+            "relative_error_pct": 74.8078376545523
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 3.075801137766848,
+            "reference_norm_mA": 1300.7974083719303,
+            "relative_error_pct": 0.23645504810902881
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.00016715471539225737,
+            "reference_norm_mA": 1.5109740043301452,
+            "relative_error_pct": 0.011062712853644461
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 7.906927936299347e-05,
+            "reference_norm_mA": 1.0586022070000307,
+            "relative_error_pct": 0.007469215427678697
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.0752744592296453,
+            "reference_norm_mA": 1301.3835851353222,
+            "relative_error_pct": 0.23630807199015563
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.0763277205774298,
+            "reference_norm_mA": 1300.2096584449455,
+            "relative_error_pct": 0.2366024356607785
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.075801137766848,
+            "reference_norm_mA": 4.1120002421847595,
+            "relative_error_pct": 74.80060692147805
+          }
+        }
+      },
+      "h6_10": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.04535523343073361,
+            "reference_norm_mA": 55.38306109960358,
+            "relative_error_pct": 0.08189369191631456
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.05470137816391998,
+            "reference_norm_mA": 1.9901520145072993,
+            "relative_error_pct": 2.7486030094772613
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.029541321374239465,
+            "reference_norm_mA": 1.3873370555359124,
+            "relative_error_pct": 2.129354309132036
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.014363592514992366,
+            "reference_norm_mA": 53.73762365580884,
+            "relative_error_pct": 0.02672911740011361
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.006553714031576055,
+            "reference_norm_mA": 56.929336094890395,
+            "relative_error_pct": 0.011512015563737222
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 2.906750079506307,
+            "reference_norm_mA": 54.98009848434107,
+            "relative_error_pct": 5.286913191569092
+          },
+          "primary_CM": {
+            "absolute_error_mA": 1.4118914365489408,
+            "reference_norm_mA": 1.9902009439624435,
+            "relative_error_pct": 70.94215490310732
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 1.3874321889174024,
+            "reference_norm_mA": 1.3873588322316812,
+            "relative_error_pct": 100.00528750630457
+          },
+          "primary_DM": {
+            "absolute_error_mA": 2.922073761849456,
+            "reference_norm_mA": 53.32454344101021,
+            "relative_error_pct": 5.479791430529496
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.1074798865674675,
+            "reference_norm_mA": 56.535209039825624,
+            "relative_error_pct": 3.7277298914431816
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.906750079506307,
+            "reference_norm_mA": 2.906750079506307,
+            "relative_error_pct": 99.99999999999999
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 1.8372173214106802,
+            "reference_norm_mA": 54.98009848434107,
+            "relative_error_pct": 3.341604275106818
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.10903239948010854,
+            "reference_norm_mA": 1.9902009439624435,
+            "relative_error_pct": 5.478461851345904
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.13284319456436175,
+            "reference_norm_mA": 1.3873588322316812,
+            "relative_error_pct": 9.575258504007396
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.7216396156316254,
+            "reference_norm_mA": 53.32454344101021,
+            "relative_error_pct": 3.228606387481167
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.9383386256256185,
+            "reference_norm_mA": 56.535209039825624,
+            "relative_error_pct": 3.4285512666278044
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 1.8372173214106802,
+            "reference_norm_mA": 2.906750079506307,
+            "relative_error_pct": 63.20520413377678
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 0.6433435309823613,
+            "reference_norm_mA": 54.98009848434107,
+            "relative_error_pct": 1.1701389206597956
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.10502366359517565,
+            "reference_norm_mA": 1.9902009439624435,
+            "relative_error_pct": 5.277038176159036
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.12775649575304796,
+            "reference_norm_mA": 1.3873588322316812,
+            "relative_error_pct": 9.208612277152632
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.6376804861798958,
+            "reference_norm_mA": 53.32454344101021,
+            "relative_error_pct": 1.1958479998714362
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.6275298424274557,
+            "reference_norm_mA": 56.535209039825624,
+            "relative_error_pct": 1.10998058216323
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.6433435309823613,
+            "reference_norm_mA": 2.906750079506307,
+            "relative_error_pct": 22.13274321442967
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.7516472310698039,
+            "reference_norm_mA": 54.98009848434107,
+            "relative_error_pct": 1.3671260179424403
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.054744091749830644,
+            "reference_norm_mA": 1.9902009439624435,
+            "relative_error_pct": 2.7506816292045584
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.029560244703672186,
+            "reference_norm_mA": 1.3873588322316812,
+            "relative_error_pct": 2.1306848680324535
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.750950405784046,
+            "reference_norm_mA": 53.32454344101021,
+            "relative_error_pct": 1.4082641075301057
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.7497665532378276,
+            "reference_norm_mA": 56.535209039825624,
+            "relative_error_pct": 1.3261940054199899
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.7516472310698039,
+            "reference_norm_mA": 2.906750079506307,
+            "relative_error_pct": 25.858681018681402
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.7463103707921048,
+            "reference_norm_mA": 54.98009848434107,
+            "relative_error_pct": 1.3574191232208543
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0001746201757166183,
+            "reference_norm_mA": 1.9902009439624435,
+            "relative_error_pct": 0.008773997231101378
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 8.039770354290031e-05,
+            "reference_norm_mA": 1.3873588322316812,
+            "relative_error_pct": 0.005795018684068488
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.7461824322200201,
+            "reference_norm_mA": 53.32454344101021,
+            "relative_error_pct": 1.3993226834571544
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.746438262680792,
+            "reference_norm_mA": 56.535209039825624,
+            "relative_error_pct": 1.3203068943372467
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.7463103707921048,
+            "reference_norm_mA": 2.906750079506307,
+            "relative_error_pct": 25.675078709169963
+          }
+        }
+      },
+      "h11_20": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.5956202598237305,
+            "reference_norm_mA": 39.965581271699456,
+            "relative_error_pct": 1.4903330337534784
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.7580402118567828,
+            "reference_norm_mA": 5.904817291623272,
+            "relative_error_pct": 12.837657363796142
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.3433678729330194,
+            "reference_norm_mA": 3.970752427140227,
+            "relative_error_pct": 8.647425877929038
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.11062515877083741,
+            "reference_norm_mA": 38.013224746866904,
+            "relative_error_pct": 0.29101755904030546
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.06901161581560762,
+            "reference_norm_mA": 41.217185433126325,
+            "relative_error_pct": 0.16743408141629892
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 6.767378140113867,
+            "reference_norm_mA": 39.58478746641379,
+            "relative_error_pct": 17.095906213607268
+          },
+          "primary_CM": {
+            "absolute_error_mA": 4.355622577565446,
+            "reference_norm_mA": 5.904847156248568,
+            "relative_error_pct": 73.76351093112177
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 3.970994932747848,
+            "reference_norm_mA": 3.9707610719570643,
+            "relative_error_pct": 100.00588957095493
+          },
+          "primary_DM": {
+            "absolute_error_mA": 5.729837028795687,
+            "reference_norm_mA": 37.6202197460576,
+            "relative_error_pct": 15.230737798643888
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 4.901380684247745,
+            "reference_norm_mA": 40.841103074616036,
+            "relative_error_pct": 12.001097706134436
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 6.767378140113867,
+            "reference_norm_mA": 6.767378140113867,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 4.078726567331552,
+            "reference_norm_mA": 39.58478746641379,
+            "relative_error_pct": 10.303772808663425
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.39416322830623624,
+            "reference_norm_mA": 5.904847156248568,
+            "relative_error_pct": 6.675248619926237
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.15766982794087425,
+            "reference_norm_mA": 3.9707610719570643,
+            "relative_error_pct": 3.9707709701899474
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.772659132820631,
+            "reference_norm_mA": 37.6202197460576,
+            "relative_error_pct": 10.028275109201045
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 4.342676532331858,
+            "reference_norm_mA": 40.841103074616036,
+            "relative_error_pct": 10.633102941411396
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.078726567331552,
+            "reference_norm_mA": 6.767378140113867,
+            "relative_error_pct": 60.27041023693888
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 0.5630140580591784,
+            "reference_norm_mA": 39.58478746641379,
+            "relative_error_pct": 1.4222990550015575
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.37428682251659257,
+            "reference_norm_mA": 5.904847156248568,
+            "relative_error_pct": 6.3386369301789385
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.17441155107022469,
+            "reference_norm_mA": 3.9707610719570643,
+            "relative_error_pct": 4.3923960145066765
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.4495333343803853,
+            "reference_norm_mA": 37.6202197460576,
+            "relative_error_pct": 1.1949247968640428
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.5112528002555001,
+            "reference_norm_mA": 40.841103074616036,
+            "relative_error_pct": 1.2518094805653253
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.5630140580591784,
+            "reference_norm_mA": 6.767378140113867,
+            "relative_error_pct": 8.319530051407844
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.8408706028089195,
+            "reference_norm_mA": 39.58478746641379,
+            "relative_error_pct": 2.1242266452039607
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.7580494764584268,
+            "reference_norm_mA": 5.904847156248568,
+            "relative_error_pct": 12.837749333719014
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.3433691813311953,
+            "reference_norm_mA": 3.9707610719570643,
+            "relative_error_pct": 8.647440002275419
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.6110235545067036,
+            "reference_norm_mA": 37.6202197460576,
+            "relative_error_pct": 1.6241892222618812
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.590114864858964,
+            "reference_norm_mA": 40.841103074616036,
+            "relative_error_pct": 1.444904325382284
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.8408706028089195,
+            "reference_norm_mA": 6.767378140113867,
+            "relative_error_pct": 12.425352705276362
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.547698479972589,
+            "reference_norm_mA": 39.58478746641379,
+            "relative_error_pct": 1.3836084895928535
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.00030122785933183794,
+            "reference_norm_mA": 5.904847156248568,
+            "relative_error_pct": 0.005101365900945896
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.00012014947495145858,
+            "reference_norm_mA": 3.9707610719570643,
+            "relative_error_pct": 0.003025855063403265
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.5476042390152361,
+            "reference_norm_mA": 37.6202197460576,
+            "relative_error_pct": 1.4556114842275003
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.5477926087188413,
+            "reference_norm_mA": 40.841103074616036,
+            "relative_error_pct": 1.3412777018241475
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.547698479972589,
+            "reference_norm_mA": 6.767378140113867,
+            "relative_error_pct": 8.093215254606323
+          }
+        }
+      },
+      "h21_40_out_of_band": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 5.7590207129121875,
+            "reference_norm_mA": 21.883134975913272,
+            "relative_error_pct": 26.31716488177371
+          },
+          "primary_CM": {
+            "absolute_error_mA": 7.134640615765679,
+            "reference_norm_mA": 14.859994735831046,
+            "relative_error_pct": 48.01240338640452
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 3.46524431968942,
+            "reference_norm_mA": 10.174720743737781,
+            "relative_error_pct": 34.057389946767515
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.5226927032224902,
+            "reference_norm_mA": 15.409766801738431,
+            "relative_error_pct": 9.881348126895144
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.0502529046773152,
+            "reference_norm_mA": 19.89818821154688,
+            "relative_error_pct": 5.27813333310344
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 19.22526203549162,
+            "reference_norm_mA": 21.681960166943192,
+            "relative_error_pct": 88.66939099354536
+          },
+          "primary_CM": {
+            "absolute_error_mA": 12.194913110458875,
+            "reference_norm_mA": 14.859888650457448,
+            "relative_error_pct": 82.0659790750415
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 10.17470126243326,
+            "reference_norm_mA": 10.174627098986802,
+            "relative_error_pct": 100.00072890579416
+          },
+          "primary_DM": {
+            "absolute_error_mA": 16.290175270986904,
+            "reference_norm_mA": 15.166677496905633,
+            "relative_error_pct": 107.4076723416219
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 14.88660937741548,
+            "reference_norm_mA": 19.642997728433617,
+            "relative_error_pct": 75.7858326067351
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 19.22526203549162,
+            "reference_norm_mA": 19.22526203549162,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 13.66738966756992,
+            "reference_norm_mA": 21.681960166943192,
+            "relative_error_pct": 63.03576596551235
+          },
+          "primary_CM": {
+            "absolute_error_mA": 6.778925873445983,
+            "reference_norm_mA": 14.859888650457448,
+            "relative_error_pct": 45.61895471025148
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 2.794793365072483,
+            "reference_norm_mA": 10.174627098986802,
+            "relative_error_pct": 27.46826333665625
+          },
+          "primary_DM": {
+            "absolute_error_mA": 11.792807067856941,
+            "reference_norm_mA": 15.166677496905633,
+            "relative_error_pct": 77.75471635276057
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 13.444704390932841,
+            "reference_norm_mA": 19.642997728433617,
+            "relative_error_pct": 68.44527793978907
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 13.66738966756992,
+            "reference_norm_mA": 19.22526203549162,
+            "relative_error_pct": 71.09078483475881
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 5.060862385410057,
+            "reference_norm_mA": 21.681960166943192,
+            "relative_error_pct": 23.34135081165753
+          },
+          "primary_CM": {
+            "absolute_error_mA": 6.503140582907915,
+            "reference_norm_mA": 14.859888650457448,
+            "relative_error_pct": 43.763050557634706
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 2.573856047958116,
+            "reference_norm_mA": 10.174627098986802,
+            "relative_error_pct": 25.296809631622008
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.7496653405667081,
+            "reference_norm_mA": 15.166677496905633,
+            "relative_error_pct": 4.942844869745914
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.3217736752543061,
+            "reference_norm_mA": 19.642997728433617,
+            "relative_error_pct": 6.728981459591645
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.060862385410057,
+            "reference_norm_mA": 19.22526203549162,
+            "relative_error_pct": 26.32402292393849
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 5.815875605344336,
+            "reference_norm_mA": 21.681960166943192,
+            "relative_error_pct": 26.82356927401495
+          },
+          "primary_CM": {
+            "absolute_error_mA": 7.134331145593939,
+            "reference_norm_mA": 14.859888650457448,
+            "relative_error_pct": 48.010663561562524
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 3.4651470275444076,
+            "reference_norm_mA": 10.174627098986802,
+            "relative_error_pct": 34.056747179358254
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.7547628836399047,
+            "reference_norm_mA": 15.166677496905633,
+            "relative_error_pct": 11.569856905033543
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.2898451528717965,
+            "reference_norm_mA": 19.642997728433617,
+            "relative_error_pct": 6.566437418076575
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.815875605344337,
+            "reference_norm_mA": 19.22526203549162,
+            "relative_error_pct": 30.251216314283205
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.39468328182109147,
+            "reference_norm_mA": 21.681960166943192,
+            "relative_error_pct": 1.820330259728244
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0007377958117783318,
+            "reference_norm_mA": 14.859888650457448,
+            "relative_error_pct": 0.0049650157489949925
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.00028640330228064,
+            "reference_norm_mA": 10.174627098986802,
+            "relative_error_pct": 0.002814877631330197
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.39461382147642265,
+            "reference_norm_mA": 15.166677496905633,
+            "relative_error_pct": 2.6018475144403475
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.3947519365733332,
+            "reference_norm_mA": 19.642997728433617,
+            "relative_error_pct": 2.0096318394514814
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.3946832818210917,
+            "reference_norm_mA": 19.22526203549162,
+            "relative_error_pct": 2.0529409747054146
+          }
+        }
+      }
+    },
+    "H1": {
+      "h1_20": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.5818320487809622,
+            "reference_norm_mA": 1768.4137624350494,
+            "relative_error_pct": 0.03290135267776914
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.7393538889292136,
+            "reference_norm_mA": 6.456843383545701,
+            "relative_error_pct": 11.450701914395918
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.3357586551593465,
+            "reference_norm_mA": 4.377640888460089,
+            "relative_error_pct": 7.66985378002204
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.11360725641392216,
+            "reference_norm_mA": 1768.8120210329243,
+            "relative_error_pct": 0.006422799882803799
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.06908262935239294,
+            "reference_norm_mA": 1767.9982041909907,
+            "relative_error_pct": 0.003907392506883462
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 8.2664139087726,
+            "reference_norm_mA": 1767.995630840997,
+            "relative_error_pct": 0.4675585032322986
+          },
+          "primary_CM": {
+            "absolute_error_mA": 4.722395672172979,
+            "reference_norm_mA": 6.456936001883882,
+            "relative_error_pct": 73.13678919529586
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 4.377909205741223,
+            "reference_norm_mA": 4.377678954500027,
+            "relative_error_pct": 100.00525966484955
+          },
+          "primary_DM": {
+            "absolute_error_mA": 7.80783155769407,
+            "reference_norm_mA": 1768.3943520861421,
+            "relative_error_pct": 0.44152095082656856
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 5.851312185373734,
+            "reference_norm_mA": 1767.5796052115952,
+            "relative_error_pct": 0.33103528509389424
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 8.2664139087726,
+            "reference_norm_mA": 8.2664139087726,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 5.300373724474518,
+            "reference_norm_mA": 1767.995630840997,
+            "relative_error_pct": 0.29979563478633975
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.42564312254582165,
+            "reference_norm_mA": 6.456936001883882,
+            "relative_error_pct": 6.592029445880145
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.2609893291079395,
+            "reference_norm_mA": 4.377678954500027,
+            "relative_error_pct": 5.961819763864957
+          },
+          "primary_DM": {
+            "absolute_error_mA": 4.872681755315107,
+            "reference_norm_mA": 1768.3943520861421,
+            "relative_error_pct": 0.275542711927738
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 5.674117398498196,
+            "reference_norm_mA": 1767.5796052115952,
+            "relative_error_pct": 0.3210105718445961
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.300373724474518,
+            "reference_norm_mA": 8.2664139087726,
+            "relative_error_pct": 64.11938457194336
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 2.763122763438217,
+            "reference_norm_mA": 1767.995630840997,
+            "relative_error_pct": 0.15628561039621233
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.39911068327245947,
+            "reference_norm_mA": 6.456936001883882,
+            "relative_error_pct": 6.181115673997923
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.23875726646603176,
+            "reference_norm_mA": 4.377678954500027,
+            "relative_error_pct": 5.453969305369039
+          },
+          "primary_DM": {
+            "absolute_error_mA": 2.740675663649232,
+            "reference_norm_mA": 1768.3943520861421,
+            "relative_error_pct": 0.154981023345619
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.746287921640558,
+            "reference_norm_mA": 1767.5796052115952,
+            "relative_error_pct": 0.15536997109172926
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.763122763438217,
+            "reference_norm_mA": 8.2664139087726,
+            "relative_error_pct": 33.42589415352039
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 2.883371970588395,
+            "reference_norm_mA": 1767.995630840997,
+            "relative_error_pct": 0.16308705294802328
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.7393863818925299,
+            "reference_norm_mA": 6.456936001883882,
+            "relative_error_pct": 11.451040891172003
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.3357703551932182,
+            "reference_norm_mA": 4.377678954500027,
+            "relative_error_pct": 7.670054352616783
+          },
+          "primary_DM": {
+            "absolute_error_mA": 2.827430627187545,
+            "reference_norm_mA": 1768.3943520861421,
+            "relative_error_pct": 0.15988688404552284
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.823804160496415,
+            "reference_norm_mA": 1767.5796052115952,
+            "relative_error_pct": 0.1597554165125355
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.883371970588395,
+            "reference_norm_mA": 8.2664139087726,
+            "relative_error_pct": 34.88056613676775
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 2.814884477377638,
+            "reference_norm_mA": 1767.995630840997,
+            "relative_error_pct": 0.15921331638351724
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.00034463366456694147,
+            "reference_norm_mA": 6.456936001883882,
+            "relative_error_pct": 0.0053374180023836515
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.0001459066582330494,
+            "reference_norm_mA": 4.377678954500027,
+            "relative_error_pct": 0.0033329684462828166
+          },
+          "primary_DM": {
+            "absolute_error_mA": 2.814365740938349,
+            "reference_norm_mA": 1768.3943520861421,
+            "relative_error_pct": 0.15914808468022382
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.8154030933659038,
+            "reference_norm_mA": 1767.5796052115952,
+            "relative_error_pct": 0.1592801300187481
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.814884477377638,
+            "reference_norm_mA": 8.2664139087726,
+            "relative_error_pct": 34.05206306437652
+          }
+        }
+      },
+      "h1_5": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.01025227994237206,
+            "reference_norm_mA": 1766.9263999138377,
+            "relative_error_pct": 0.000580232427500772
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.012129897197510281,
+            "reference_norm_mA": 1.8830381619611374,
+            "relative_error_pct": 0.6441662969207855
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.006711024792651907,
+            "reference_norm_mA": 1.319457210656365,
+            "relative_error_pct": 0.5086201157909094
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.003961298044885868,
+            "reference_norm_mA": 1767.4442912941593,
+            "relative_error_pct": 0.00022412576534366031
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.0015343878399568247,
+            "reference_norm_mA": 1766.4068602098978,
+            "relative_error_pct": 8.686491626139275e-05
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 3.9500766732895407,
+            "reference_norm_mA": 1766.52601060935,
+            "relative_error_pct": 0.22360704849893445
+          },
+          "primary_CM": {
+            "absolute_error_mA": 1.3238696776183132,
+            "reference_norm_mA": 1.8831404050581009,
+            "relative_error_pct": 70.30116682019084
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 1.3195144174373497,
+            "reference_norm_mA": 1.3195050613426564,
+            "relative_error_pct": 100.0007090609174
+          },
+          "primary_DM": {
+            "absolute_error_mA": 4.263105801668575,
+            "reference_norm_mA": 1767.0441739800856,
+            "relative_error_pct": 0.24125632309838455
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.0884285894885237,
+            "reference_norm_mA": 1766.0061982366922,
+            "relative_error_pct": 0.17488209229232793
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.9500766732895407,
+            "reference_norm_mA": 3.9500766732895407,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 3.0999193016984714,
+            "reference_norm_mA": 1766.52601060935,
+            "relative_error_pct": 0.17548110149984023
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.14660408025236338,
+            "reference_norm_mA": 1.8831404050581009,
+            "relative_error_pct": 7.78508494951231
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.15081404180156843,
+            "reference_norm_mA": 1.3195050613426564,
+            "relative_error_pct": 11.429591762846917
+          },
+          "primary_DM": {
+            "absolute_error_mA": 2.973085169452157,
+            "reference_norm_mA": 1767.0441739800856,
+            "relative_error_pct": 0.1682518871475402
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.214891335289214,
+            "reference_norm_mA": 1766.0061982366922,
+            "relative_error_pct": 0.18204303804251612
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.0999193016984714,
+            "reference_norm_mA": 3.9500766732895407,
+            "relative_error_pct": 78.47744634072949
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 2.6494502831844926,
+            "reference_norm_mA": 1766.52601060935,
+            "relative_error_pct": 0.14998082492261658
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.11106280549172107,
+            "reference_norm_mA": 1.8831404050581009,
+            "relative_error_pct": 5.897744278302733
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.11537987884318178,
+            "reference_norm_mA": 1.3195050613426564,
+            "relative_error_pct": 8.744178572970192
+          },
+          "primary_DM": {
+            "absolute_error_mA": 2.6495298580024222,
+            "reference_norm_mA": 1767.0441739800856,
+            "relative_error_pct": 0.14994134821398541
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.6445259829467544,
+            "reference_norm_mA": 1766.0061982366922,
+            "relative_error_pct": 0.14974613257797395
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.6494502831844926,
+            "reference_norm_mA": 3.9500766732895407,
+            "relative_error_pct": 67.07338875470703
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 2.6956943647298672,
+            "reference_norm_mA": 1766.52601060935,
+            "relative_error_pct": 0.1525986228643193
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.012200518872953682,
+            "reference_norm_mA": 1.8831404050581009,
+            "relative_error_pct": 0.6478815302450726
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.006743841573198872,
+            "reference_norm_mA": 1.3195050613426564,
+            "relative_error_pct": 0.5110887233988103
+          },
+          "primary_DM": {
+            "absolute_error_mA": 2.6952477519798927,
+            "reference_norm_mA": 1767.0441739800856,
+            "relative_error_pct": 0.1525286006806001
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.696104864329325,
+            "reference_norm_mA": 1766.0061982366922,
+            "relative_error_pct": 0.15266678378713
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.6956943647298672,
+            "reference_norm_mA": 3.9500766732895407,
+            "relative_error_pct": 68.24410227168957
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 2.6954512202207663,
+            "reference_norm_mA": 1766.52601060935,
+            "relative_error_pct": 0.15258485887173498
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.00014905045298614793,
+            "reference_norm_mA": 1.8831404050581009,
+            "relative_error_pct": 0.007914994154753387
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 7.002651793721822e-05,
+            "reference_norm_mA": 1.3195050613426564,
+            "relative_error_pct": 0.005307029126963942
+          },
+          "primary_DM": {
+            "absolute_error_mA": 2.6949545882702197,
+            "reference_norm_mA": 1767.0441739800856,
+            "relative_error_pct": 0.1525120100534958
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.695947755654865,
+            "reference_norm_mA": 1766.0061982366922,
+            "relative_error_pct": 0.1526578875174217
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.6954512202207663,
+            "reference_norm_mA": 3.9500766732895407,
+            "relative_error_pct": 68.23794683398009
+          }
+        }
+      },
+      "h6_10": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.04811146775314454,
+            "reference_norm_mA": 60.18830241318539,
+            "relative_error_pct": 0.07993491396860665
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.058047034048097364,
+            "reference_norm_mA": 2.131632926002663,
+            "relative_error_pct": 2.723125231366634
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.03135560123328428,
+            "reference_norm_mA": 1.48609497731361,
+            "relative_error_pct": 2.109932521941854
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.015089019865491838,
+            "reference_norm_mA": 58.22111118192388,
+            "relative_error_pct": 0.025916750057110867
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.007008298491125736,
+            "reference_norm_mA": 62.03880535835099,
+            "relative_error_pct": 0.011296636759273693
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 2.938787922591395,
+            "reference_norm_mA": 59.871442945313106,
+            "relative_error_pct": 4.9084969027315735
+          },
+          "primary_CM": {
+            "absolute_error_mA": 1.5121110177727586,
+            "reference_norm_mA": 2.1316913876127175,
+            "relative_error_pct": 70.93479978197841
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 1.4861861307689312,
+            "reference_norm_mA": 1.4861211141976816,
+            "relative_error_pct": 100.00437491740267
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.0240229291855836,
+            "reference_norm_mA": 57.89545914986756,
+            "relative_error_pct": 5.22324716582285
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.9060444082807266,
+            "reference_norm_mA": 61.729591821068226,
+            "relative_error_pct": 3.0877320780050845
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.938787922591395,
+            "reference_norm_mA": 2.938787922591395,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 1.756449938037289,
+            "reference_norm_mA": 59.871442945313106,
+            "relative_error_pct": 2.9337023656530876
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.11741870482489017,
+            "reference_norm_mA": 2.1316913876127175,
+            "relative_error_pct": 5.508241272972794
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.14264309410639395,
+            "reference_norm_mA": 1.4861211141976816,
+            "relative_error_pct": 9.59834920207047
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.5549997751809863,
+            "reference_norm_mA": 57.89545914986756,
+            "relative_error_pct": 2.68587519300215
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.9282308638517518,
+            "reference_norm_mA": 61.729591821068226,
+            "relative_error_pct": 3.1236734392169576
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 1.756449938037289,
+            "reference_norm_mA": 2.938787922591395,
+            "relative_error_pct": 59.767835730332955
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 0.565875292074428,
+            "reference_norm_mA": 59.871442945313106,
+            "relative_error_pct": 0.9451505830439088
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.10547168161057238,
+            "reference_norm_mA": 2.1316913876127175,
+            "relative_error_pct": 4.947793204188445
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.12999950319632475,
+            "reference_norm_mA": 1.4861211141976816,
+            "relative_error_pct": 8.747571241292007
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.5575381674747351,
+            "reference_norm_mA": 57.89545914986756,
+            "relative_error_pct": 0.9630084563825596
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.5491418193112769,
+            "reference_norm_mA": 61.729591821068226,
+            "relative_error_pct": 0.8895925003085077
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.565875292074428,
+            "reference_norm_mA": 2.938787922591395,
+            "relative_error_pct": 19.25539736040036
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.6596992077280298,
+            "reference_norm_mA": 59.871442945313106,
+            "relative_error_pct": 1.1018595431725315
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.05809966316014747,
+            "reference_norm_mA": 2.1316913876127175,
+            "relative_error_pct": 2.7255194395288767
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.03137906907807377,
+            "reference_norm_mA": 1.4861211141976816,
+            "relative_error_pct": 2.1114745479553005
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.6586605090264308,
+            "reference_norm_mA": 57.89545914986756,
+            "relative_error_pct": 1.1376721399193488
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.657428480039838,
+            "reference_norm_mA": 61.729591821068226,
+            "relative_error_pct": 1.0650134897141157
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.6596992077280298,
+            "reference_norm_mA": 2.938787922591395,
+            "relative_error_pct": 22.448003228021754
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.6540225114217059,
+            "reference_norm_mA": 59.871442945313106,
+            "relative_error_pct": 1.0923780674855181
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.00015573575261558945,
+            "reference_norm_mA": 2.1316913876127175,
+            "relative_error_pct": 0.007305736351920904
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 7.11993202539441e-05,
+            "reference_norm_mA": 1.4861211141976816,
+            "relative_error_pct": 0.004790950049342565
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.6539018800083299,
+            "reference_norm_mA": 57.89545914986756,
+            "relative_error_pct": 1.1294527923436042
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.6541430981760141,
+            "reference_norm_mA": 61.729591821068226,
+            "relative_error_pct": 1.0596912742791795
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.6540225114217059,
+            "reference_norm_mA": 2.938787922591395,
+            "relative_error_pct": 22.25483868345951
+          }
+        }
+      },
+      "h11_20": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.5797488339059194,
+            "reference_norm_mA": 40.44379692647652,
+            "relative_error_pct": 1.4334678689042346
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.7369718994011568,
+            "reference_norm_mA": 5.79664858595182,
+            "relative_error_pct": 12.71375844979129
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.33422397121084035,
+            "reference_norm_mA": 3.900550491400902,
+            "relative_error_pct": 8.568635938636502
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.11253105485685734,
+            "reference_norm_mA": 38.03873203732497,
+            "relative_error_pct": 0.29583282309840886
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.06870909026072156,
+            "reference_norm_mA": 42.138353737275324,
+            "relative_error_pct": 0.16305594349772123
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 6.640332727530593,
+            "reference_norm_mA": 40.122497842421524,
+            "relative_error_pct": 16.55014788363891
+          },
+          "primary_CM": {
+            "absolute_error_mA": 4.273395632418218,
+            "reference_norm_mA": 5.796697040146189,
+            "relative_error_pct": 73.72121749372027
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 3.9007975467330764,
+            "reference_norm_mA": 3.900567068478557,
+            "relative_error_pct": 100.00590883967568
+          },
+          "primary_DM": {
+            "absolute_error_mA": 5.800297223493207,
+            "reference_norm_mA": 37.7039454570651,
+            "relative_error_pct": 15.383793799771494
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 4.58982111328915,
+            "reference_norm_mA": 41.82374975023117,
+            "relative_error_pct": 10.974198011176131
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 6.640332727530593,
+            "reference_norm_mA": 6.640332727530593,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 3.9241999894533843,
+            "reference_norm_mA": 40.122497842421524,
+            "relative_error_pct": 9.78054757424481
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.3819583212618377,
+            "reference_norm_mA": 5.796697040146189,
+            "relative_error_pct": 6.589240710986079
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.15818818668738038,
+            "reference_norm_mA": 3.900567068478557,
+            "relative_error_pct": 4.055517669872621
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.533520590424151,
+            "reference_norm_mA": 37.7039454570651,
+            "relative_error_pct": 9.371752869863192
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 4.259343575002116,
+            "reference_norm_mA": 41.82374975023117,
+            "relative_error_pct": 10.184030844767985
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.9241999894533843,
+            "reference_norm_mA": 6.640332727530593,
+            "relative_error_pct": 59.096436134650084
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 0.5431811452763626,
+            "reference_norm_mA": 40.122497842421524,
+            "relative_error_pct": 1.3538069025753856
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.36855137378221187,
+            "reference_norm_mA": 5.796697040146189,
+            "relative_error_pct": 6.3579547323197225
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.16368459004186411,
+            "reference_norm_mA": 3.900567068478557,
+            "relative_error_pct": 4.19643060017195
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.42478914378987714,
+            "reference_norm_mA": 37.7039454570651,
+            "relative_error_pct": 1.126643746802574
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.4970140202769104,
+            "reference_norm_mA": 41.82374975023117,
+            "relative_error_pct": 1.1883535628561457
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.5431811452763626,
+            "reference_norm_mA": 6.640332727530593,
+            "relative_error_pct": 8.180029037164843
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.7822165736299956,
+            "reference_norm_mA": 40.122497842421524,
+            "relative_error_pct": 1.949570978113327
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.736999184672571,
+            "reference_norm_mA": 5.796697040146189,
+            "relative_error_pct": 12.714122880121822
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.3342328620157045,
+            "reference_norm_mA": 3.900567068478557,
+            "relative_error_pct": 8.568827458877006
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.5442148848153017,
+            "reference_norm_mA": 37.7039454570651,
+            "relative_error_pct": 1.443389751969113
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.5221841543068139,
+            "reference_norm_mA": 41.82374975023117,
+            "relative_error_pct": 1.2485350008673664
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.7822165736299956,
+            "reference_norm_mA": 6.640332727530593,
+            "relative_error_pct": 11.779779805113568
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.47997072300881344,
+            "reference_norm_mA": 40.122497842421524,
+            "relative_error_pct": 1.1962633156436744
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0002688916149208062,
+            "reference_norm_mA": 5.796697040146189,
+            "relative_error_pct": 0.004638703956038126
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.00010637526262106545,
+            "reference_norm_mA": 3.900567068478557,
+            "relative_error_pct": 0.0027271742993656006
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.4798818836446381,
+            "reference_norm_mA": 37.7039454570651,
+            "relative_error_pct": 1.2727630433029815
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.48005945884075657,
+            "reference_norm_mA": 41.82374975023117,
+            "relative_error_pct": 1.147815443874932
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.47997072300881344,
+            "reference_norm_mA": 6.640332727530593,
+            "relative_error_pct": 7.2281125465124845
+          }
+        }
+      },
+      "h21_40_out_of_band": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 5.363431976180718,
+            "reference_norm_mA": 20.933823829786107,
+            "relative_error_pct": 25.62088999979666
+          },
+          "primary_CM": {
+            "absolute_error_mA": 6.689972876801494,
+            "reference_norm_mA": 13.85887106007765,
+            "relative_error_pct": 48.272134489171094
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 3.095578582403888,
+            "reference_norm_mA": 9.304601604727367,
+            "relative_error_pct": 33.26932967050545
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.476596334594401,
+            "reference_norm_mA": 14.573327953757381,
+            "relative_error_pct": 10.132183529251439
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.007037506114178,
+            "reference_norm_mA": 19.632222353638983,
+            "relative_error_pct": 5.1295135516204855
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 18.250382155166964,
+            "reference_norm_mA": 20.75584171830419,
+            "relative_error_pct": 87.92889444262957
+          },
+          "primary_CM": {
+            "absolute_error_mA": 11.392226017658754,
+            "reference_norm_mA": 13.858803948495048,
+            "relative_error_pct": 82.2020865580962
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 9.304654713220586,
+            "reference_norm_mA": 9.304529463475252,
+            "relative_error_pct": 100.00134611584417
+          },
+          "primary_DM": {
+            "absolute_error_mA": 15.820132382873012,
+            "reference_norm_mA": 14.358406585685142,
+            "relative_error_pct": 110.1802786295602
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 14.125044992422751,
+            "reference_norm_mA": 19.41147536307444,
+            "relative_error_pct": 72.76646791769458
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 18.250382155166964,
+            "reference_norm_mA": 18.250382155166964,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 13.012215574642683,
+            "reference_norm_mA": 20.75584171830419,
+            "relative_error_pct": 62.69182310812985
+          },
+          "primary_CM": {
+            "absolute_error_mA": 6.3535559653981055,
+            "reference_norm_mA": 13.858803948495048,
+            "relative_error_pct": 45.844908326941514
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 2.4803598254560155,
+            "reference_norm_mA": 9.304529463475252,
+            "relative_error_pct": 26.657552487663345
+          },
+          "primary_DM": {
+            "absolute_error_mA": 11.211920697116836,
+            "reference_norm_mA": 14.358406585685142,
+            "relative_error_pct": 78.08610677103094
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 12.899941253134772,
+            "reference_norm_mA": 19.41147536307444,
+            "relative_error_pct": 66.4552333702246
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 13.012215574642683,
+            "reference_norm_mA": 18.250382155166964,
+            "relative_error_pct": 71.29831838046593
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 4.730724270891374,
+            "reference_norm_mA": 20.75584171830419,
+            "relative_error_pct": 22.79225451367475
+          },
+          "primary_CM": {
+            "absolute_error_mA": 6.101725036020841,
+            "reference_norm_mA": 13.858803948495048,
+            "relative_error_pct": 44.027789545889625
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 2.3200425468168833,
+            "reference_norm_mA": 9.304529463475252,
+            "relative_error_pct": 24.93454995144209
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.7125201351039081,
+            "reference_norm_mA": 14.358406585685142,
+            "relative_error_pct": 4.962390017665799
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.2799115114838453,
+            "reference_norm_mA": 19.41147536307444,
+            "relative_error_pct": 6.593581824896021
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.730724270891374,
+            "reference_norm_mA": 18.250382155166964,
+            "relative_error_pct": 25.92123403592419
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 5.41443330001987,
+            "reference_norm_mA": 20.75584171830419,
+            "relative_error_pct": 26.086310415659902
+          },
+          "primary_CM": {
+            "absolute_error_mA": 6.689719810285851,
+            "reference_norm_mA": 13.858803948495048,
+            "relative_error_pct": 48.27054221379833
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 3.0955023589378903,
+            "reference_norm_mA": 9.304529463475252,
+            "relative_error_pct": 33.268768411011266
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.6788135818377075,
+            "reference_norm_mA": 14.358406585685142,
+            "relative_error_pct": 11.69219977035216
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.2162544486431852,
+            "reference_norm_mA": 19.41147536307444,
+            "relative_error_pct": 6.265646613120456
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.41443330001987,
+            "reference_norm_mA": 18.250382155166964,
+            "relative_error_pct": 29.667506433485613
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.3458771827173283,
+            "reference_norm_mA": 20.75584171830419,
+            "relative_error_pct": 1.6664088472610854
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0006616011481944076,
+            "reference_norm_mA": 13.858803948495048,
+            "relative_error_pct": 0.004773869019672886
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.0002537918726246446,
+            "reference_norm_mA": 9.304529463475252,
+            "relative_error_pct": 0.0027276164111350244
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.3458117817329167,
+            "reference_norm_mA": 14.358406585685142,
+            "relative_error_pct": 2.4084272838302243
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.34594184560018704,
+            "reference_norm_mA": 19.41147536307444,
+            "relative_error_pct": 1.7821512230763066
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.3458771827173282,
+            "reference_norm_mA": 18.250382155166964,
+            "relative_error_pct": 1.895177754507486
+          }
+        }
+      }
+    },
+    "H2": {
+      "h1_20": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.6198394670714179,
+            "reference_norm_mA": 850.7151798573797,
+            "relative_error_pct": 0.07286098587959046
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.7895789327885823,
+            "reference_norm_mA": 6.503463668975648,
+            "relative_error_pct": 12.140898649979661
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.35772159954008365,
+            "reference_norm_mA": 4.392130696464232,
+            "relative_error_pct": 8.144602796725923
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.10985703698262898,
+            "reference_norm_mA": 851.2078104227974,
+            "relative_error_pct": 0.012906018440792111
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.07024049703044456,
+            "reference_norm_mA": 850.1860455823928,
+            "relative_error_pct": 0.008261779571120642
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 8.926025006871331,
+            "reference_norm_mA": 849.4381767399764,
+            "relative_error_pct": 1.0508151447970178
+          },
+          "primary_CM": {
+            "absolute_error_mA": 4.775722079662217,
+            "reference_norm_mA": 6.503497198380717,
+            "relative_error_pct": 73.43313810992811
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 4.39239115860586,
+            "reference_norm_mA": 4.392142765630848,
+            "relative_error_pct": 100.00565539392197
+          },
+          "primary_DM": {
+            "absolute_error_mA": 8.016476954483178,
+            "reference_norm_mA": 849.932517332384,
+            "relative_error_pct": 0.9431898169567462
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 7.278964254099106,
+            "reference_norm_mA": 848.9072751448325,
+            "relative_error_pct": 0.8574510393796823
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 8.926025006871331,
+            "reference_norm_mA": 8.926025006871331,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 6.334822543418317,
+            "reference_norm_mA": 849.4381767399764,
+            "relative_error_pct": 0.7457661683785477
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.43350334668354235,
+            "reference_norm_mA": 6.503497198380717,
+            "relative_error_pct": 6.665695908833156
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.22613630297160087,
+            "reference_norm_mA": 4.392142765630848,
+            "relative_error_pct": 5.1486555660519535
+          },
+          "primary_DM": {
+            "absolute_error_mA": 6.17129230835324,
+            "reference_norm_mA": 849.932517332384,
+            "relative_error_pct": 0.7260920346620678
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 6.4758043345174,
+            "reference_norm_mA": 848.9072751448325,
+            "relative_error_pct": 0.7628400090472259
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 6.334822543418317,
+            "reference_norm_mA": 8.926025006871331,
+            "relative_error_pct": 70.97025314786501
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 3.871404235495522,
+            "reference_norm_mA": 849.4381767399764,
+            "relative_error_pct": 0.45576056521893377
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.40663534189372935,
+            "reference_norm_mA": 6.503497198380717,
+            "relative_error_pct": 6.252564266422319
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.24422089955886186,
+            "reference_norm_mA": 4.392142765630848,
+            "relative_error_pct": 5.560404399190429
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.857239660573274,
+            "reference_norm_mA": 849.932517332384,
+            "relative_error_pct": 0.45382893134618346
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.8564553103941654,
+            "reference_norm_mA": 848.9072751448325,
+            "relative_error_pct": 0.45428463429486027
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.871404235495522,
+            "reference_norm_mA": 8.926025006871331,
+            "relative_error_pct": 43.37209712627157
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 4.014092593467845,
+            "reference_norm_mA": 849.4381767399764,
+            "relative_error_pct": 0.4725585337915192
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.7895692111814424,
+            "reference_norm_mA": 6.503497198380717,
+            "relative_error_pct": 12.140686573648937
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.3577150498257158,
+            "reference_norm_mA": 4.392142765630848,
+            "relative_error_pct": 8.144431292736833
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.9684465034483054,
+            "reference_norm_mA": 849.932517332384,
+            "relative_error_pct": 0.4669131281038351
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.9655934550856626,
+            "reference_norm_mA": 848.9072751448325,
+            "relative_error_pct": 0.4671409435628986
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.014092593467845,
+            "reference_norm_mA": 8.926025006871331,
+            "relative_error_pct": 44.97066264521736
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 3.9564627437880353,
+            "reference_norm_mA": 849.4381767399764,
+            "relative_error_pct": 0.4657740671572333
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0004422534703093442,
+            "reference_norm_mA": 6.503497198380717,
+            "relative_error_pct": 0.006800240806122886
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.00019479963887288036,
+            "reference_norm_mA": 4.392142765630848,
+            "relative_error_pct": 0.004435184584554392
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.9558521353807787,
+            "reference_norm_mA": 849.932517332384,
+            "relative_error_pct": 0.46543132010017674
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.9570732284649006,
+            "reference_norm_mA": 848.9072751448325,
+            "relative_error_pct": 0.46613727368395824
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.9564627437880353,
+            "reference_norm_mA": 8.926025006871331,
+            "relative_error_pct": 44.32502419321385
+          }
+        }
+      },
+      "h1_5": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.007681018273520939,
+            "reference_norm_mA": 848.1486098971291,
+            "relative_error_pct": 0.0009056217488174108
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.008944292072520815,
+            "reference_norm_mA": 1.204024081825063,
+            "relative_error_pct": 0.7428665429152408
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.004947249916486196,
+            "reference_norm_mA": 0.8433922885666365,
+            "relative_error_pct": 0.5865894179438319
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.0034917114833960244,
+            "reference_norm_mA": 848.7786085095306,
+            "relative_error_pct": 0.00041138071204781284
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.0011525588654387315,
+            "reference_norm_mA": 847.5168680875611,
+            "relative_error_pct": 0.00013599243965957915
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 4.6575605359940315,
+            "reference_norm_mA": 846.9233611573377,
+            "relative_error_pct": 0.5499388433009312
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.8469653723770906,
+            "reference_norm_mA": 1.2041159225994083,
+            "relative_error_pct": 70.3391888173597
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.8434613807510044,
+            "reference_norm_mA": 0.8434366136350299,
+            "relative_error_pct": 100.00293645255306
+          },
+          "primary_DM": {
+            "absolute_error_mA": 4.806750842554791,
+            "reference_norm_mA": 847.5546864906785,
+            "relative_error_pct": 0.5671316458006107
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 4.341901563563187,
+            "reference_norm_mA": 846.2902879481107,
+            "relative_error_pct": 0.5130510919711045
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.6575605359940315,
+            "reference_norm_mA": 4.6575605359940315,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 4.158938155391164,
+            "reference_norm_mA": 846.9233611573377,
+            "relative_error_pct": 0.49106428587681084
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.09198797119675672,
+            "reference_norm_mA": 1.2041159225994083,
+            "relative_error_pct": 7.639461406521054
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.09540743288017431,
+            "reference_norm_mA": 0.8434366136350299,
+            "relative_error_pct": 11.311749020354814
+          },
+          "primary_DM": {
+            "absolute_error_mA": 4.162624595944513,
+            "reference_norm_mA": 847.5546864906785,
+            "relative_error_pct": 0.49113345277812875
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 4.153134390900551,
+            "reference_norm_mA": 846.2902879481107,
+            "relative_error_pct": 0.49074584100097757
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.158938155391164,
+            "reference_norm_mA": 4.6575605359940315,
+            "relative_error_pct": 89.29434460916889
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 3.735601981140735,
+            "reference_norm_mA": 846.9233611573377,
+            "relative_error_pct": 0.44107910496599834
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.07583719792070272,
+            "reference_norm_mA": 1.2041159225994083,
+            "relative_error_pct": 6.298164196432825
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.07911601656292416,
+            "reference_norm_mA": 0.8434366136350299,
+            "relative_error_pct": 9.380197075148446
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.737151849035728,
+            "reference_norm_mA": 847.5546864906785,
+            "relative_error_pct": 0.4409334180558306
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.7324428670226952,
+            "reference_norm_mA": 846.2902879481107,
+            "relative_error_pct": 0.4410357675345962
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.735601981140735,
+            "reference_norm_mA": 4.6575605359940315,
+            "relative_error_pct": 80.20511923080075
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 3.7889469883628877,
+            "reference_norm_mA": 846.9233611573377,
+            "relative_error_pct": 0.4473777867203021
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.00899876521359234,
+            "reference_norm_mA": 1.2041159225994083,
+            "relative_error_pct": 0.7473337944212285
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.0049731825627912715,
+            "reference_norm_mA": 0.8434366136350299,
+            "relative_error_pct": 0.5896332317561989
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.7884126671192626,
+            "reference_norm_mA": 847.5546864906785,
+            "relative_error_pct": 0.44698150190228797
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.7894672863792507,
+            "reference_norm_mA": 846.2902879481107,
+            "relative_error_pct": 0.44777393057021553
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.7889469883628877,
+            "reference_norm_mA": 4.6575605359940315,
+            "relative_error_pct": 81.35046145040043
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 3.7885932268818765,
+            "reference_norm_mA": 846.9233611573377,
+            "relative_error_pct": 0.44733601653220284
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0001920120628245712,
+            "reference_norm_mA": 1.2041159225994083,
+            "relative_error_pct": 0.015946310419188005
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 9.340965825117755e-05,
+            "reference_norm_mA": 0.8434366136350299,
+            "relative_error_pct": 0.011074887755773618
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.788008651030628,
+            "reference_norm_mA": 847.5546864906785,
+            "relative_error_pct": 0.44693383346329824
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 3.789177706531248,
+            "reference_norm_mA": 846.2902879481107,
+            "relative_error_pct": 0.44773971301482984
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.7885932268818765,
+            "reference_norm_mA": 4.6575605359940315,
+            "relative_error_pct": 81.34286602618043
+          }
+        }
+      },
+      "h6_10": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.044049230427159615,
+            "reference_norm_mA": 52.43726641760139,
+            "relative_error_pct": 0.08400367417393405
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.05319434035808773,
+            "reference_norm_mA": 1.9194739519100004,
+            "relative_error_pct": 2.77129784986954
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.028721577632730852,
+            "reference_norm_mA": 1.3379639288688292,
+            "relative_error_pct": 2.146663076112469
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.01366428723029749,
+            "reference_norm_mA": 51.28769926214211,
+            "relative_error_pct": 0.02664242581921344
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.006276128511500805,
+            "reference_norm_mA": 53.51103807038381,
+            "relative_error_pct": 0.011728661483348028
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 2.9919652594790613,
+            "reference_norm_mA": 51.90040538256549,
+            "relative_error_pct": 5.76482059711258
+          },
+          "primary_CM": {
+            "absolute_error_mA": 1.3618652546441143,
+            "reference_norm_mA": 1.9195068953574894,
+            "relative_error_pct": 70.94870343721689
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 1.338058975332304,
+            "reference_norm_mA": 1.3379786356268908,
+            "relative_error_pct": 100.00600455816512
+          },
+          "primary_DM": {
+            "absolute_error_mA": 2.8934486905587145,
+            "reference_norm_mA": 50.74150430263248,
+            "relative_error_pct": 5.702331316985811
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.4262291956220956,
+            "reference_norm_mA": 52.98234805389883,
+            "relative_error_pct": 4.5793161019475725
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.9919652594790613,
+            "reference_norm_mA": 2.9919652594790613,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 2.0316862639199074,
+            "reference_norm_mA": 51.90040538256549,
+            "relative_error_pct": 3.9145865026372144
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.10465324756330883,
+            "reference_norm_mA": 1.9195068953574894,
+            "relative_error_pct": 5.452090212148896
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.12784081431453234,
+            "reference_norm_mA": 1.3379786356268908,
+            "relative_error_pct": 9.554772468742323
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.9907748700985586,
+            "reference_norm_mA": 50.74150430263248,
+            "relative_error_pct": 3.923365886484522
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.065191998472674,
+            "reference_norm_mA": 52.98234805389883,
+            "relative_error_pct": 3.8978868893688112
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.0316862639199074,
+            "reference_norm_mA": 2.9919652594790613,
+            "relative_error_pct": 67.9047411223501
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 0.805773611960223,
+            "reference_norm_mA": 51.90040538256549,
+            "relative_error_pct": 1.552538185435639
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.11102666479710971,
+            "reference_norm_mA": 1.9195068953574894,
+            "relative_error_pct": 5.784124301175385
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.1328499147877283,
+            "reference_norm_mA": 1.3379786356268908,
+            "relative_error_pct": 9.929150679262031
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.80195625963701,
+            "reference_norm_mA": 50.74150430263248,
+            "relative_error_pct": 1.580473954524451
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.7908428193622196,
+            "reference_norm_mA": 52.98234805389883,
+            "relative_error_pct": 1.4926533995014657
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.805773611960223,
+            "reference_norm_mA": 2.9919652594790613,
+            "relative_error_pct": 26.93124893102931
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.9243271510936463,
+            "reference_norm_mA": 51.90040538256549,
+            "relative_error_pct": 1.7809632589192617
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.05322130980624084,
+            "reference_norm_mA": 1.9195068953574894,
+            "relative_error_pct": 2.77265530720216
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.028733475994794293,
+            "reference_norm_mA": 1.3379786356268908,
+            "relative_error_pct": 2.14752875940591
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.9238971809905622,
+            "reference_norm_mA": 50.74150430263248,
+            "relative_error_pct": 1.8207918619839385
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.9227769194096967,
+            "reference_norm_mA": 52.98234805389883,
+            "relative_error_pct": 1.7416685996455983
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.9243271510936463,
+            "reference_norm_mA": 2.9919652594790613,
+            "relative_error_pct": 30.89364584582721
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.9192618030181963,
+            "reference_norm_mA": 51.90040538256549,
+            "relative_error_pct": 1.7712035122696692
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.00020041807904292816,
+            "reference_norm_mA": 1.9195068953574894,
+            "relative_error_pct": 0.010441123161769223
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 9.499827124721672e-05,
+            "reference_norm_mA": 1.3379786356268908,
+            "relative_error_pct": 0.007100133643218199
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.9191197913414325,
+            "reference_norm_mA": 50.74150430263248,
+            "relative_error_pct": 1.81137671019688
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.9194037660075873,
+            "reference_norm_mA": 52.98234805389883,
+            "relative_error_pct": 1.7353020388456164
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.9192618030181963,
+            "reference_norm_mA": 2.9919652594790613,
+            "relative_error_pct": 30.724347487184776
+          }
+        }
+      },
+      "h11_20": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.6182245807119257,
+            "reference_norm_mA": 40.13210510290706,
+            "relative_error_pct": 1.5404738403995237
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.7877342527126429,
+            "reference_norm_mA": 6.09598109019463,
+            "relative_error_pct": 12.922189899501351
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.3565323806810074,
+            "reference_norm_mA": 4.097481424906719,
+            "relative_error_pct": 8.701256789446555
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.10894798658078708,
+            "reference_norm_mA": 38.71927382833979,
+            "relative_error_pct": 0.28137920939272576
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.06995004819192562,
+            "reference_norm_mA": 40.841635798632424,
+            "relative_error_pct": 0.17127141659264264
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 7.002085129653433,
+            "reference_norm_mA": 39.65330188544723,
+            "relative_error_pct": 17.65826500371007
+          },
+          "primary_CM": {
+            "absolute_error_mA": 4.498387941069609,
+            "reference_norm_mA": 6.095988347508833,
+            "relative_error_pct": 73.79259415592396
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 4.097715359552589,
+            "reference_norm_mA": 4.097480435959308,
+            "relative_error_pct": 100.00573336705209
+          },
+          "primary_DM": {
+            "absolute_error_mA": 5.725993693190968,
+            "reference_norm_mA": 38.23136366593766,
+            "relative_error_pct": 14.97721541722708
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 5.314567086328958,
+            "reference_norm_mA": 40.3631157521767,
+            "relative_error_pct": 13.166890085888268
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 7.002085129653433,
+            "reference_norm_mA": 7.002085129653433,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 4.324981040563257,
+            "reference_norm_mA": 39.65330188544723,
+            "relative_error_pct": 10.906988409332255
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.41050098966432336,
+            "reference_norm_mA": 6.095988347508833,
+            "relative_error_pct": 6.7339529911023766
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.16028654175655535,
+            "reference_norm_mA": 4.097480435959308,
+            "relative_error_pct": 3.911831777154754
+          },
+          "primary_DM": {
+            "absolute_error_mA": 4.098075236615562,
+            "reference_norm_mA": 38.23136366593766,
+            "relative_error_pct": 10.719144816345525
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 4.519125857897509,
+            "reference_norm_mA": 40.3631157521767,
+            "relative_error_pct": 11.196176939471783
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.324981040563257,
+            "reference_norm_mA": 7.002085129653433,
+            "relative_error_pct": 61.7670445371652
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 0.6194977638205441,
+            "reference_norm_mA": 39.65330188544723,
+            "relative_error_pct": 1.562285445005779
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.3837630784645607,
+            "reference_norm_mA": 6.095988347508833,
+            "relative_error_pct": 6.295338123823483
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.1890381015706837,
+            "reference_norm_mA": 4.097480435959308,
+            "relative_error_pct": 4.613520540859541
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.5185171298783537,
+            "reference_norm_mA": 38.23136366593766,
+            "relative_error_pct": 1.356261143099973
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.5618589151575144,
+            "reference_norm_mA": 40.3631157521767,
+            "relative_error_pct": 1.3920107620215483
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.6194977638205441,
+            "reference_norm_mA": 7.002085129653433,
+            "relative_error_pct": 8.847332649484741
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.9499680973908138,
+            "reference_norm_mA": 39.65330188544723,
+            "relative_error_pct": 2.3956847279329656
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.7877220662472417,
+            "reference_norm_mA": 6.095988347508833,
+            "relative_error_pct": 12.921974605957864
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.3565244895996179,
+            "reference_norm_mA": 4.097480435959308,
+            "relative_error_pct": 8.701066305790619
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.7368250221722136,
+            "reference_norm_mA": 38.23136366593766,
+            "relative_error_pct": 1.927278944613451
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.7171833053581688,
+            "reference_norm_mA": 40.3631157521767,
+            "relative_error_pct": 1.7768284038367197
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.9499680973908138,
+            "reference_norm_mA": 7.002085129653433,
+            "relative_error_pct": 13.56693156111103
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.6746232591004101,
+            "reference_norm_mA": 39.65330188544723,
+            "relative_error_pct": 1.701304121027049
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.00034431394587389793,
+            "reference_norm_mA": 6.095988347508833,
+            "relative_error_pct": 0.0056482054466951885
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.0001421156694754067,
+            "reference_norm_mA": 4.097480435959308,
+            "relative_error_pct": 0.003468367249010047
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.6745186327139304,
+            "reference_norm_mA": 38.23136366593766,
+            "relative_error_pct": 1.764307019252088
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.6747277664445764,
+            "reference_norm_mA": 40.3631157521767,
+            "relative_error_pct": 1.6716444057175883
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.6746232591004101,
+            "reference_norm_mA": 7.002085129653433,
+            "relative_error_pct": 9.634605215572416
+          }
+        }
+      },
+      "h21_40_out_of_band": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 6.1901423799231825,
+            "reference_norm_mA": 22.950904794887972,
+            "relative_error_pct": 26.971234621224866
+          },
+          "primary_CM": {
+            "absolute_error_mA": 7.617633067554513,
+            "reference_norm_mA": 15.956424169796902,
+            "relative_error_pct": 47.7402266729255
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 3.8659799358849183,
+            "reference_norm_mA": 11.115904353036372,
+            "relative_error_pct": 34.77881612780254
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.5695997947055167,
+            "reference_norm_mA": 16.34326869245829,
+            "relative_error_pct": 9.603952699069426
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.094507850742857,
+            "reference_norm_mA": 20.204326971760388,
+            "relative_error_pct": 5.4171952981787115
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 20.291175120218384,
+            "reference_norm_mA": 22.70690478320966,
+            "relative_error_pct": 89.36125515099901
+          },
+          "primary_CM": {
+            "absolute_error_mA": 13.074685974147433,
+            "reference_norm_mA": 15.956271915014867,
+            "relative_error_pct": 81.9407317936475
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 11.115814393452712,
+            "reference_norm_mA": 11.115783280569413,
+            "relative_error_pct": 100.0002798982538
+          },
+          "primary_DM": {
+            "absolute_error_mA": 16.804215731942087,
+            "reference_norm_mA": 16.048429406298606,
+            "relative_error_pct": 104.7094099148846
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 15.702648381748563,
+            "reference_norm_mA": 19.886973422119087,
+            "relative_error_pct": 78.95946783075321
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 20.291175120218384,
+            "reference_norm_mA": 20.291175120218384,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 14.380466465263108,
+            "reference_norm_mA": 22.70690478320966,
+            "relative_error_pct": 63.33080885553616
+          },
+          "primary_CM": {
+            "absolute_error_mA": 7.239221786164329,
+            "reference_norm_mA": 15.956271915014867,
+            "relative_error_pct": 45.369130237447344
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 3.136936583389053,
+            "reference_norm_mA": 11.115783280569413,
+            "relative_error_pct": 28.220562637924708
+          },
+          "primary_DM": {
+            "absolute_error_mA": 12.420681520818086,
+            "reference_norm_mA": 16.048429406298606,
+            "relative_error_pct": 77.39499739422028
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 14.038361687819592,
+            "reference_norm_mA": 19.886973422119087,
+            "relative_error_pct": 70.59073992730117
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 14.380466465263108,
+            "reference_norm_mA": 20.291175120218384,
+            "relative_error_pct": 70.87054534822987
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 5.421446518983686,
+            "reference_norm_mA": 22.70690478320966,
+            "relative_error_pct": 23.87576189156572
+          },
+          "primary_CM": {
+            "absolute_error_mA": 6.939986619773836,
+            "reference_norm_mA": 15.956271915014867,
+            "relative_error_pct": 43.49378511933794
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 2.861411354892103,
+            "reference_norm_mA": 11.115783280569413,
+            "relative_error_pct": 25.741877856632023
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.7819411768739258,
+            "reference_norm_mA": 16.048429406298606,
+            "relative_error_pct": 4.872384437613774
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.3496827359658792,
+            "reference_norm_mA": 19.886973422119087,
+            "relative_error_pct": 6.786767937572179
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.421446518983686,
+            "reference_norm_mA": 20.291175120218384,
+            "relative_error_pct": 26.71824813922032
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 6.259986401433661,
+            "reference_norm_mA": 22.70690478320966,
+            "relative_error_pct": 27.568646899257406
+          },
+          "primary_CM": {
+            "absolute_error_mA": 7.617260257896127,
+            "reference_norm_mA": 15.956271915014867,
+            "relative_error_pct": 47.73834576439047
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 3.8658560207788257,
+            "reference_norm_mA": 11.115783280569413,
+            "relative_error_pct": 34.77808016945068
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.8604466267349573,
+            "reference_norm_mA": 16.048429406298606,
+            "relative_error_pct": 11.592702186824456
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.3950273228233043,
+            "reference_norm_mA": 19.886973422119087,
+            "relative_error_pct": 7.0147794398503045
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 6.259986401433662,
+            "reference_norm_mA": 20.291175120218384,
+            "relative_error_pct": 30.85078298494468
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.4861481490364746,
+            "reference_norm_mA": 22.70690478320966,
+            "relative_error_pct": 2.1409705711892126
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0008266213486183065,
+            "reference_norm_mA": 15.956271915014867,
+            "relative_error_pct": 0.005180541877331978
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.0003373098817489007,
+            "reference_norm_mA": 11.115783280569413,
+            "relative_error_pct": 0.0030345129374600563
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.48607098032395957,
+            "reference_norm_mA": 16.048429406298606,
+            "relative_error_pct": 3.0287760130171297
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.4862244858388711,
+            "reference_norm_mA": 19.886973422119087,
+            "relative_error_pct": 2.444939586926147
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.4861481490364747,
+            "reference_norm_mA": 20.291175120218384,
+            "relative_error_pct": 2.3958600039485662
+          }
+        }
+      }
+    },
+    "H3": {
+      "h1_20": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.7527294135452285,
+            "reference_norm_mA": 1323.6808827392208,
+            "relative_error_pct": 0.05686638096544333
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.9600194662201118,
+            "reference_norm_mA": 7.996136091558956,
+            "relative_error_pct": 12.006042108682307
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.4352851304873133,
+            "reference_norm_mA": 5.4059649774962555,
+            "relative_error_pct": 8.051941370306718
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.12266693157739889,
+            "reference_norm_mA": 1324.1615751690695,
+            "relative_error_pct": 0.009263743479472038
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.08393714067543483,
+            "reference_norm_mA": 1323.1648116748727,
+            "relative_error_pct": 0.006343664820498553
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 10.504278879009064,
+            "reference_norm_mA": 1322.7330552875944,
+            "relative_error_pct": 0.7941344504107201
+          },
+          "primary_CM": {
+            "absolute_error_mA": 5.865955677299839,
+            "reference_norm_mA": 7.994156366238568,
+            "relative_error_pct": 73.37804526908327
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 5.405231653398992,
+            "reference_norm_mA": 5.4056205421285375,
+            "relative_error_pct": 99.9928058448329
+          },
+          "primary_DM": {
+            "absolute_error_mA": 9.00514663492008,
+            "reference_norm_mA": 1323.211365367074,
+            "relative_error_pct": 0.6805523947734494
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 8.71556758820827,
+            "reference_norm_mA": 1322.2193563833725,
+            "relative_error_pct": 0.6591620025929512
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 10.504278879009064,
+            "reference_norm_mA": 10.504278879009064,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 7.688641971181465,
+            "reference_norm_mA": 1322.7330552875944,
+            "relative_error_pct": 0.5812693604689395
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.5308205906733467,
+            "reference_norm_mA": 7.994156366238568,
+            "relative_error_pct": 6.640107678092741
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.2876185753614856,
+            "reference_norm_mA": 5.4056205421285375,
+            "relative_error_pct": 5.320731877495638
+          },
+          "primary_DM": {
+            "absolute_error_mA": 7.521606676722799,
+            "reference_norm_mA": 1323.211365367074,
+            "relative_error_pct": 0.5684357672242498
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 7.8288804294311625,
+            "reference_norm_mA": 1322.2193563833725,
+            "relative_error_pct": 0.5921014838903331
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 7.688641971181465,
+            "reference_norm_mA": 10.504278879009064,
+            "relative_error_pct": 73.19533363252427
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 5.175617380996977,
+            "reference_norm_mA": 1322.7330552875944,
+            "relative_error_pct": 0.39128207768812967
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.5174315956475432,
+            "reference_norm_mA": 7.994156366238568,
+            "relative_error_pct": 6.472622900307447
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.3060091325314546,
+            "reference_norm_mA": 5.4056205421285375,
+            "relative_error_pct": 5.660943644611786
+          },
+          "primary_DM": {
+            "absolute_error_mA": 5.153097840648951,
+            "reference_norm_mA": 1323.211365367074,
+            "relative_error_pct": 0.38943875298557634
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 5.163161448985359,
+            "reference_norm_mA": 1322.2193563833725,
+            "relative_error_pct": 0.3904920483926359
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.175617380996976,
+            "reference_norm_mA": 10.504278879009064,
+            "relative_error_pct": 49.27151535684689
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 5.264659878807278,
+            "reference_norm_mA": 1322.7330552875944,
+            "relative_error_pct": 0.3980137834888092
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.9584285224784163,
+            "reference_norm_mA": 7.994156366238568,
+            "relative_error_pct": 11.989114029919564
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.4350167644200886,
+            "reference_norm_mA": 5.4056205421285375,
+            "relative_error_pct": 8.047489849311448
+          },
+          "primary_DM": {
+            "absolute_error_mA": 5.20597449374263,
+            "reference_norm_mA": 1323.211365367074,
+            "relative_error_pct": 0.393434838152137
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 5.217594467905806,
+            "reference_norm_mA": 1322.2193563833725,
+            "relative_error_pct": 0.39460884025910326
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.264659878807278,
+            "reference_norm_mA": 10.504278879009064,
+            "relative_error_pct": 50.119193706174016
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 5.211509572345746,
+            "reference_norm_mA": 1322.7330552875944,
+            "relative_error_pct": 0.39399556482790377
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0030698892569825283,
+            "reference_norm_mA": 7.994156366238568,
+            "relative_error_pct": 0.0384016663715446
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.0005808526286447996,
+            "reference_norm_mA": 5.4056205421285375,
+            "relative_error_pct": 0.010745345962002745
+          },
+          "primary_DM": {
+            "absolute_error_mA": 5.207817844012142,
+            "reference_norm_mA": 1323.211365367074,
+            "relative_error_pct": 0.3935741469819853
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 5.215197751503029,
+            "reference_norm_mA": 1322.2193563833725,
+            "relative_error_pct": 0.39442757560046654
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.211509572345746,
+            "reference_norm_mA": 10.504278879009064,
+            "relative_error_pct": 49.61320650730268
+          }
+        }
+      },
+      "h1_5": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.009982961331920765,
+            "reference_norm_mA": 1321.1190753056492,
+            "relative_error_pct": 0.0007556443259750182
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.011851549116571056,
+            "reference_norm_mA": 1.6677780903553383,
+            "relative_error_pct": 0.7106190676750018
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.006557229386061878,
+            "reference_norm_mA": 1.1685674779281514,
+            "relative_error_pct": 0.561133996103308
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.0037204423652818334,
+            "reference_norm_mA": 1321.701232103512,
+            "relative_error_pct": 0.00028148890800084073
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.001421572661494154,
+            "reference_norm_mA": 1320.5350916561272,
+            "relative_error_pct": 0.00010765125974133048
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 5.814475167123217,
+            "reference_norm_mA": 1320.1996942274945,
+            "relative_error_pct": 0.4404239140901723
+          },
+          "primary_CM": {
+            "absolute_error_mA": 1.1721694856458855,
+            "reference_norm_mA": 1.6669937553657572,
+            "relative_error_pct": 70.31636932489279
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 1.1683092913752537,
+            "reference_norm_mA": 1.1683756423490825,
+            "relative_error_pct": 99.9943210923419
+          },
+          "primary_DM": {
+            "absolute_error_mA": 5.795791020777872,
+            "reference_norm_mA": 1320.7822997688684,
+            "relative_error_pct": 0.43881501302615217
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 5.593399813911249,
+            "reference_norm_mA": 1319.6152613258826,
+            "relative_error_pct": 0.4238659538001466
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.814475167123217,
+            "reference_norm_mA": 5.814475167123217,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 5.400248918056233,
+            "reference_norm_mA": 1320.1996942274945,
+            "relative_error_pct": 0.4090478843214814
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.1291763949749404,
+            "reference_norm_mA": 1.6669937553657572,
+            "relative_error_pct": 7.749062919950629
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.13290199315418808,
+            "reference_norm_mA": 1.1683756423490825,
+            "relative_error_pct": 11.374936992608081
+          },
+          "primary_DM": {
+            "absolute_error_mA": 5.41669375475361,
+            "reference_norm_mA": 1320.7822997688684,
+            "relative_error_pct": 0.4101125337386419
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 5.3805627995913055,
+            "reference_norm_mA": 1319.6152613258826,
+            "relative_error_pct": 0.40773723654765776
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 5.400248918056233,
+            "reference_norm_mA": 5.814475167123217,
+            "relative_error_pct": 92.8759477483171
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 4.935569555741051,
+            "reference_norm_mA": 1320.1996942274945,
+            "relative_error_pct": 0.373850227152875
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.10382726181291506,
+            "reference_norm_mA": 1.6669937553657572,
+            "relative_error_pct": 6.228413362600401
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.10777621591666352,
+            "reference_norm_mA": 1.1683756423490825,
+            "relative_error_pct": 9.224449056467284
+          },
+          "primary_DM": {
+            "absolute_error_mA": 4.935888233051635,
+            "reference_norm_mA": 1320.7822997688684,
+            "relative_error_pct": 0.37370944734157907
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 4.932981372043262,
+            "reference_norm_mA": 1319.6152613258826,
+            "relative_error_pct": 0.3738196667327758
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.935569555741051,
+            "reference_norm_mA": 5.814475167123217,
+            "relative_error_pct": 84.88417980780514
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 4.990475268919813,
+            "reference_norm_mA": 1320.1996942274945,
+            "relative_error_pct": 0.3780091217063911
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.011312619037217572,
+            "reference_norm_mA": 1.6669937553657572,
+            "relative_error_pct": 0.6786239600960865
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.006425898946533017,
+            "reference_norm_mA": 1.1683756423490825,
+            "relative_error_pct": 0.5499856992579373
+          },
+          "primary_DM": {
+            "absolute_error_mA": 4.986836708016882,
+            "reference_norm_mA": 1320.7822997688684,
+            "relative_error_pct": 0.37756689417245815
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 4.994094232135575,
+            "reference_norm_mA": 1319.6152613258826,
+            "relative_error_pct": 0.378450778685127
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.990475268919813,
+            "reference_norm_mA": 5.814475167123217,
+            "relative_error_pct": 85.82847334420573
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 4.99038874334843,
+            "reference_norm_mA": 1320.1996942274945,
+            "relative_error_pct": 0.37800256773037055
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0010945713322899082,
+            "reference_norm_mA": 1.6669937553657572,
+            "relative_error_pct": 0.06566139367749142
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.00028459771926085865,
+            "reference_norm_mA": 1.1683756423490825,
+            "relative_error_pct": 0.02435840914045927
+          },
+          "primary_DM": {
+            "absolute_error_mA": 4.986854093375987,
+            "reference_norm_mA": 1320.7822997688684,
+            "relative_error_pct": 0.3775682104650151
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 4.99392076346582,
+            "reference_norm_mA": 1319.6152613258826,
+            "relative_error_pct": 0.37843763328776464
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.99038874334843,
+            "reference_norm_mA": 5.814475167123217,
+            "relative_error_pct": 85.82698523790386
+          }
+        }
+      },
+      "h6_10": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.05503838710321248,
+            "reference_norm_mA": 66.28965365324761,
+            "relative_error_pct": 0.08302711519826454
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.06683757915443385,
+            "reference_norm_mA": 2.42083686017142,
+            "relative_error_pct": 2.7609286794196066
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.03610170147991181,
+            "reference_norm_mA": 1.6879932871704852,
+            "relative_error_pct": 2.1387348962997135
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.015067763015254254,
+            "reference_norm_mA": 65.10447885690759,
+            "relative_error_pct": 0.023143973010476777
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.007798447960482462,
+            "reference_norm_mA": 67.38941625555474,
+            "relative_error_pct": 0.011572214739046141
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 3.4468404427563453,
+            "reference_norm_mA": 65.85724798302157,
+            "relative_error_pct": 5.233805766747137
+          },
+          "primary_CM": {
+            "absolute_error_mA": 1.7169819225532599,
+            "reference_norm_mA": 2.420097449705487,
+            "relative_error_pct": 70.94680930151006
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 1.687707087122172,
+            "reference_norm_mA": 1.6878407904462287,
+            "relative_error_pct": 99.99207843981414
+          },
+          "primary_DM": {
+            "absolute_error_mA": 3.11246015729302,
+            "reference_norm_mA": 64.64534158553867,
+            "relative_error_pct": 4.814670447946531
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.8770866706805975,
+            "reference_norm_mA": 66.98229883247852,
+            "relative_error_pct": 4.29529401174501
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 3.4468404427563453,
+            "reference_norm_mA": 3.4468404427563453,
+            "relative_error_pct": 99.99999999999999
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 2.443096780938225,
+            "reference_norm_mA": 65.85724798302157,
+            "relative_error_pct": 3.709685502752972
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.1331051736062027,
+            "reference_norm_mA": 2.420097449705487,
+            "relative_error_pct": 5.499992309086599
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.1615943369048338,
+            "reference_norm_mA": 1.6878407904462287,
+            "relative_error_pct": 9.57402723168645
+          },
+          "primary_DM": {
+            "absolute_error_mA": 2.405279872497196,
+            "reference_norm_mA": 64.64534158553867,
+            "relative_error_pct": 3.7207319406217874
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 2.4714859457542637,
+            "reference_norm_mA": 66.98229883247852,
+            "relative_error_pct": 3.689759815403475
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 2.443096780938225,
+            "reference_norm_mA": 3.4468404427563453,
+            "relative_error_pct": 70.87931169174011
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 1.117070366577954,
+            "reference_norm_mA": 65.85724798302157,
+            "relative_error_pct": 1.696199584388862
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.13544632735057865,
+            "reference_norm_mA": 2.420097449705487,
+            "relative_error_pct": 5.596730303858704
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.162601105744803,
+            "reference_norm_mA": 1.6878407904462287,
+            "relative_error_pct": 9.63367556141446
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.1133406867216318,
+            "reference_norm_mA": 64.64534158553867,
+            "relative_error_pct": 1.7222287939316714
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.100627137536241,
+            "reference_norm_mA": 66.98229883247852,
+            "relative_error_pct": 1.64316118843411
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 1.117070366577954,
+            "reference_norm_mA": 3.4468404427563453,
+            "relative_error_pct": 32.40853138199409
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 1.2131482060407728,
+            "reference_norm_mA": 65.85724798302157,
+            "relative_error_pct": 1.8420876109999775
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.06612595503715375,
+            "reference_norm_mA": 2.420097449705487,
+            "relative_error_pct": 2.732367452608197
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.035953700456720895,
+            "reference_norm_mA": 1.6878407904462287,
+            "relative_error_pct": 2.130159471215026
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.2099994324948093,
+            "reference_norm_mA": 64.64534158553867,
+            "relative_error_pct": 1.8717503888408402
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.2139576609157439,
+            "reference_norm_mA": 66.98229883247852,
+            "relative_error_pct": 1.8123559239909477
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 1.2131482060407728,
+            "reference_norm_mA": 3.4468404427563453,
+            "relative_error_pct": 35.19594904922988
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 1.2108654675897763,
+            "reference_norm_mA": 65.85724798302157,
+            "relative_error_pct": 1.8386214193188661
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0012091556090306464,
+            "reference_norm_mA": 2.420097449705487,
+            "relative_error_pct": 0.04996309587358948
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.0002879371606278836,
+            "reference_norm_mA": 1.6878407904462287,
+            "relative_error_pct": 0.017059497688271842
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.2100074321423613,
+            "reference_norm_mA": 64.64534158553867,
+            "relative_error_pct": 1.8717627635106242
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.211722257944438,
+            "reference_norm_mA": 66.98229883247852,
+            "relative_error_pct": 1.8090186199415652
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 1.2108654675897763,
+            "reference_norm_mA": 3.4468404427563453,
+            "relative_error_pct": 35.129722065738555
+          }
+        }
+      },
+      "h11_20": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.750648177540095,
+            "reference_norm_mA": 48.79702871448038,
+            "relative_error_pct": 1.5383071414701572
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.9576166531122257,
+            "reference_norm_mA": 7.436145341001466,
+            "relative_error_pct": 12.877863586556234
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.43373588128766943,
+            "reference_norm_mA": 5.000958513116472,
+            "relative_error_pct": 8.67305497836206
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.121681128072257,
+            "reference_norm_mA": 47.656448074317396,
+            "relative_error_pct": 0.25532983046177193
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.08356199450314404,
+            "reference_norm_mA": 49.10047999847991,
+            "relative_error_pct": 0.1701856977889646
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 8.040587308218385,
+            "reference_norm_mA": 48.562596719985464,
+            "relative_error_pct": 16.557160966043153
+          },
+          "primary_CM": {
+            "absolute_error_mA": 5.485200796925504,
+            "reference_norm_mA": 7.434433143244561,
+            "relative_error_pct": 73.7810225909387
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 5.000322731051493,
+            "reference_norm_mA": 5.000682480417372,
+            "relative_error_pct": 99.99280599463599
+          },
+          "primary_DM": {
+            "absolute_error_mA": 6.149314118594573,
+            "reference_norm_mA": 47.3646900670223,
+            "relative_error_pct": 12.982907963491641
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 6.033023221881062,
+            "reference_norm_mA": 48.91789155104172,
+            "relative_error_pct": 12.332958413765867
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 8.040587308218385,
+            "reference_norm_mA": 8.040587308218385,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 4.8973263218837015,
+            "reference_norm_mA": 48.562596719985464,
+            "relative_error_pct": 10.08456436158459
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.4973600016319582,
+            "reference_norm_mA": 7.434433143244561,
+            "relative_error_pct": 6.689951904186452
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.1973544410164154,
+            "reference_norm_mA": 5.000682480417372,
+            "relative_error_pct": 3.9465501316920966
+          },
+          "primary_DM": {
+            "absolute_error_mA": 4.631265971793682,
+            "reference_norm_mA": 47.3646900670223,
+            "relative_error_pct": 9.777887209312077
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 5.121783864819324,
+            "reference_norm_mA": 48.91789155104172,
+            "relative_error_pct": 10.470164805601181
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 4.8973263218837015,
+            "reference_norm_mA": 8.040587308218385,
+            "relative_error_pct": 60.90756973533616
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 1.0859660358563192,
+            "reference_norm_mA": 48.562596719985464,
+            "relative_error_pct": 2.2362190434709612
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.48847686566104115,
+            "reference_norm_mA": 7.434433143244561,
+            "relative_error_pct": 6.570465511616107
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.23576843912174822,
+            "reference_norm_mA": 5.000682480417372,
+            "relative_error_pct": 4.714725240904923
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.9756522030997986,
+            "reference_norm_mA": 47.3646900670223,
+            "relative_error_pct": 2.059872452916349
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.0547752535405557,
+            "reference_norm_mA": 48.91789155104172,
+            "relative_error_pct": 2.156215691430581
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 1.0859660358563192,
+            "reference_norm_mA": 8.040587308218385,
+            "relative_error_pct": 13.506053652900949
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 1.1576146422721327,
+            "reference_norm_mA": 48.562596719985464,
+            "relative_error_pct": 2.3837577074945164
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.9560777245711267,
+            "reference_norm_mA": 7.434433143244561,
+            "relative_error_pct": 12.860129429503106
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.4334808237658504,
+            "reference_norm_mA": 5.000682480417372,
+            "relative_error_pct": 8.66843326812605
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.877229417220164,
+            "reference_norm_mA": 47.3646900670223,
+            "relative_error_pct": 1.8520746488129889
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.8992339126030694,
+            "reference_norm_mA": 48.91789155104172,
+            "relative_error_pct": 1.838251576449885
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 1.1576146422721327,
+            "reference_norm_mA": 8.040587308218385,
+            "relative_error_pct": 14.397140381635063
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.8886264863885179,
+            "reference_norm_mA": 48.562596719985464,
+            "relative_error_pct": 1.8298578461781725
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.0026007837975917107,
+            "reference_norm_mA": 7.434433143244561,
+            "relative_error_pct": 0.03498294688351542
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.0004165166334309391,
+            "reference_norm_mA": 5.000682480417372,
+            "relative_error_pct": 0.008329195766018229
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.8879949109936912,
+            "reference_norm_mA": 47.3646900670223,
+            "relative_error_pct": 1.874803592585858
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.8892537124517644,
+            "reference_norm_mA": 48.91789155104172,
+            "relative_error_pct": 1.8178496338582026
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.8886264863885178,
+            "reference_norm_mA": 8.040587308218385,
+            "relative_error_pct": 11.051760926471646
+          }
+        }
+      },
+      "h21_40_out_of_band": {
+        "fixed_projection_vs_full_teacher_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 8.528304873334022,
+            "reference_norm_mA": 27.648462767107517,
+            "relative_error_pct": 30.845493817037344
+          },
+          "primary_CM": {
+            "absolute_error_mA": 9.761972588816889,
+            "reference_norm_mA": 21.68052646367478,
+            "relative_error_pct": 45.02645544688616
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 6.886080097758545,
+            "reference_norm_mA": 16.847523815219514,
+            "relative_error_pct": 40.87295066790695
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.3249618875935383,
+            "reference_norm_mA": 20.29465906882418,
+            "relative_error_pct": 6.528623531443749
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.9971138771131245,
+            "reference_norm_mA": 19.05564256596881,
+            "relative_error_pct": 5.23264368368168
+          }
+        },
+        "M0_RL_ground": {
+          "four_terminal": {
+            "absolute_error_mA": 22.763142317376143,
+            "reference_norm_mA": 27.698366737476007,
+            "relative_error_pct": 82.18225476297674
+          },
+          "primary_CM": {
+            "absolute_error_mA": 17.601783420601272,
+            "reference_norm_mA": 21.67717809093427,
+            "relative_error_pct": 81.19960700956094
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 16.846714115603554,
+            "reference_norm_mA": 16.847554983896686,
+            "relative_error_pct": 99.99500895949627
+          },
+          "primary_DM": {
+            "absolute_error_mA": 14.687705784302855,
+            "reference_norm_mA": 20.286980191275596,
+            "relative_error_pct": 72.39966542984693
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 15.065126585507603,
+            "reference_norm_mA": 19.211905570367648,
+            "relative_error_pct": 78.415576894902
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 22.763142317376143,
+            "reference_norm_mA": 22.763142317376143,
+            "relative_error_pct": 100.0
+          }
+        },
+        "M1_diagonal3": {
+          "four_terminal": {
+            "absolute_error_mA": 14.555325038867085,
+            "reference_norm_mA": 27.698366737476007,
+            "relative_error_pct": 52.54939822561332
+          },
+          "primary_CM": {
+            "absolute_error_mA": 9.213650145060233,
+            "reference_norm_mA": 21.67717809093427,
+            "relative_error_pct": 42.50391866694828
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 5.866737043876532,
+            "reference_norm_mA": 16.847554983896686,
+            "relative_error_pct": 34.822483437413354
+          },
+          "primary_DM": {
+            "absolute_error_mA": 11.633508120853817,
+            "reference_norm_mA": 20.286980191275596,
+            "relative_error_pct": 57.34470094201995
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 13.00255783446507,
+            "reference_norm_mA": 19.211905570367648,
+            "relative_error_pct": 67.67968844548224
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 14.555325038867085,
+            "reference_norm_mA": 22.763142317376143,
+            "relative_error_pct": 63.94251213619283
+          }
+        },
+        "M2_six6": {
+          "four_terminal": {
+            "absolute_error_mA": 7.786899080444533,
+            "reference_norm_mA": 27.698366737476007,
+            "relative_error_pct": 28.113206653115853
+          },
+          "primary_CM": {
+            "absolute_error_mA": 9.07165441794284,
+            "reference_norm_mA": 21.67717809093427,
+            "relative_error_pct": 41.84887156385335
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 5.779663029962568,
+            "reference_norm_mA": 16.847554983896686,
+            "relative_error_pct": 34.305648715715215
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.423185765035952,
+            "reference_norm_mA": 20.286980191275596,
+            "relative_error_pct": 7.015266696262623
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 1.8832732775030132,
+            "reference_norm_mA": 19.211905570367648,
+            "relative_error_pct": 9.80263655057604
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 7.786899080444533,
+            "reference_norm_mA": 22.763142317376143,
+            "relative_error_pct": 34.20836619072771
+          }
+        },
+        "projected_reference_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 8.515439048430999,
+            "reference_norm_mA": 27.698366737476007,
+            "relative_error_pct": 30.74346992781193
+          },
+          "primary_CM": {
+            "absolute_error_mA": 9.761960086656616,
+            "reference_norm_mA": 21.67717809093427,
+            "relative_error_pct": 45.0333527994551
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 6.88627034568381,
+            "reference_norm_mA": 16.847554983896686,
+            "relative_error_pct": 40.87400428291155
+          },
+          "primary_DM": {
+            "absolute_error_mA": 1.1866643466456943,
+            "reference_norm_mA": 20.286980191275596,
+            "relative_error_pct": 5.849388797431856
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.9490248132508678,
+            "reference_norm_mA": 19.211905570367648,
+            "relative_error_pct": 4.939774504797897
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 8.515439048431,
+            "reference_norm_mA": 22.763142317376143,
+            "relative_error_pct": 37.40889078363657
+          }
+        },
+        "full_teacher_replay_audit": {
+          "four_terminal": {
+            "absolute_error_mA": 0.6404264579075052,
+            "reference_norm_mA": 27.698366737476007,
+            "relative_error_pct": 2.312145203280183
+          },
+          "primary_CM": {
+            "absolute_error_mA": 0.012704689322913663,
+            "reference_norm_mA": 21.67717809093427,
+            "relative_error_pct": 0.05860859411505671
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.001205492254481396,
+            "reference_norm_mA": 16.847554983896686,
+            "relative_error_pct": 0.0071552949708942075
+          },
+          "primary_DM": {
+            "absolute_error_mA": 0.6399088430739684,
+            "reference_norm_mA": 20.286980191275596,
+            "relative_error_pct": 3.1542833730826083
+          },
+          "secondary_DM": {
+            "absolute_error_mA": 0.6408165932536972,
+            "reference_norm_mA": 19.211905570367648,
+            "relative_error_pct": 3.335518129144304
+          },
+          "increment_vs_fixed_background": {
+            "absolute_error_mA": 0.6404264579075052,
+            "reference_norm_mA": 22.763142317376143,
+            "relative_error_pct": 2.8134360756451384
+          }
+        }
+      }
+    }
+  }
+}

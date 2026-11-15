@@ -1,0 +1,286 @@
+\documentclass[11pt,a4paper]{ctexart}
+\usepackage[a4paper,margin=22mm,headheight=15pt]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{DeepBlue}{HTML}{2F6F9F}
+\definecolor{Teal}{HTML}{278C82}
+\definecolor{WarmRed}{HTML}{C34F53}
+\definecolor{SoftGray}{HTML}{F2F4F5}
+\definecolor{MidGray}{HTML}{666666}
+
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.35em}
+\renewcommand{\arraystretch}{1.28}
+\pagestyle{plain}
+
+\newcommand{\key}[1]{\textcolor{DeepBlue}{\textbf{#1}}}
+\newcommand{\warn}[1]{\textcolor{WarmRed}{\textbf{#1}}}
+\newcommand{\good}[1]{\textcolor{Teal}{\textbf{#1}}}
+\newcommand{\resultbox}[2]{%
+  \begin{center}
+  \fcolorbox{#1}{white}{\parbox{0.91\textwidth}{\vspace{0.4em}#2\vspace{0.4em}}}
+  \end{center}}
+
+\title{\textbf{EXP20--28 与两篇逐匝研究文章的对应关系}\\[0.6em]
+\large 从高保真教师模型到物理可辨识模态}
+\author{高频变压器研究实验总结}
+\date{2026年9月21日}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\vfill
+\resultbox{DeepBlue}{
+\textbf{核心结论：}EXP20--22建立两篇逐匝工作的共同基础；EXP20与EXP26A支撑“逐匝正向建模”；EXP23--25与EXP27--28则把反向任务从“逐边硬辨识”收敛到“少量物理模态的可辨识性筛选与在线更新”。}
+\vfill
+\begin{center}
+\small 本报告只讨论EXP20--28。EXP1--20总体上仍主要服务于第一篇“端口在线参数辨识”。
+\end{center}
+\clearpage
+
+\section{整体路线}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig01_exp20_28_roadmap.png}
+  \caption{EXP20--28实验演进及其与两篇逐匝文章的对应关系。}
+\end{figure}
+
+这九个实验并非平行排列，而是构成一条逐步收敛的证据链：
+
+\begin{enumerate}
+  \item EXP20--22建立COMSOL教师矩阵、多几何数据和模型失配基线；
+  \item EXP23首次尝试动态逐边更新，但定位精度不足；
+  \item EXP24证明失败主要来自观测低秩，而非网络容量不足；
+  \item EXP25证明多窗口能够恢复两端口导纳，但不会自动增加内部可辨识维数；
+  \item EXP26A形成“电容图可稀疏、磁耦合需模态化”的正向建模方向；
+  \item EXP27跑通低维在线更新，同时暴露“外部等效、内部错误”；
+  \item EXP28进一步用物理模态和条件Fisher信息收敛反向辨识目标。
+\end{enumerate}
+
+\section{两篇文章的明确边界}
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries}p{2.4cm} X X}
+\toprule
+ & 文章二：逐匝正向建模 & 文章三：逐匝反向辨识 \\
+\midrule
+核心对象 & 完整逐匝 $\mathbf C,\mathbf L$ 网络以及内部电压、电流、位移电流 & 内部电容空间模态、磁耦合模态及其运行变化 \\
+核心问题 & 如何在保持关键内部物理量的同时压缩模型并提高求解效率 & 有限端口测量下哪些内部变化可辨，以及如何增强并恢复 \\
+主要实验 & EXP20、EXP26A；EXP21提供多几何数据 & EXP23、24、25、27、28；EXP20--22提供先验和基线 \\
+主要指标 & 内部状态误差、谐振保持、计算时间、内存和规模扩展 & 模态误差、区域定位、内部电压/电流误差和Fisher有效秩 \\
+不能混淆 & 正向模型准确不等于在线可反演 & 端口拟合准确不等于内部参数真实 \\
+\bottomrule
+\end{tabularx}
+\caption{两篇逐匝文章的科学问题与评价标准。}
+\end{table}
+
+\resultbox{Teal}{\textbf{文章二解决“内部模型怎么表示和计算”；文章三解决“如何从外部看见内部变化”。}两篇文章可以共享COMSOL矩阵与物理求解器，但不能共享同一套成功标准。}
+
+\clearpage
+\section{EXP20--28逐项对应关系}
+
+\small
+\begin{longtable}{p{1.1cm} p{2.35cm} p{5.15cm} p{5.15cm}}
+\toprule
+实验 & 定位 & 已跑出的关键结果 & 对后续文章的意义 \\
+\midrule
+\endfirsthead
+\toprule
+实验 & 定位 & 已跑出的关键结果 & 对后续文章的意义 \\
+\midrule
+\endhead
+EXP20 & COMSOL逐匝教师模型 & 4+4匝、$8\times8$ Maxwell电容和电感矩阵；$C$最小特征值$2.12\times10^{-12}$ F，$L$最小特征值$1.30\times10^{-8}$ H；KCL残差$2.12\times10^{-13}$ A。 & 两篇文章共同基础；为正向模型提供真值，为反演提供标称先验。仍局限于准静态、线性磁芯和小规模。\\
+EXP21 & COMSOL到GNN最小闭环 & 12个几何；WW间距相关系数$-0.977$，IT间距相关系数$-0.986$；测试端口误差从7.60\%降至5.86\%。 & 证明几何--耦合关系和低维闭环可运行，但只是仿真到仿真，不能称为逐匝辨识成功。\\
+EXP22 & 模型失配反演 & 纯物理参数MAE 0.0515、端口误差5.22\%；GNN正则物理MAE 0.0548、端口误差5.24\%；GNN直接MAE 0.0733。 & 证明AI未超过纯物理反演；后续应优先改进模型、观测和信息量，而非继续扩大网络。\\
+EXP23 & 静态边筛选与动态逐边更新 & 静态重要边Recall：$C=0.853$、$M=0.882$；动态变化边F1：$C=0.307$、$M=0.107$；随机F1为0.143。 & 静态边重要度可服务于正向压缩；动态M边定位低于随机基线，不能称为参数辨识。\\
+EXP24 & Fisher低秩审计 & 前四奇异值约为5.33、0.672、0.110和$1.12\times10^{-6}$；56维逐边空间只有约3个强独立方向。 & 给出反演信息上限；失败主要来自两端口观测低秩，而非单纯算法能力不足。\\
+EXP25 & DAB时域可观测性 & 多窗口条件数2.41、$Y$误差0.054\%；重复窗口条件数$1.28\times10^7$，单窗口$3.37\times10^{16}$。 & 多独立运行窗口解决两端口矩阵恢复，但内部参数误差几乎未改善。\\
+EXP26A & 任务保持图压缩 & 保留80\% C边时，4+4到32+32的位移电流误差为3.35\%--7.14\%；直接删20\% M边时部分端口/节点误差可接近99\%/90\%。 & 文章二核心起点：C可稀疏，M必须采用PSD保持的低秩/模态表示。当前尚未获得计算加速。\\
+EXP27 & 在线低维模态辨识 & 三坐标报告中，物理和GNN+物理端口误差约0.612\%和0.569\%，但C尺度MAE约0.332和0.339；$\|J_C\|=0.0166$，$\|J_{M1}\|=7.378$。 & 证明磁模态较可见，电容方向弱约444倍；低端口误差可能来自参数补偿。\\
+EXP28 & 物理模态Fisher筛选 & 7个物理候选；WW上/中/下相关系数0.997--0.999；推荐3模态为TC+L1+L2；3/4/5模态条件数为435/1017/2197。 & 文章三当前关键结果：物理命名不等于独立可辨；现有两端口只能看见聚合WW变化，无法可靠轴向定位。\\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\clearpage
+\section{关键实验结果总览}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig02_key_evidence_dashboard.png}
+  \caption{能力提升与信息边界同时出现：闭环能够改善端口响应，但模型失配下AI未超过纯物理；静态结构可学不等于动态逐边可辨；独立运行窗口是恢复两端口矩阵的必要条件。}
+\end{figure}
+
+\subsection{EXP23：静态结构学习不等于动态辨识}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\textwidth]{../../experiments/experiment23_edge_selection_measurement_update_20260917/figures/exp23_summary.png}
+  \caption{EXP23静态边重要性、动态变化边定位和端口响应结果。}
+\end{figure}
+
+静态Recall达到0.85以上，只能证明网络能够学习COMSOL图中的结构贡献度。动态C边F1仅为0.307，动态M边F1为0.107，说明当前还没有实现可靠逐边变化定位。
+
+\clearpage
+\subsection{EXP24：逐边反演失败的根本原因}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{../../experiments/experiment24_fisher_identifiable_graph_modes_20260917/figures/exp24_summary.png}
+  \caption{EXP24 Fisher/Jacobian谱、响应重构及噪声放大。}
+\end{figure}
+
+Fisher-3与Fisher-8几乎没有差别，说明第4--8个模态在当前噪声和正则化条件下不提供稳定增量信息。即使预先知道真实变化边，oracle-8仍存在明显误差，因此信息上限不能通过扩大GNN消除。
+
+\resultbox{WarmRed}{\textbf{边界结论：}当前两端口观测可以拟合外部响应，却不足以唯一恢复56条内部变化边。继续增加训练轮数或网络规模，不会从根本上改变这一事实。}
+
+\clearpage
+\section{文章二：逐匝正向建模的现有基础}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig03_forward_model_evidence.png}
+  \caption{EXP20与EXP26A共同形成的结构化压缩证据。}
+\end{figure}
+
+现有结果支持一个清晰的新模型方向：
+
+\[
+\boxed{\text{稀疏电容图}\;\mathbf C_{\mathrm{sparse}}
++\text{PSD保持的低秩磁模态}\;\mathbf U_r\mathbf\Lambda_r\mathbf U_r^T}
+\]
+
+电容耦合主要具有局部性，因此可以按照内部任务贡献进行稀疏化；磁耦合则代表全局磁通结构，不能将互感项看作彼此独立的边随意删除。
+
+\subsection{为什么不能只看端口误差}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{../../experiments/experiment26a_task_preserving_graph_sparsification_20260920/figures/displacement_current_error_pct_mean_C_only.png}
+  \caption{EXP26A中C边稀疏后的跨绕组位移电流误差。}
+\end{figure}
+
+在C-only稀疏中，端口和节点电压误差可以接近零，但局部位移电流仍存在3\%--8\%误差。这说明文章二的主指标必须包含内部电压、局部位移电流和关键谐振，而不能只报告端口保持效果。
+
+\subsection{文章二仍需补齐的工作}
+
+\begin{itemize}
+  \item 用真实COMSOL模型扩展至16、32或更多匝，而不是只做矩阵物理扩展；
+  \item 覆盖分层、交错、平面和非对称绕组结构；
+  \item 正式提出任务保持的C图稀疏算法与PSD保持的L矩阵降阶算法；
+  \item 引入稀疏/低秩求解器，报告时间、内存和规模增长率；
+  \item 利用内部抽头电压或局部电流完成内部量实验验证。
+\end{itemize}
+
+\clearpage
+\section{文章三：逐匝反向辨识的路线收敛}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig04_inverse_model_evidence.png}
+  \caption{EXP24、EXP27和EXP28共同给出的反向辨识证据。}
+\end{figure}
+
+合理的逆问题不再是直接恢复所有$C_{ij}$和$M_{ij}$，而是：
+
+\begin{align*}
+\text{物理先验定义模态}
+&\rightarrow \text{Fisher筛选}
+\rightarrow \text{在线多窗口或附加观测增强}\\
+&\rightarrow \hat{\mathbf z}
+\rightarrow (\mathbf C(\hat{\mathbf z}),\mathbf L(\hat{\mathbf z}))
+\rightarrow \text{内部状态重构}.
+\end{align*}
+
+\subsection{EXP27：端口拟合会产生误导}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.94\textwidth]{../../experiments/experiment27_online_modal_identification_20260920/figures/exp27_summary.png}
+  \caption{EXP27不同低维估计器的参数误差、端口误差和估计范数。}
+\end{figure}
+
+优化器可以利用强磁模态补偿弱电容方向的错误，从而形成
+
+\[
+Y_{\mathrm{port}}(\hat{\boldsymbol\theta})
+\approx Y_{\mathrm{port}}(\boldsymbol\theta_{\mathrm{true}}),
+\qquad
+\hat{\boldsymbol\theta}\neq\boldsymbol\theta_{\mathrm{true}}.
+\]
+
+因此低端口误差只能证明估计参数在外部行为上近似等效，不能证明内部逐匝参数被真实恢复。
+
+\clearpage
+\subsection{EXP28：物理意义与可辨识性必须同时满足}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{../../experiments/experiment28_physical_mode_fisher_20260921/figures/exp28_physical_mode_fisher.png}
+  \caption{EXP28物理模态的边际灵敏度、相关性和聚合奇异谱。}
+\end{figure}
+
+上部、中部和下部WW电容模态具有清楚的空间含义，但在现有两端口观测下几乎共线。当前最合理的3模态组合为
+
+\[
+\boxed{C_{\mathrm{TC,reference}}+L_{\mathrm{mode,1}}+L_{\mathrm{mode,2}}}.
+\]
+
+如果要恢复WW聚合变化，可以增加一个代表性WW方向；如果要进一步区分上、中、下区域，则必须增加共模/对地电流、第三端口、内部抽头或非对称边界条件。
+
+\subsection{文章三仍需补齐的工作}
+
+\begin{itemize}
+  \item 用绕组位移、绝缘间距和介电常数变化等真实机制生成内部真值；
+  \item 对目标模态计算条件Fisher信息，区分目标灵敏度与干扰参数补偿；
+  \item 比较自然PWM、多工况等待和小扰动注入三种在线策略；
+  \item 逐步增加共模电流、对地电流、第三端口或内部抽头，验证有效秩是否上升；
+  \item 以模态误差、区域定位、内部电压和位移电流误差作为主要成功标准；
+  \item 最后再比较Gauss--Newton、GNN和混合估计器。
+\end{itemize}
+
+\clearpage
+\section{结果版本与论文表达注意事项}
+
+\subsection{EXP27结果版本不一致}
+
+EXP27阶段报告与README描述三坐标模型，并记录端口误差0.612\%和0.569\%等结果；当前\texttt{results/summary.json}中则包含一次后续五维运行指标。本文正文采用阶段报告明确说明的三坐标正式表，同时保留原始图作为核对。
+
+正式写论文前必须：
+
+\begin{enumerate}
+  \item 固定代码版本、数据版本、随机种子和配置文件；
+  \item 统一README、阶段报告、JSON和绘图所读取的结果；
+  \item 对最终配置完整重跑并生成唯一可追溯的结果包。
+\end{enumerate}
+
+\subsection{推荐的严谨表述}
+
+\begin{itemize}
+  \item 不说“逐匝参数辨识已经成功”，而说“已识别当前观测支持的低维内部耦合模态”；
+  \item 不把静态边重要性称为参数辨识，而称为“结构贡献度排序”；
+  \item 不把低端口误差作为内部正确性的证据；
+  \item 不把EXP28的模态称为普适模态，它们只在当前几何族、频率、噪声和观测条件下成立；
+  \item 不把EXP26A称为计算加速，因为当前仍使用稠密求解器。
+\end{itemize}
+
+\section{最终归纳}
+
+\resultbox{Teal}{\textbf{文章二建议主线：}建立面向内部状态保持的“稀疏电容图--低秩磁模态”逐匝正向模型，并通过大规模COMSOL与内部抽头实验验证精度和加速收益。}
+
+\resultbox{DeepBlue}{\textbf{文章三建议主线：}以离线物理模型定义候选内部模态，通过Fisher筛选、DAB多窗口和附加观测增强，在线辨识少量可观测模态并恢复完整逐匝内部状态。}
+
+\resultbox{WarmRed}{\textbf{当前最重要的科学边界：}多窗口可以解决两端口导纳恢复，却不能自动解决内部非唯一性；物理命名的模态也不一定独立可辨。下一阶段的重点应是新增信息，而不是继续堆叠网络。}
+
+\end{document}

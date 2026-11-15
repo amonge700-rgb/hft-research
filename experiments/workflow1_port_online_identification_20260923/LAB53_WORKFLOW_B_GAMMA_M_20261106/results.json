@@ -1,0 +1,497 @@
+{
+  "protocol": "Saved H0 h1-20 fit, H2/H3 h11-20 frozen; 5 ns BE; no new simulation.",
+  "warning": "Magnetic and ground nominal backgrounds still originate from the 56-turn teacher; mathematical feasibility only.",
+  "input_sha256": {
+    "H0": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+    "H2": "220fcb8efe7302bbb8da5b8a56281e6babdba9ed9c5d27ab4e1778623dc9c0ef",
+    "H3": "3bda5a1ab8f9c349e655c7f2df7b375f6a63e7480d29b319fea99342742f8b12"
+  },
+  "teacher_matrix_sha256": {
+    "LAB30_L56_100KHZ_20261020.csv": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+    "LAB30_R56_100KHZ_20261020.csv": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61",
+    "LAB29_CNODE_IW56_20261020.csv": "27f1120abd9642d346ad68c7944cf2f459c963dced7b22f35c06418da7334f79"
+  },
+  "design": {
+    "column_order": [
+      "Mpp",
+      "Mss",
+      "Mcc",
+      "Mps",
+      "Mpc",
+      "Msc",
+      "gamma_m"
+    ],
+    "coefficient_units": [
+      "pF",
+      "pF",
+      "pF",
+      "pF",
+      "pF",
+      "pF",
+      "dimensionless"
+    ],
+    "real_observations": 160,
+    "column_norms_native_units_A": [
+      0.0006297991920240758,
+      0.0005365444489017027,
+      3.533509296363029e-05,
+      0.0008273614493807477,
+      0.0004481301694001268,
+      0.0003826710211305695,
+      1.3045777380674843
+    ],
+    "rank_full_scaled": 7,
+    "singular_values_full_scaled": [
+      1.4178738231148538,
+      1.3760374070468429,
+      1.1708403371327938,
+      0.9942481634970619,
+      0.792243672149877,
+      0.32862722976808106,
+      0.03335383414824527
+    ],
+    "condition_full_scaled": 42.510069961160596,
+    "rank_capacitance_only_scaled": 6,
+    "singular_values_capacitance_only_scaled": [
+      1.417864064968391,
+      1.3751754914771477,
+      1.0000516165074265,
+      0.9942481400473251,
+      0.32983197534724923,
+      0.03364712890789636
+    ],
+    "rank_capacitance_after_gamma_projection": 6,
+    "singular_values_capacitance_after_gamma_projection": [
+      1.41785679670835,
+      1.3746247686048136,
+      0.9942481656090738,
+      0.9281084709827842,
+      0.32878164397462095,
+      0.03335421748064593
+    ],
+    "minimum_singular_retained_fraction": 0.9912946085815456,
+    "schur_eigenvalues_scaled": [
+      0.0011125038237455717,
+      0.10809736941465388,
+      0.8613853339100007,
+      0.9885294148170067,
+      1.889593254461838,
+      2.010317895972062
+    ],
+    "capacitance_eigenvalues_scaled": [
+      0.0011321292837453275,
+      0.10878913196146905,
+      0.9885293639875651,
+      1.0001032356791169,
+      1.8911076323594134,
+      2.0103385067286887
+    ],
+    "conditional_information_diagonal_fraction": [
+      0.9246643045498163,
+      0.936884954175142,
+      0.9999999999999993,
+      0.9980503826460094,
+      0.9997612370939593,
+      0.9996748939343832
+    ],
+    "capacitance_column_cosine_with_gamma": [
+      -0.27447348769996793,
+      0.2512270801980905,
+      8.639490830968683e-14,
+      0.044154471506187794,
+      0.01545195476435856,
+      -0.018030697868249537
+    ],
+    "ls_parameter_correlation": [
+      [
+        1.0000000000000002,
+        0.9581220750583052,
+        0.9398184680976029,
+        -0.9799286981230693,
+        0.946380464576869,
+        -0.9462607081513433,
+        -0.052957822988348724
+      ],
+      [
+        0.9581220750583053,
+        1.0,
+        0.9258803752930155,
+        -0.9804095007429641,
+        0.9323558526616423,
+        -0.9325890818199039,
+        -0.1524633378087162
+      ],
+      [
+        0.9398184680976028,
+        0.9258803752930154,
+        1.0,
+        -0.9430861682578927,
+        0.9931098780419639,
+        -0.9914692628487466,
+        -0.13366195447540816
+      ],
+      [
+        -0.9799286981230695,
+        -0.9804095007429641,
+        -0.9430861682578929,
+        1.0,
+        -0.9496816513011788,
+        0.9499085077521972,
+        0.10318514412765607
+      ],
+      [
+        0.9463804645768689,
+        0.9323558526616424,
+        0.993109878041964,
+        -0.9496816513011787,
+        0.9999999999999999,
+        -0.9984436368540307,
+        -0.134608000413055
+      ],
+      [
+        -0.946260708151343,
+        -0.9325890818199039,
+        -0.9914692628487466,
+        0.9499085077521969,
+        -0.9984436368540307,
+        1.0,
+        0.13500698092603158
+      ],
+      [
+        -0.05295782298834866,
+        -0.15246333780871615,
+        -0.13366195447540813,
+        0.10318514412765599,
+        -0.13460800041305496,
+        0.13500698092603153,
+        1.0
+      ]
+    ],
+    "note": "Unit-column Gram information, not a noise-calibrated Fisher matrix or real confidence interval."
+  },
+  "fits": {
+    "LAB51_fixed_six": {
+      "capacitance_coefficients_pF": [
+        16.645852897204993,
+        17.4385295439743,
+        132.633010719422,
+        -13.368704888532763,
+        0.9249868208714049,
+        -0.6858064612789151
+      ],
+      "gamma_m": 0.0,
+      "minimum_energy_eigenvalue_pF": 3.667344238850669,
+      "energy_eigenvalues_pF": [
+        3.667344238850669,
+        30.404138189183527,
+        132.64591073256707
+      ]
+    },
+    "joint_unconstrained": {
+      "capacitance_coefficients_pF": [
+        16.93225948755281,
+        18.380354801853468,
+        152.97211425850628,
+        -13.95851516349214,
+        4.712079201141863,
+        -4.691659424585984
+      ],
+      "gamma_m": -0.0005268364195119726,
+      "minimum_energy_eigenvalue_pF": 3.678789890847651,
+      "energy_eigenvalues_pF": [
+        3.678789890847651,
+        31.27056885889874,
+        153.3353697981662
+      ]
+    },
+    "joint_psd": {
+      "capacitance_coefficients_pF": [
+        16.93225948755152,
+        18.380354801851997,
+        152.97211425846902,
+        -13.958515163490775,
+        4.7120792011347845,
+        -4.691659424578474
+      ],
+      "gamma_m": -0.0005268364195119546,
+      "minimum_energy_eigenvalue_pF": 3.678789890847643,
+      "energy_eigenvalues_pF": [
+        3.678789890847643,
+        31.27056885889701,
+        153.33536979812789
+      ]
+    }
+  },
+  "psd_solver": {
+    "iterations": 100,
+    "normalized_projected_gradient": 8.587252262107783e-15,
+    "objective_A2_half": 4.742237895319179e-06
+  },
+  "magnetic_scale_reparameterization": {
+    "-0.005": {
+      "max_capacitance_shift_pF": 2.5011104298755527e-12,
+      "fitted_gamma": 0.004495641789435184,
+      "effective_magnetic_scale": 0.9994731635804881,
+      "psd_max_capacitance_shift_pF": 7.389644451905042e-12,
+      "psd_effective_magnetic_scale": 0.9994731635804881
+    },
+    "0.005": {
+      "max_capacitance_shift_pF": 6.423306331271306e-12,
+      "fitted_gamma": -0.005499339720907317,
+      "effective_magnetic_scale": 0.999473163580488,
+      "psd_max_capacitance_shift_pF": 5.586642259913788e-13,
+      "psd_effective_magnetic_scale": 0.999473163580488
+    }
+  },
+  "scores": {
+    "H0": {
+      "LAB51_fixed_six": {
+        "four_terminal": {
+          "absolute_error_mA": 3.1434722284418464,
+          "reference_norm_mA": 1302.5604263354692,
+          "relative_error_pct": 0.24133024195165112
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.39803068004475467,
+          "reference_norm_mA": 6.411798669466102,
+          "relative_error_pct": 6.207785062563387
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.23391465193639446,
+          "reference_norm_mA": 4.33732021559467,
+          "relative_error_pct": 5.393068537927248
+        },
+        "primary_DM": {
+          "absolute_error_mA": 3.1252141593949427,
+          "reference_norm_mA": 1303.0188116549193,
+          "relative_error_pct": 0.23984413206020533
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 3.1277351667365054,
+          "reference_norm_mA": 1302.078869145433,
+          "relative_error_pct": 0.24021088436749363
+        }
+      },
+      "joint_unconstrained": {
+        "four_terminal": {
+          "absolute_error_mA": 3.0796876125084856,
+          "reference_norm_mA": 1302.5604263354692,
+          "relative_error_pct": 0.23643337769539488
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.41227673080411537,
+          "reference_norm_mA": 6.411798669466102,
+          "relative_error_pct": 6.429969998394301
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.2562196801992642,
+          "reference_norm_mA": 4.33732021559467,
+          "relative_error_pct": 5.907326816176406
+        },
+        "primary_DM": {
+          "absolute_error_mA": 3.061246410565799,
+          "reference_norm_mA": 1303.0188116549193,
+          "relative_error_pct": 0.23493493594906856
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 3.059755115657276,
+          "reference_norm_mA": 1302.078869145433,
+          "relative_error_pct": 0.2349899985448211
+        }
+      },
+      "joint_psd": {
+        "four_terminal": {
+          "absolute_error_mA": 3.0796876125084873,
+          "reference_norm_mA": 1302.5604263354692,
+          "relative_error_pct": 0.23643337769539502
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.412276730804071,
+          "reference_norm_mA": 6.411798669466102,
+          "relative_error_pct": 6.42996999839361
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.25621968019925423,
+          "reference_norm_mA": 4.33732021559467,
+          "relative_error_pct": 5.907326816176175
+        },
+        "primary_DM": {
+          "absolute_error_mA": 3.061246410565765,
+          "reference_norm_mA": 1303.0188116549193,
+          "relative_error_pct": 0.23493493594906595
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 3.0597551156572864,
+          "reference_norm_mA": 1302.078869145433,
+          "relative_error_pct": 0.23498999854482186
+        }
+      }
+    },
+    "H2": {
+      "LAB51_fixed_six": {
+        "four_terminal": {
+          "absolute_error_mA": 0.6194977638205441,
+          "reference_norm_mA": 39.65330188544723,
+          "relative_error_pct": 1.562285445005779
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.3837630784645607,
+          "reference_norm_mA": 6.095988347508833,
+          "relative_error_pct": 6.295338123823483
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.1890381015706837,
+          "reference_norm_mA": 4.097480435959308,
+          "relative_error_pct": 4.613520540859541
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.5185171298783537,
+          "reference_norm_mA": 38.23136366593766,
+          "relative_error_pct": 1.356261143099973
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.5618589151575144,
+          "reference_norm_mA": 40.3631157521767,
+          "relative_error_pct": 1.3920107620215483
+        }
+      },
+      "joint_unconstrained": {
+        "four_terminal": {
+          "absolute_error_mA": 0.6610497812758432,
+          "reference_norm_mA": 39.65330188544723,
+          "relative_error_pct": 1.667073736218796
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.38596915519564384,
+          "reference_norm_mA": 6.095988347508833,
+          "relative_error_pct": 6.331527115752653
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.20712375514000206,
+          "reference_norm_mA": 4.097480435959308,
+          "relative_error_pct": 5.054905285752999
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.5472458703782254,
+          "reference_norm_mA": 38.23136366593766,
+          "relative_error_pct": 1.4314055736018532
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.6185653929035515,
+          "reference_norm_mA": 40.3631157521767,
+          "relative_error_pct": 1.532501595519651
+        }
+      },
+      "joint_psd": {
+        "four_terminal": {
+          "absolute_error_mA": 0.661049781275838,
+          "reference_norm_mA": 39.65330188544723,
+          "relative_error_pct": 1.6670737362187826
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.38596915519561154,
+          "reference_norm_mA": 6.095988347508833,
+          "relative_error_pct": 6.331527115752124
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.2071237551399695,
+          "reference_norm_mA": 4.097480435959308,
+          "relative_error_pct": 5.054905285752205
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.5472458703782408,
+          "reference_norm_mA": 38.23136366593766,
+          "relative_error_pct": 1.4314055736018934
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.6185653929035569,
+          "reference_norm_mA": 40.3631157521767,
+          "relative_error_pct": 1.5325015955196648
+        }
+      }
+    },
+    "H3": {
+      "LAB51_fixed_six": {
+        "four_terminal": {
+          "absolute_error_mA": 1.0859660358563192,
+          "reference_norm_mA": 48.562596719985464,
+          "relative_error_pct": 2.2362190434709612
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.48847686566104115,
+          "reference_norm_mA": 7.434433143244561,
+          "relative_error_pct": 6.570465511616107
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.23576843912174822,
+          "reference_norm_mA": 5.000682480417372,
+          "relative_error_pct": 4.714725240904923
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.9756522030997986,
+          "reference_norm_mA": 47.3646900670223,
+          "relative_error_pct": 2.059872452916349
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 1.0547752535405557,
+          "reference_norm_mA": 48.91789155104172,
+          "relative_error_pct": 2.156215691430581
+        }
+      },
+      "joint_unconstrained": {
+        "four_terminal": {
+          "absolute_error_mA": 1.0070131621457803,
+          "reference_norm_mA": 48.562596719985464,
+          "relative_error_pct": 2.0736394471495667
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.49395920774944857,
+          "reference_norm_mA": 7.434433143244561,
+          "relative_error_pct": 6.644208081934183
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.25350036450572866,
+          "reference_norm_mA": 5.000682480417372,
+          "relative_error_pct": 5.069315348423617
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.8518821749946524,
+          "reference_norm_mA": 47.3646900670223,
+          "relative_error_pct": 1.7985595889875268
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.997090589500809,
+          "reference_norm_mA": 48.91789155104172,
+          "relative_error_pct": 2.038294288420891
+        }
+      },
+      "joint_psd": {
+        "four_terminal": {
+          "absolute_error_mA": 1.0070131621457676,
+          "reference_norm_mA": 48.562596719985464,
+          "relative_error_pct": 2.073639447149541
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.4939592077494139,
+          "reference_norm_mA": 7.434433143244561,
+          "relative_error_pct": 6.644208081933716
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.2535003645057099,
+          "reference_norm_mA": 5.000682480417372,
+          "relative_error_pct": 5.069315348423242
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.8518821749946479,
+          "reference_norm_mA": 47.3646900670223,
+          "relative_error_pct": 1.7985595889875174
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.9970905895008055,
+          "reference_norm_mA": 48.91789155104172,
+          "relative_error_pct": 2.038294288420884
+        }
+      }
+    }
+  }
+}

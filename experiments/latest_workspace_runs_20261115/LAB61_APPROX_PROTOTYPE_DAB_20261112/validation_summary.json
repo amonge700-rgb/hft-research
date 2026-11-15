@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETED_APPROXIMATE_ENGINEERING_MODEL",
+  "sample_count": 16001,
+  "time_step_s": 4.999999999999105e-9,
+  "all_values_finite": true,
+  "last_two_cycle_rms_relative_drift_max": 0.00140732634805057,
+  "last_cycle_common_mode_voltage_rms_V": {
+    "primary": 191.48587716740505,
+    "secondary": 149.99836954754753
+  },
+  "last_cycle_common_mode_current_rms_A": {
+    "primary": 0.11620309202842681,
+    "secondary": 0.054140010287352686
+  },
+  "comparison_to_old_IW_only": {
+    "old_common_mode_current_rms_A": [0.05517404669268338, 0.038501731452954095],
+    "new_common_mode_current_rms_A": [0.11620309202842681, 0.054140010287352686],
+    "interpretation": "OW and dielectric correction mainly change common-mode behavior; differential operating waveforms remain close."
+  },
+  "matlab_process_note": "The numerical simulation and result export completed. MATLAB later returned a nonzero process exit while writing a user preference cache outside the workspace; saved result files were unaffected."
+}

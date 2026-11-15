@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "generated_at": "2026-10-13T08:27:21.205Z",
+  "request": {
+    "topic": "",
+    "title": "TDK_PQ40-40_core_and_accessories",
+    "dois": [],
+    "pdf_url": "https://www.tdk-electronics.tdk.com/inf/80/db/fer/pq_40_40.pdf",
+    "si_requested": true,
+    "language_override": "",
+    "route_override": "",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 5.1
+  },
+  "results": [
+    {
+      "title": "TDK_PQ40-40_core_and_accessories",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "D:\\高频变压器\\hft-worktrees\\experiments\\literature\\pq4040_vendor_20261013\\PDFs\\TDK_PQ40-40_core_and_accessories.pdf",
+      "bytes": 365801,
+      "sha256": "193212d638f9db05329e53936540dcc1e7d31c7bf0d5e87f87cb11898077e87b",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://www.tdk-electronics.tdk.com/inf/80/db/fer/pq_40_40.pdf",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

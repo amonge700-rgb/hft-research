@@ -1,0 +1,174 @@
+{
+  "summary": [
+    {
+      "skew": false,
+      "method": "gaussian",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.011888638674504114,
+        "internal_voltage_nrmse": 8.598400887673707e-05,
+        "edge_current_nrmse": 0.043247283992776574,
+        "falling_wrms": 1.0042043547784811,
+        "forward_calls": 681.875
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": false,
+      "method": "mlp",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.01240791993777892,
+        "internal_voltage_nrmse": 8.595853021389424e-05,
+        "edge_current_nrmse": 0.04441368722892952,
+        "falling_wrms": 1.0041957561370072,
+        "forward_calls": 852.875
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": false,
+      "method": "gnn",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.012377759796528017,
+        "internal_voltage_nrmse": 8.650583233667736e-05,
+        "edge_current_nrmse": 0.04456020822140395,
+        "falling_wrms": 1.0042006343051366,
+        "forward_calls": 767.6666666666666
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "method": "gaussian",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.001510580280120987,
+        "internal_voltage_nrmse": 3.864782894912964e-05,
+        "edge_current_nrmse": 0.0037649929960815527,
+        "falling_wrms": 1.0001818278773107,
+        "forward_calls": 681.6666666666666
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "method": "mlp",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.0014999081496344317,
+        "internal_voltage_nrmse": 3.8580622447542876e-05,
+        "edge_current_nrmse": 0.003736835914611792,
+        "falling_wrms": 1.0001831396363678,
+        "forward_calls": 696.0833333333334
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "method": "gnn",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.0015545397261604711,
+        "internal_voltage_nrmse": 3.857281517575492e-05,
+        "edge_current_nrmse": 0.0038792811480695623,
+        "falling_wrms": 1.0001851891654974,
+        "forward_calls": 702.4583333333334
+      },
+      "budget_stop_rate": 0.0
+    }
+  ],
+  "gnn_comparisons": [
+    {
+      "skew": false,
+      "control": "gaussian",
+      "metric": "target_rmse",
+      "relative_mean_gain": -0.041141894830469816,
+      "paired_mean_difference": 0.0004891211220239028,
+      "paired_bootstrap_95ci": [
+        -0.0021269669263558337,
+        0.0032589416384025504
+      ]
+    },
+    {
+      "skew": false,
+      "control": "gaussian",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.03035853601457772,
+      "paired_mean_difference": 0.001312924228627376,
+      "paired_bootstrap_95ci": [
+        -0.008987121240790263,
+        0.012332049432617426
+      ]
+    },
+    {
+      "skew": false,
+      "control": "mlp",
+      "metric": "target_rmse",
+      "relative_mean_gain": 0.002430716945478806,
+      "paired_mean_difference": -3.0160141250903294e-05,
+      "paired_bootstrap_95ci": [
+        -0.0011755161372620291,
+        0.0012521005548594508
+      ]
+    },
+    {
+      "skew": false,
+      "control": "mlp",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.0032990053656023477,
+      "paired_mean_difference": 0.0001465209924744352,
+      "paired_bootstrap_95ci": [
+        -0.004411637887585819,
+        0.005000203840647933
+      ]
+    },
+    {
+      "skew": true,
+      "control": "gaussian",
+      "metric": "target_rmse",
+      "relative_mean_gain": -0.02910103264155106,
+      "paired_mean_difference": 4.3959446039484065e-05,
+      "paired_bootstrap_95ci": [
+        -1.826119830208459e-05,
+        0.00010362063517261946
+      ]
+    },
+    {
+      "skew": true,
+      "control": "gaussian",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.030355475324112424,
+      "paired_mean_difference": 0.00011428815198800935,
+      "paired_bootstrap_95ci": [
+        -4.3019593552082155e-05,
+        0.0002691745375879201
+      ]
+    },
+    {
+      "skew": true,
+      "control": "mlp",
+      "metric": "target_rmse",
+      "relative_mean_gain": -0.03642328134516415,
+      "paired_mean_difference": 5.4631576526039636e-05,
+      "paired_bootstrap_95ci": [
+        9.919956585309143e-06,
+        9.987242524768046e-05
+      ]
+    },
+    {
+      "skew": true,
+      "control": "mlp",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.03811921013196762,
+      "paired_mean_difference": 0.00014244523345776985,
+      "paired_bootstrap_95ci": [
+        2.9501726747601895e-05,
+        0.00025692265413979027
+      ]
+    }
+  ],
+  "runtime_seconds": 503.7419259000162,
+  "scope": "observation-dependent regularization; no new information claim"
+}

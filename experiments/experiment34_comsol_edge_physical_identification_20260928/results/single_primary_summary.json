@@ -1,0 +1,13 @@
+{
+  "n": 60,
+  "acceptance": 0.0,
+  "Cpp_error_median": 0.7312527487974685,
+  "Cpp_error_p95": 1.0599947243746932,
+  "Css_error_median": 0.417657930713064,
+  "Css_error_p95": 1.0448490450604566,
+  "Cps_error_median": 0.010932779273827704,
+  "Cps_error_p95": 0.023372552204134058,
+  "heldout_error_median": 0.001032615429975339,
+  "heldout_error_p95": 0.0015035185403661654,
+  "pass": false
+}

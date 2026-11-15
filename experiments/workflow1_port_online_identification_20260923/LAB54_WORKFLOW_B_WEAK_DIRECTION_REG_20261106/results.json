@@ -1,0 +1,465 @@
+{
+  "experiment": "LAB54",
+  "method": "H0-block-CV selected weak-direction Tikhonov plus PSD; gamma unpenalized",
+  "limitations": "Nominal magnetic and ground backgrounds originate from the 56-turn teacher; no independent physical calibration.",
+  "input_sha256": {
+    "H0": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+    "H2": "220fcb8efe7302bbb8da5b8a56281e6babdba9ed9c5d27ab4e1778623dc9c0ef",
+    "H3": "3bda5a1ab8f9c349e655c7f2df7b375f6a63e7480d29b319fea99342742f8b12"
+  },
+  "lambda_grid": [
+    0.0,
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0
+  ],
+  "cv_mean_squared_relative_error": {
+    "0.0": 0.00043624014333063275,
+    "0.0001": 0.00043196037540722723,
+    "0.0003": 0.00044022995526758605,
+    "0.001": 0.00046932961075228955,
+    "0.003": 0.0004961012756150519,
+    "0.01": 0.0005114719053976295,
+    "0.03": 0.000516831092804909,
+    "0.1": 0.0005188354664347753,
+    "0.3": 0.000519421458489139,
+    "1.0": 0.0005196279954663176
+  },
+  "selected_lambda": 0.0001,
+  "selected_cv_error_pct": 2.0783656449413015,
+  "zero_matches_LAB53_max_abs": 3.993250174971763e-11,
+  "zero_diagnostics": {
+    "weak_singular_value": 0.033354217480645924,
+    "weak_vector": [
+      -0.17243359854943022,
+      -0.16562676838990098,
+      -0.28271777865987213,
+      0.2404900791401167,
+      -0.6668050137325201,
+      0.6003671216930467
+    ],
+    "minimum_energy_eigenvalue_pF": 3.678789890847642,
+    "psd_active": false,
+    "iterations": 0,
+    "normalized_projected_gradient": 0.0
+  },
+  "selected_diagnostics": {
+    "weak_singular_value": 0.033354217480645924,
+    "weak_vector": [
+      -0.17243359854943022,
+      -0.16562676838990098,
+      -0.28271777865987213,
+      0.2404900791401167,
+      -0.6668050137325201,
+      0.6003671216930467
+    ],
+    "minimum_energy_eigenvalue_pF": 3.678729962954,
+    "psd_active": false,
+    "iterations": 0,
+    "normalized_projected_gradient": 0.0
+  },
+  "parameters": {
+    "LAB51_fixed_six": {
+      "capacitance_coefficients_pF": [
+        16.645852897204993,
+        17.4385295439743,
+        132.633010719422,
+        -13.368704888532763,
+        0.9249868208714049,
+        -0.6858064612789151
+      ],
+      "gamma_m": 0.0,
+      "energy_eigenvalues_pF": [
+        3.667344238850669,
+        30.404138189183527,
+        132.64591073256707
+      ]
+    },
+    "LAB53_joint_LS": {
+      "capacitance_coefficients_pF": [
+        16.93225948755281,
+        18.380354801853468,
+        152.97211425850628,
+        -13.95851516349214,
+        4.712079201141863,
+        -4.691659424585984
+      ],
+      "gamma_m": -0.0005268364195119726,
+      "energy_eigenvalues_pF": [
+        3.678789890847651,
+        31.27056885889874,
+        153.3353697981662
+      ]
+    },
+    "LAB53_joint_PSD": {
+      "capacitance_coefficients_pF": [
+        16.93225948755152,
+        18.380354801851997,
+        152.97211425846902,
+        -13.958515163490775,
+        4.7120792011347845,
+        -4.691659424578474
+      ],
+      "gamma_m": -0.0005268364195119546,
+      "energy_eigenvalues_pF": [
+        3.678789890847643,
+        31.27056885889701,
+        153.33536979812789
+      ]
+    },
+    "LAB54_selected_reg_PSD": {
+      "capacitance_coefficients_pF": [
+        16.700499369745486,
+        18.119052200877558,
+        146.19935260737674,
+        -13.712466622303225,
+        3.4525345027624406,
+        -3.3636222383923986
+      ],
+      "gamma_m": -0.0005237275870062495,
+      "energy_eigenvalues_pF": [
+        3.678729962954,
+        30.93930214374622,
+        146.40087207129955
+      ]
+    }
+  },
+  "scores": {
+    "H0": {
+      "LAB51_fixed_six": {
+        "four_terminal": {
+          "absolute_error_mA": 3.1434722284418464,
+          "reference_norm_mA": 1302.5604263354692,
+          "relative_error_pct": 0.24133024195165112
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.39803068004475467,
+          "reference_norm_mA": 6.411798669466102,
+          "relative_error_pct": 6.207785062563387
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.23391465193639446,
+          "reference_norm_mA": 4.33732021559467,
+          "relative_error_pct": 5.393068537927248
+        },
+        "primary_DM": {
+          "absolute_error_mA": 3.1252141593949427,
+          "reference_norm_mA": 1303.0188116549193,
+          "relative_error_pct": 0.23984413206020533
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 3.1277351667365054,
+          "reference_norm_mA": 1302.078869145433,
+          "relative_error_pct": 0.24021088436749363
+        }
+      },
+      "LAB53_joint_LS": {
+        "four_terminal": {
+          "absolute_error_mA": 3.0796876125084856,
+          "reference_norm_mA": 1302.5604263354692,
+          "relative_error_pct": 0.23643337769539488
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.41227673080411537,
+          "reference_norm_mA": 6.411798669466102,
+          "relative_error_pct": 6.429969998394301
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.2562196801992642,
+          "reference_norm_mA": 4.33732021559467,
+          "relative_error_pct": 5.907326816176406
+        },
+        "primary_DM": {
+          "absolute_error_mA": 3.061246410565799,
+          "reference_norm_mA": 1303.0188116549193,
+          "relative_error_pct": 0.23493493594906856
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 3.059755115657276,
+          "reference_norm_mA": 1302.078869145433,
+          "relative_error_pct": 0.2349899985448211
+        }
+      },
+      "LAB53_joint_PSD": {
+        "four_terminal": {
+          "absolute_error_mA": 3.0796876125084873,
+          "reference_norm_mA": 1302.5604263354692,
+          "relative_error_pct": 0.23643337769539502
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.412276730804071,
+          "reference_norm_mA": 6.411798669466102,
+          "relative_error_pct": 6.42996999839361
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.25621968019925423,
+          "reference_norm_mA": 4.33732021559467,
+          "relative_error_pct": 5.907326816176175
+        },
+        "primary_DM": {
+          "absolute_error_mA": 3.061246410565765,
+          "reference_norm_mA": 1303.0188116549193,
+          "relative_error_pct": 0.23493493594906595
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 3.0597551156572864,
+          "reference_norm_mA": 1302.078869145433,
+          "relative_error_pct": 0.23498999854482186
+        }
+      },
+      "LAB54_selected_reg_PSD": {
+        "four_terminal": {
+          "absolute_error_mA": 3.0798170301694623,
+          "reference_norm_mA": 1302.5604263354692,
+          "relative_error_pct": 0.23644331333126714
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.4061750282455676,
+          "reference_norm_mA": 6.411798669466102,
+          "relative_error_pct": 6.334806334138826
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.2457145919686599,
+          "reference_norm_mA": 4.33732021559467,
+          "relative_error_pct": 5.665124541305538
+        },
+        "primary_DM": {
+          "absolute_error_mA": 3.062270576482425,
+          "reference_norm_mA": 1303.0188116549193,
+          "relative_error_pct": 0.23501353542188244
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 3.060668387914226,
+          "reference_norm_mA": 1302.078869145433,
+          "relative_error_pct": 0.23506013809462803
+        }
+      }
+    },
+    "H2": {
+      "LAB51_fixed_six": {
+        "four_terminal": {
+          "absolute_error_mA": 0.6194977638205441,
+          "reference_norm_mA": 39.65330188544723,
+          "relative_error_pct": 1.562285445005779
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.3837630784645607,
+          "reference_norm_mA": 6.095988347508833,
+          "relative_error_pct": 6.295338123823483
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.1890381015706837,
+          "reference_norm_mA": 4.097480435959308,
+          "relative_error_pct": 4.613520540859541
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.5185171298783537,
+          "reference_norm_mA": 38.23136366593766,
+          "relative_error_pct": 1.356261143099973
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.5618589151575144,
+          "reference_norm_mA": 40.3631157521767,
+          "relative_error_pct": 1.3920107620215483
+        }
+      },
+      "LAB53_joint_LS": {
+        "four_terminal": {
+          "absolute_error_mA": 0.6610497812758432,
+          "reference_norm_mA": 39.65330188544723,
+          "relative_error_pct": 1.667073736218796
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.38596915519564384,
+          "reference_norm_mA": 6.095988347508833,
+          "relative_error_pct": 6.331527115752653
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.20712375514000206,
+          "reference_norm_mA": 4.097480435959308,
+          "relative_error_pct": 5.054905285752999
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.5472458703782254,
+          "reference_norm_mA": 38.23136366593766,
+          "relative_error_pct": 1.4314055736018532
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.6185653929035515,
+          "reference_norm_mA": 40.3631157521767,
+          "relative_error_pct": 1.532501595519651
+        }
+      },
+      "LAB53_joint_PSD": {
+        "four_terminal": {
+          "absolute_error_mA": 0.661049781275838,
+          "reference_norm_mA": 39.65330188544723,
+          "relative_error_pct": 1.6670737362187826
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.38596915519561154,
+          "reference_norm_mA": 6.095988347508833,
+          "relative_error_pct": 6.331527115752124
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.2071237551399695,
+          "reference_norm_mA": 4.097480435959308,
+          "relative_error_pct": 5.054905285752205
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.5472458703782408,
+          "reference_norm_mA": 38.23136366593766,
+          "relative_error_pct": 1.4314055736018934
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.6185653929035569,
+          "reference_norm_mA": 40.3631157521767,
+          "relative_error_pct": 1.5325015955196648
+        }
+      },
+      "LAB54_selected_reg_PSD": {
+        "four_terminal": {
+          "absolute_error_mA": 0.6609158258010681,
+          "reference_norm_mA": 39.65330188544723,
+          "relative_error_pct": 1.6667359195215583
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.3842149904508788,
+          "reference_norm_mA": 6.095988347508833,
+          "relative_error_pct": 6.302751392362666
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.1977363519012926,
+          "reference_norm_mA": 4.097480435959308,
+          "relative_error_pct": 4.825803441694732
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.5497204240957774,
+          "reference_norm_mA": 38.23136366593766,
+          "relative_error_pct": 1.437878148682288
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.6202467969850181,
+          "reference_norm_mA": 40.3631157521767,
+          "relative_error_pct": 1.5366672899912825
+        }
+      }
+    },
+    "H3": {
+      "LAB51_fixed_six": {
+        "four_terminal": {
+          "absolute_error_mA": 1.0859660358563192,
+          "reference_norm_mA": 48.562596719985464,
+          "relative_error_pct": 2.2362190434709612
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.48847686566104115,
+          "reference_norm_mA": 7.434433143244561,
+          "relative_error_pct": 6.570465511616107
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.23576843912174822,
+          "reference_norm_mA": 5.000682480417372,
+          "relative_error_pct": 4.714725240904923
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.9756522030997986,
+          "reference_norm_mA": 47.3646900670223,
+          "relative_error_pct": 2.059872452916349
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 1.0547752535405557,
+          "reference_norm_mA": 48.91789155104172,
+          "relative_error_pct": 2.156215691430581
+        }
+      },
+      "LAB53_joint_LS": {
+        "four_terminal": {
+          "absolute_error_mA": 1.0070131621457803,
+          "reference_norm_mA": 48.562596719985464,
+          "relative_error_pct": 2.0736394471495667
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.49395920774944857,
+          "reference_norm_mA": 7.434433143244561,
+          "relative_error_pct": 6.644208081934183
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.25350036450572866,
+          "reference_norm_mA": 5.000682480417372,
+          "relative_error_pct": 5.069315348423617
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.8518821749946524,
+          "reference_norm_mA": 47.3646900670223,
+          "relative_error_pct": 1.7985595889875268
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.997090589500809,
+          "reference_norm_mA": 48.91789155104172,
+          "relative_error_pct": 2.038294288420891
+        }
+      },
+      "LAB53_joint_PSD": {
+        "four_terminal": {
+          "absolute_error_mA": 1.0070131621457676,
+          "reference_norm_mA": 48.562596719985464,
+          "relative_error_pct": 2.073639447149541
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.4939592077494139,
+          "reference_norm_mA": 7.434433143244561,
+          "relative_error_pct": 6.644208081933716
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.2535003645057099,
+          "reference_norm_mA": 5.000682480417372,
+          "relative_error_pct": 5.069315348423242
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.8518821749946479,
+          "reference_norm_mA": 47.3646900670223,
+          "relative_error_pct": 1.7985595889875174
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.9970905895008055,
+          "reference_norm_mA": 48.91789155104172,
+          "relative_error_pct": 2.038294288420884
+        }
+      },
+      "LAB54_selected_reg_PSD": {
+        "four_terminal": {
+          "absolute_error_mA": 1.004648073794626,
+          "reference_norm_mA": 48.562596719985464,
+          "relative_error_pct": 2.0687692620464273
+        },
+        "primary_CM": {
+          "absolute_error_mA": 0.4916612676746557,
+          "reference_norm_mA": 7.434433143244561,
+          "relative_error_pct": 6.613298663145731
+        },
+        "secondary_CM": {
+          "absolute_error_mA": 0.245473314223235,
+          "reference_norm_mA": 5.000682480417372,
+          "relative_error_pct": 4.908796253001592
+        },
+        "primary_DM": {
+          "absolute_error_mA": 0.8511424839613404,
+          "reference_norm_mA": 47.3646900670223,
+          "relative_error_pct": 1.7969978960211732
+        },
+        "secondary_DM": {
+          "absolute_error_mA": 0.9960943862041565,
+          "reference_norm_mA": 48.91789155104172,
+          "relative_error_pct": 2.0362578079736235
+        }
+      }
+    }
+  }
+}

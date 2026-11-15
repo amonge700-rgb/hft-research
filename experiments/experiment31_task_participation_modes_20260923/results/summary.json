@@ -1,0 +1,103 @@
+{
+  "experiment": "EXP-031",
+  "basis_training_graphs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "development_graphs": [
+    8,
+    9
+  ],
+  "heldout_graphs": [
+    10,
+    11
+  ],
+  "measurement_design": "tap_P2+tap_P4",
+  "task_singular_values": [
+    0.5935566909780631,
+    0.42072493278343265,
+    0.3407474765196839,
+    0.28681244253863036,
+    0.17410328170158312,
+    0.1548611757295561
+  ],
+  "heldout": {
+    "geometric": {
+      "worst_lambda_min": 0.03476649853297778,
+      "worst_crlb_std": 5.363144807550297,
+      "min_practical_rank": 0
+    },
+    "task": {
+      "worst_lambda_min": 0.11438908454556157,
+      "worst_crlb_std": 2.956703039941942,
+      "min_practical_rank": 0
+    }
+  },
+  "methods": {
+    "geometric|fisher_gated": {
+      "target_rmse": 0.0830764507723788,
+      "response_error": 0.029968439109163327,
+      "internal_voltage_error": 3.4818545881241384e-05,
+      "displacement_current_error": 0.1451148248283294,
+      "electric_energy_error": 0.122630010567232,
+      "boundary_hit": 0.9722222222222222,
+      "rejected": 1.0
+    },
+    "geometric|nominal": {
+      "target_rmse": 0.0830764507723788,
+      "response_error": 1.0,
+      "internal_voltage_error": 0.0023274379478269397,
+      "displacement_current_error": 0.1451479187665744,
+      "electric_energy_error": 0.12266630055635391,
+      "boundary_hit": 0.0,
+      "rejected": 0.0
+    },
+    "geometric|physics": {
+      "target_rmse": 0.22205254738633884,
+      "response_error": 0.03311684145621099,
+      "internal_voltage_error": 3.4953531145662814e-05,
+      "displacement_current_error": 0.350013565319623,
+      "electric_energy_error": 0.25618594228792424,
+      "boundary_hit": 1.0,
+      "rejected": 0.0
+    },
+    "task|fisher_gated": {
+      "target_rmse": 0.0830764507723788,
+      "response_error": 0.029989608533573537,
+      "internal_voltage_error": 3.426184430558045e-05,
+      "displacement_current_error": 0.19459788622974167,
+      "electric_energy_error": 0.13781519049912727,
+      "boundary_hit": 0.9722222222222222,
+      "rejected": 1.0
+    },
+    "task|nominal": {
+      "target_rmse": 0.0830764507723788,
+      "response_error": 1.0,
+      "internal_voltage_error": 0.0023274468277883,
+      "displacement_current_error": 0.19463364373503658,
+      "electric_energy_error": 0.13791173414424515,
+      "boundary_hit": 0.0,
+      "rejected": 0.0
+    },
+    "task|physics": {
+      "target_rmse": 0.19276623653160024,
+      "response_error": 0.03330783517970534,
+      "internal_voltage_error": 3.943231582419102e-05,
+      "displacement_current_error": 0.30268072610742464,
+      "electric_energy_error": 0.22570226106735744,
+      "boundary_hit": 1.0,
+      "rejected": 0.0
+    }
+  },
+  "gnn_gate_pass": false,
+  "cases_per_seed_geometry": 12,
+  "seeds": 3,
+  "runtime_seconds": 172.3989109992981,
+  "interpretation_boundary": "Task modes are learned from internal-task sensitivities on teachers 0-7, not from held-out measurements or labels."
+}

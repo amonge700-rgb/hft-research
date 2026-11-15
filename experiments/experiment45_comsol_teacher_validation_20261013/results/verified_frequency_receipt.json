@@ -1,0 +1,295 @@
+{
+  "status": "passed_declared_baseline_anchors_only",
+  "frequency_Hz": [
+    100000,
+    1000000,
+    10000000
+  ],
+  "excitation": "primary 1 V; secondary short; coil starts 0 V",
+  "mesh_records": [
+    {
+      "frequency_Hz": 100000,
+      "end_current_relative_change": 9.63165508486939e-07,
+      "turn_potential_relative_change": 2.584753506745043e-07
+    },
+    {
+      "frequency_Hz": 1000000,
+      "end_current_relative_change": 9.099253979786623e-07,
+      "turn_potential_relative_change": 2.0344837576522687e-07
+    },
+    {
+      "frequency_Hz": 10000000,
+      "end_current_relative_change": 8.076128987453298e-07,
+      "turn_potential_relative_change": 1.7616541021638094e-07
+    }
+  ],
+  "field_circuit_records": [
+    {
+      "frequency_Hz": 100000,
+      "method": "midpoint_field_Z",
+      "current_relative_error": 1.709525339434859e-07,
+      "potential_relative_error": 4.9787393359567396e-08,
+      "primary_potential_relative_error": 4.9391626302673376e-08,
+      "secondary_potential_absolute_rms_V": 3.6094992998468762e-09,
+      "predicted_end_currents": [
+        [
+          0.5553542875541054,
+          -4.109068225762993
+        ],
+        [
+          -0.5545946033933727,
+          3.5854550097149094
+        ]
+      ],
+      "field_end_currents": [
+        [
+          0.5553542863384658,
+          -4.10906734909303
+        ],
+        [
+          -0.5545946030776934,
+          3.585454665341936
+        ]
+      ],
+      "endpoint_potential_legacy_discrepancy": 0.2175060323801337,
+      "four_modal_relative_errors": [
+        2.114278997098929e-07,
+        9.491846865901259e-08,
+        5.592750563003587e-08,
+        4.895008170213647e-08
+      ],
+      "net_displacement_relative_error": 6.346741547192445e-08,
+      "field_charge_balance_error": 4.9291431883729144e-08,
+      "maximum_transverse_ratio": 1.1730554613462526e-06,
+      "field_modal_currents": [
+        [
+          -0.5553542863383438,
+          4.109070894771362
+        ],
+        [
+          0.5545946030776757,
+          -3.5854560691098545
+        ],
+        [
+          2.440270208126094e-13,
+          7.091356664545856e-06
+        ],
+        [
+          -3.530509218307998e-14,
+          -2.807535836257813e-06
+        ]
+      ]
+    },
+    {
+      "frequency_Hz": 1000000,
+      "method": "midpoint_field_Z",
+      "current_relative_error": 1.549814812271076e-05,
+      "potential_relative_error": 3.7753555866371453e-06,
+      "primary_potential_relative_error": 3.7601471179254283e-06,
+      "secondary_potential_absolute_rms_V": 1.9492809220706075e-07,
+      "predicted_end_currents": [
+        [
+          0.021458803965662545,
+          -0.4561565326547074
+        ],
+        [
+          -0.021258780654415634,
+          0.40268013172041994
+        ]
+      ],
+      "field_end_currents": [
+        [
+          0.021458796258533613,
+          -0.45614774592537505
+        ],
+        [
+          -0.021258776543699922,
+          0.4026766768116543
+        ]
+      ],
+      "endpoint_potential_legacy_discrepancy": 0.2176055594494184,
+      "four_modal_relative_errors": [
+        1.924041067472594e-05,
+        8.567749750596849e-06,
+        3.551812987095235e-06,
+        3.330204456944888e-06
+      ],
+      "net_displacement_relative_error": 3.927060094525077e-06,
+      "field_charge_balance_error": 3.1638511603714477e-09,
+      "maximum_transverse_ratio": 0.0001063636308964489,
+      "field_modal_currents": [
+        [
+          -0.021458796244595204,
+          0.4561832028289351
+        ],
+        [
+          0.021258776536153857,
+          -0.4026907145594984
+        ],
+        [
+          2.7876818908811885e-11,
+          7.091380712015427e-05
+        ],
+        [
+          -1.5092132404914693e-11,
+          -2.807549568817347e-05
+        ]
+      ]
+    },
+    {
+      "frequency_Hz": 10000000,
+      "method": "midpoint_field_Z",
+      "current_relative_error": 0.0015107838041175485,
+      "potential_relative_error": 0.0003370126180218266,
+      "primary_potential_relative_error": 0.00033609232332646556,
+      "secondary_potential_absolute_rms_V": 1.433561943207548e-05,
+      "predicted_end_currents": [
+        [
+          0.0007300358805717161,
+          -0.04665953664543523
+        ],
+        [
+          -0.0007227800905314011,
+          0.041681265985208424
+        ]
+      ],
+      "field_end_currents": [
+        [
+          0.0007300021484024199,
+          -0.046571689263685254
+        ],
+        [
+          -0.000722761946326968,
+          0.041646703562952886
+        ]
+      ],
+      "endpoint_potential_legacy_discrepancy": 0.21728474257920685,
+      "four_modal_relative_errors": [
+        0.001874209795261686,
+        0.0008280059198305107,
+        0.00031928669033414234,
+        0.0003046633736433567
+      ],
+      "net_displacement_relative_error": 0.0003521577311480322,
+      "field_charge_balance_error": 2.0690215611536645e-10,
+      "maximum_transverse_ratio": 0.010317003970104469,
+      "field_modal_currents": [
+        [
+          -0.0007299973012925226,
+          0.04692636795092585
+        ],
+        [
+          0.000722759376392318,
+          -0.041787144257008975
+        ],
+        [
+          9.694219794639282e-09,
+          0.0007093573744811899
+        ],
+        [
+          -5.139869299923203e-09,
+          -0.000280881388112178
+        ]
+      ]
+    }
+  ],
+  "domain_check": {
+    "frequency_Hz": 10000000,
+    "domain_scale": 16,
+    "current_relative_change": 4.096058860862388e-05,
+    "potential_relative_change": 1.5562376226099672e-06,
+    "values": {
+      "mef.VCoil_1": [
+        1.0000000000000002,
+        0.0
+      ],
+      "mef.VCoil_2": [
+        0.0,
+        0.0
+      ],
+      "mef.ICoil_1": [
+        0.0007300024920062792,
+        -0.0465706856788539
+      ],
+      "mef.ICoil_2": [
+        -0.000722767607495946,
+        0.04164905806602615
+      ],
+      "meanCore45(V)": [
+        0.0,
+        0.0
+      ],
+      "meanP1(V)": [
+        0.12053195767689026,
+        0.0001939759930065436
+      ],
+      "meanP2(V)": [
+        0.37065125274758143,
+        0.00018840452104846493
+      ],
+      "meanP3(V)": [
+        0.6297519393373758,
+        -0.00020711096786601456
+      ],
+      "meanP4(V)": [
+        0.8796326442667176,
+        -0.00020153949590794555
+      ],
+      "meanS1(V)": [
+        0.002512327658688225,
+        -6.344396606932113e-05
+      ],
+      "meanS2(V)": [
+        0.0024549483161428335,
+        -6.165667513503686e-05
+      ],
+      "meanS3(V)": [
+        -0.0026518491749147177,
+        6.783095565548917e-05
+      ],
+      "meanS4(V)": [
+        -0.002594469832369255,
+        6.60436647212048e-05
+      ],
+      "planeP1(mef.Jphi)": [
+        0.0007299927772053532,
+        -0.04728004189552825
+      ],
+      "planeP2(mef.Jphi)": [
+        0.0007298971066008077,
+        -0.04734071878993632
+      ],
+      "planeP3(mef.Jphi)": [
+        0.0007296691197202572,
+        -0.047240825416909354
+      ],
+      "planeP4(mef.Jphi)": [
+        0.0007299079745149723,
+        -0.047056231738043866
+      ],
+      "planeS1(mef.Jphi)": [
+        -0.0007227624695519052,
+        0.04192993991319852
+      ],
+      "planeS2(mef.Jphi)": [
+        -0.0007227107297380305,
+        0.04190152608480928
+      ],
+      "planeS3(mef.Jphi)": [
+        -0.0007226154501120494,
+        0.04185637461382588
+      ],
+      "planeS4(mef.Jphi)": [
+        -0.0007227157965538236,
+        0.041774681380809316
+      ]
+    },
+    "seconds": 50.38039360000403
+  },
+  "exclusions": [
+    "continuous band",
+    "six perturbed frequency models",
+    "real material/hardware",
+    "independent solver replication"
+  ]
+}

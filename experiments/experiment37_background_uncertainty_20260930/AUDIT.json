@@ -1,0 +1,8 @@
+{
+  "results_rows": 1920,
+  "results_joint_background_rows": 1920,
+  "results_validation_rows": 1920,
+  "frozen_code_hashes_match": true,
+  "validation_statistics_match_csv": true,
+  "magnetic_reduction_max_error_A": 1.5936475077688282e-12
+}

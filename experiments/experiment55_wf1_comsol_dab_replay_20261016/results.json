@@ -1,0 +1,208 @@
+{
+  "scope": "one-way boundary-voltage replay, not closed-loop DAB/COMSOL co-simulation",
+  "input": "archived EXP-054 R21a voltage sensors, 80 us run; selected final complete primary cycle",
+  "waveform_sha256": {
+    "Vpinv": "42b88949db5b5dd8c1a6d0f00f3f316b67fba4988b8fbeda313d2f2956b633bd",
+    "Vsinv": "d71c61a7ade32c32cf63a8b1fbbc09df9bd4fd950c875f0d86a76615d565f57b"
+  },
+  "teacher_manifest_sha256": "3b503d355ef716c35ec40d88cc519de6b23f11ed9a5255ed3f4423076727a07d",
+  "window": {
+    "window_start_s": 5.719706701808319e-05,
+    "window_end_s": 7.148278081994786e-05,
+    "frequency_Hz": 70000.00237086319,
+    "adjacent_cycle_rms_mismatch": 0.0035166933213668468,
+    "positive_edge_count": 25,
+    "sample_count": 8192,
+    "voltage_peak_V": [
+      380.6286254636476,
+      300.60515237908464
+    ]
+  },
+  "fit_band_Hz": [
+    70000.00237086319,
+    5000000.0
+  ],
+  "heldout_band_Hz": [
+    5000000.0,
+    10000000.0
+  ],
+  "known_background": "exact L/R and port termination, no C label or reference in estimator",
+  "baseline_field_anchor_only": true,
+  "records": [
+    {
+      "device": "open_baseline",
+      "Cp_ref_pF": 6.238658918036118,
+      "Cs_ref_pF": 3.876159886220596,
+      "Cps_ref_pF": 2.959101886842528,
+      "Cp_fit_pF": 6.239155272163418,
+      "Cs_fit_pF": 3.875635373533321,
+      "Cps_fit_pF": 2.960499224688269,
+      "relative_errors": [
+        7.956102967338195e-05,
+        0.00013531760883740145,
+        0.0004722168749762256
+      ],
+      "rank": 3,
+      "singular_values": [
+        0.0011968092269152768,
+        0.000566603036728782,
+        0.00038504328601947065
+      ],
+      "condition_number": 3.108245930704937,
+      "heldout_cap_current_relative_error": 0.0002638735625055008,
+      "heldout_total_current_relative_error": 1.0616207287272817e-06,
+      "train_harmonics": 71,
+      "heldout_harmonics": 71
+    },
+    {
+      "device": "P2_z_minus",
+      "Cp_ref_pF": 6.201209868500845,
+      "Cs_ref_pF": 3.9007939183394673,
+      "Cps_ref_pF": 2.9298035500795927,
+      "Cp_fit_pF": 6.201522305034547,
+      "Cs_fit_pF": 3.9004042527584666,
+      "Cps_fit_pF": 2.9310906915589534,
+      "relative_errors": [
+        5.0383157533298115e-05,
+        9.989391625349132e-05,
+        0.0004393268891102757
+      ],
+      "rank": 3,
+      "singular_values": [
+        0.0011968092269152768,
+        0.000566603036728782,
+        0.00038504328601947065
+      ],
+      "condition_number": 3.108245930704937,
+      "heldout_cap_current_relative_error": 0.0002486665796037097,
+      "heldout_total_current_relative_error": 9.935909071143385e-07,
+      "train_harmonics": 71,
+      "heldout_harmonics": 71
+    },
+    {
+      "device": "P2_z_plus",
+      "Cp_ref_pF": 6.331522901835875,
+      "Cs_ref_pF": 3.8497919598745365,
+      "Cps_ref_pF": 2.9893650738464728,
+      "Cp_fit_pF": 6.332225280579089,
+      "Cs_fit_pF": 3.849116771220077,
+      "Cps_fit_pF": 2.9908802864371076,
+      "relative_errors": [
+        0.00011093361804163175,
+        0.0001753831535565296,
+        0.0005068676970541955
+      ],
+      "rank": 3,
+      "singular_values": [
+        0.0011968092269152768,
+        0.000566603036728782,
+        0.00038504328601947065
+      ],
+      "condition_number": 3.108245930704937,
+      "heldout_cap_current_relative_error": 0.0002759261226427537,
+      "heldout_total_current_relative_error": 1.1223640076789952e-06,
+      "train_harmonics": 71,
+      "heldout_harmonics": 71
+    },
+    {
+      "device": "S2_r_minus",
+      "Cp_ref_pF": 6.247762171596056,
+      "Cs_ref_pF": 3.853034864736396,
+      "Cps_ref_pF": 3.015797405718042,
+      "Cp_fit_pF": 6.248335914134664,
+      "Cs_fit_pF": 3.8524572972319793,
+      "Cps_fit_pF": 3.0172549827058663,
+      "relative_errors": [
+        9.183168674634075e-05,
+        0.00014989937145459356,
+        0.00048331396036777535
+      ],
+      "rank": 3,
+      "singular_values": [
+        0.0011968092269152768,
+        0.000566603036728782,
+        0.00038504328601947065
+      ],
+      "condition_number": 3.108245930704937,
+      "heldout_cap_current_relative_error": 0.0002714980089423307,
+      "heldout_total_current_relative_error": 1.0863844549197577e-06,
+      "train_harmonics": 71,
+      "heldout_harmonics": 71
+    },
+    {
+      "device": "S2_r_plus",
+      "Cp_ref_pF": 6.230590043056104,
+      "Cs_ref_pF": 3.8726987500730323,
+      "Cps_ref_pF": 2.9192392316866225,
+      "Cp_fit_pF": 6.231026316667175,
+      "Cs_fit_pF": 3.872214733984368,
+      "Cps_fit_pF": 2.9205951434034554,
+      "relative_errors": [
+        7.002123523717571e-05,
+        0.0001249816006616063,
+        0.0004644743404772349
+      ],
+      "rank": 3,
+      "singular_values": [
+        0.0011968092269152768,
+        0.000566603036728782,
+        0.00038504328601947065
+      ],
+      "condition_number": 3.108245930704937,
+      "heldout_cap_current_relative_error": 0.0002585589547189314,
+      "heldout_total_current_relative_error": 1.0456823003825255e-06,
+      "train_harmonics": 71,
+      "heldout_harmonics": 71
+    },
+    {
+      "device": "reference_gap_minus",
+      "Cp_ref_pF": 6.596515019108507,
+      "Cs_ref_pF": 3.8753486412213234,
+      "Cps_ref_pF": 2.9193084575194495,
+      "Cp_fit_pF": 6.597080325461192,
+      "Cs_fit_pF": 3.8747869409652065,
+      "Cps_fit_pF": 2.9207330534069382,
+      "relative_errors": [
+        8.569772842899818e-05,
+        0.0001449418641053887,
+        0.00048799087462626805
+      ],
+      "rank": 3,
+      "singular_values": [
+        0.0011968092269152768,
+        0.000566603036728782,
+        0.00038504328601947065
+      ],
+      "condition_number": 3.108245930704937,
+      "heldout_cap_current_relative_error": 0.00028203192539344386,
+      "heldout_total_current_relative_error": 1.1510673999262503e-06,
+      "train_harmonics": 71,
+      "heldout_harmonics": 71
+    },
+    {
+      "device": "reference_gap_plus",
+      "Cp_ref_pF": 5.947346110601975,
+      "Cs_ref_pF": 3.877721035334765,
+      "Cps_ref_pF": 2.9984469003629166,
+      "Cp_fit_pF": 5.947788083310445,
+      "Cs_fit_pF": 3.8772261887972554,
+      "Cps_fit_pF": 2.9998237179631224,
+      "relative_errors": [
+        7.431427400564538e-05,
+        0.0001276127222666292,
+        0.0004591769159024164
+      ],
+      "rank": 3,
+      "singular_values": [
+        0.0011968092269152768,
+        0.000566603036728782,
+        0.00038504328601947065
+      ],
+      "condition_number": 3.108245930704937,
+      "heldout_cap_current_relative_error": 0.0002508434444059945,
+      "heldout_total_current_relative_error": 9.995898050631496e-07,
+      "train_harmonics": 71,
+      "heldout_harmonics": 71
+    }
+  ]
+}

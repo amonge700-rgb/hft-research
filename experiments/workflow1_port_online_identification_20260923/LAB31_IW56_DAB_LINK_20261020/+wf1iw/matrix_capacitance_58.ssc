@@ -1,0 +1,134 @@
+component matrix_capacitance_58
+nodes
+    n1 = foundation.electrical.electrical;
+    n2 = foundation.electrical.electrical;
+    n3 = foundation.electrical.electrical;
+    n4 = foundation.electrical.electrical;
+    n5 = foundation.electrical.electrical;
+    n6 = foundation.electrical.electrical;
+    n7 = foundation.electrical.electrical;
+    n8 = foundation.electrical.electrical;
+    n9 = foundation.electrical.electrical;
+    n10 = foundation.electrical.electrical;
+    n11 = foundation.electrical.electrical;
+    n12 = foundation.electrical.electrical;
+    n13 = foundation.electrical.electrical;
+    n14 = foundation.electrical.electrical;
+    n15 = foundation.electrical.electrical;
+    n16 = foundation.electrical.electrical;
+    n17 = foundation.electrical.electrical;
+    n18 = foundation.electrical.electrical;
+    n19 = foundation.electrical.electrical;
+    n20 = foundation.electrical.electrical;
+    n21 = foundation.electrical.electrical;
+    n22 = foundation.electrical.electrical;
+    n23 = foundation.electrical.electrical;
+    n24 = foundation.electrical.electrical;
+    n25 = foundation.electrical.electrical;
+    n26 = foundation.electrical.electrical;
+    n27 = foundation.electrical.electrical;
+    n28 = foundation.electrical.electrical;
+    n29 = foundation.electrical.electrical;
+    n30 = foundation.electrical.electrical;
+    n31 = foundation.electrical.electrical;
+    n32 = foundation.electrical.electrical;
+    n33 = foundation.electrical.electrical;
+    n34 = foundation.electrical.electrical;
+    n35 = foundation.electrical.electrical;
+    n36 = foundation.electrical.electrical;
+    n37 = foundation.electrical.electrical;
+    n38 = foundation.electrical.electrical;
+    n39 = foundation.electrical.electrical;
+    n40 = foundation.electrical.electrical;
+    n41 = foundation.electrical.electrical;
+    n42 = foundation.electrical.electrical;
+    n43 = foundation.electrical.electrical;
+    n44 = foundation.electrical.electrical;
+    n45 = foundation.electrical.electrical;
+    n46 = foundation.electrical.electrical;
+    n47 = foundation.electrical.electrical;
+    n48 = foundation.electrical.electrical;
+    n49 = foundation.electrical.electrical;
+    n50 = foundation.electrical.electrical;
+    n51 = foundation.electrical.electrical;
+    n52 = foundation.electrical.electrical;
+    n53 = foundation.electrical.electrical;
+    n54 = foundation.electrical.electrical;
+    n55 = foundation.electrical.electrical;
+    n56 = foundation.electrical.electrical;
+    n57 = foundation.electrical.electrical;
+    n58 = foundation.electrical.electrical;
+    r = foundation.electrical.electrical;
+end
+parameters
+    C = { eye(58), 'F' };
+end
+variables
+    i = { zeros(58,1), 'A' };
+    v = { zeros(58,1), 'V' };
+end
+branches
+    i(1) : n1.i -> r.i;
+    i(2) : n2.i -> r.i;
+    i(3) : n3.i -> r.i;
+    i(4) : n4.i -> r.i;
+    i(5) : n5.i -> r.i;
+    i(6) : n6.i -> r.i;
+    i(7) : n7.i -> r.i;
+    i(8) : n8.i -> r.i;
+    i(9) : n9.i -> r.i;
+    i(10) : n10.i -> r.i;
+    i(11) : n11.i -> r.i;
+    i(12) : n12.i -> r.i;
+    i(13) : n13.i -> r.i;
+    i(14) : n14.i -> r.i;
+    i(15) : n15.i -> r.i;
+    i(16) : n16.i -> r.i;
+    i(17) : n17.i -> r.i;
+    i(18) : n18.i -> r.i;
+    i(19) : n19.i -> r.i;
+    i(20) : n20.i -> r.i;
+    i(21) : n21.i -> r.i;
+    i(22) : n22.i -> r.i;
+    i(23) : n23.i -> r.i;
+    i(24) : n24.i -> r.i;
+    i(25) : n25.i -> r.i;
+    i(26) : n26.i -> r.i;
+    i(27) : n27.i -> r.i;
+    i(28) : n28.i -> r.i;
+    i(29) : n29.i -> r.i;
+    i(30) : n30.i -> r.i;
+    i(31) : n31.i -> r.i;
+    i(32) : n32.i -> r.i;
+    i(33) : n33.i -> r.i;
+    i(34) : n34.i -> r.i;
+    i(35) : n35.i -> r.i;
+    i(36) : n36.i -> r.i;
+    i(37) : n37.i -> r.i;
+    i(38) : n38.i -> r.i;
+    i(39) : n39.i -> r.i;
+    i(40) : n40.i -> r.i;
+    i(41) : n41.i -> r.i;
+    i(42) : n42.i -> r.i;
+    i(43) : n43.i -> r.i;
+    i(44) : n44.i -> r.i;
+    i(45) : n45.i -> r.i;
+    i(46) : n46.i -> r.i;
+    i(47) : n47.i -> r.i;
+    i(48) : n48.i -> r.i;
+    i(49) : n49.i -> r.i;
+    i(50) : n50.i -> r.i;
+    i(51) : n51.i -> r.i;
+    i(52) : n52.i -> r.i;
+    i(53) : n53.i -> r.i;
+    i(54) : n54.i -> r.i;
+    i(55) : n55.i -> r.i;
+    i(56) : n56.i -> r.i;
+    i(57) : n57.i -> r.i;
+    i(58) : n58.i -> r.i;
+end
+equations
+    v == [ n1.v-r.v; n2.v-r.v; n3.v-r.v; n4.v-r.v; n5.v-r.v; n6.v-r.v; n7.v-r.v; n8.v-r.v; n9.v-r.v; n10.v-r.v; n11.v-r.v; n12.v-r.v; n13.v-r.v; n14.v-r.v; n15.v-r.v; n16.v-r.v; n17.v-r.v; n18.v-r.v; n19.v-r.v; n20.v-r.v; n21.v-r.v; n22.v-r.v; n23.v-r.v; n24.v-r.v; n25.v-r.v; n26.v-r.v; n27.v-r.v; n28.v-r.v; n29.v-r.v; n30.v-r.v; n31.v-r.v; n32.v-r.v; n33.v-r.v; n34.v-r.v; n35.v-r.v; n36.v-r.v; n37.v-r.v; n38.v-r.v; n39.v-r.v; n40.v-r.v; n41.v-r.v; n42.v-r.v; n43.v-r.v; n44.v-r.v; n45.v-r.v; n46.v-r.v; n47.v-r.v; n48.v-r.v; n49.v-r.v; n50.v-r.v; n51.v-r.v; n52.v-r.v; n53.v-r.v; n54.v-r.v; n55.v-r.v; n56.v-r.v; n57.v-r.v; n58.v-r.v ];
+    i == C*v.der;
+end
+end

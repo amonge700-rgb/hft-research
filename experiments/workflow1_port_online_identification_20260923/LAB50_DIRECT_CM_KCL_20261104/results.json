@@ -1,0 +1,654 @@
+{
+  "protocol": "Saved 70-80 us period, 5 ns step, h1-20 (0.1-2.0 MHz); no new DAB or COMSOL run.",
+  "source_sha256": {
+    "H0": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+    "H1": "e7133460d694a8c93fe42531ee6f9eaf9969bcc8190cdd7d2982c0f3c8db82a7",
+    "H2": "220fcb8efe7302bbb8da5b8a56281e6babdba9ed9c5d27ab4e1778623dc9c0ef",
+    "H3": "3bda5a1ab8f9c349e655c7f2df7b375f6a63e7480d29b319fea99342742f8b12",
+    "SPS48": "eccfa1996953995d15985a67c969f32f404f3a6031572d47fb14fd1a0a43fc24",
+    "TPS48": "8ed37d1c1988c5e0871ac36acfd831a15085328ff99447f3658ed2b0cc310289",
+    "TPS48_bus110": "1c12829a52b309e2e5446f4b0fb1716ab4361f27e989ff42332dba188b99525c"
+  },
+  "teacher_matrix_sha256": {
+    "LAB30_L56_100KHZ_20261020.csv": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+    "LAB30_R56_100KHZ_20261020.csv": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61",
+    "LAB29_CNODE_IW56_20261020.csv": "27f1120abd9642d346ad68c7944cf2f459c963dced7b22f35c06418da7334f79"
+  },
+  "internal_current_note": "Not logged. Dynamic 56-turn nodal voltages and branch displacement currents are reconstructed using teacher R/L/C and observed terminal-voltage harmonics.",
+  "background_note": "Ground terms are oracle model quantities, not independently calibrated hardware measurements. Zero-ground case is voltage-driven network replay, not a new closed-loop waveform.",
+  "audits": {
+    "H0": {
+      "time_domain": {
+        "p_CM_rms_mA": 55.17404595370342,
+        "s_CM_rms_mA": 38.501731246340455,
+        "KCL_rms_mA": 30.8213022338314,
+        "KCL_peak_mA": 573.9265692640729,
+        "KCL_over_p_CM_rms": 0.5586195773950234
+      },
+      "full_teacher_replay_four_current_error_pct": 0.24659795661967762,
+      "teacher_primary_balance_error_pct": 5.106193857853799e-09,
+      "teacher_secondary_balance_error_pct": 8.7283024982807e-09,
+      "teacher_cross_antisymmetry_pct": 2.8030149627547865e-09,
+      "observed_KCL_vs_dynamic_teacher_ground_error_pct": 0.010740463073226967,
+      "observed_primary_CM_vs_teacher_cross_plus_ground_error_pct": 0.006023688445785955,
+      "dynamic_ground_primary_norm_over_observed_CM": 0.3115052691307228,
+      "projected_ground_primary_error_vs_dynamic_pct": 16.236018779485153,
+      "zero_ground_replay_KCL_over_primary_CM": 7.19021154667153e-11,
+      "zero_ground_replay_primary_CM_vs_cross_error_pct": 1.4136326841098034e-08
+    },
+    "H1": {
+      "time_domain": {
+        "p_CM_rms_mA": 53.92324827720425,
+        "s_CM_rms_mA": 37.47307237786775,
+        "KCL_rms_mA": 30.057495647963385,
+        "KCL_peak_mA": 568.0914487223419,
+        "KCL_over_p_CM_rms": 0.5574125559618786
+      },
+      "full_teacher_replay_four_current_error_pct": 0.15921331638173075,
+      "teacher_primary_balance_error_pct": 8.530204602246193e-10,
+      "teacher_secondary_balance_error_pct": 8.843140272028926e-09,
+      "teacher_cross_antisymmetry_pct": 2.5870834110564856e-09,
+      "observed_KCL_vs_dynamic_teacher_ground_error_pct": 0.009614857027969792,
+      "observed_primary_CM_vs_teacher_cross_plus_ground_error_pct": 0.005337417895446982,
+      "dynamic_ground_primary_norm_over_observed_CM": 0.3107267513180779,
+      "projected_ground_primary_error_vs_dynamic_pct": 15.709424307178985,
+      "zero_ground_replay_KCL_over_primary_CM": 1.4157100128237432e-10,
+      "zero_ground_replay_primary_CM_vs_cross_error_pct": 6.0923913315384255e-09
+    },
+    "H2": {
+      "time_domain": {
+        "p_CM_rms_mA": 56.584079382516606,
+        "s_CM_rms_mA": 39.63627049898875,
+        "KCL_rms_mA": 31.64754295593085,
+        "KCL_peak_mA": 579.95883920668,
+        "KCL_over_p_CM_rms": 0.5593011903929521
+      },
+      "full_teacher_replay_four_current_error_pct": 0.46577406714990055,
+      "teacher_primary_balance_error_pct": 5.025407562825773e-09,
+      "teacher_secondary_balance_error_pct": 6.431243588606555e-09,
+      "teacher_cross_antisymmetry_pct": 2.9583477980662262e-09,
+      "observed_KCL_vs_dynamic_teacher_ground_error_pct": 0.011793775105065681,
+      "observed_primary_CM_vs_teacher_cross_plus_ground_error_pct": 0.0068002406824726105,
+      "dynamic_ground_primary_norm_over_observed_CM": 0.3120712562888323,
+      "projected_ground_primary_error_vs_dynamic_pct": 16.607119210097167,
+      "zero_ground_replay_KCL_over_primary_CM": 1.8726651155613601e-10,
+      "zero_ground_replay_primary_CM_vs_cross_error_pct": 3.405062601724809e-09
+    },
+    "H3": {
+      "time_domain": {
+        "p_CM_rms_mA": 58.38786180205526,
+        "s_CM_rms_mA": 42.64305120005276,
+        "KCL_rms_mA": 29.872050170521703,
+        "KCL_peak_mA": 602.7016327422781,
+        "KCL_over_p_CM_rms": 0.5116140452581226
+      },
+      "full_teacher_replay_four_current_error_pct": 0.3939955648306478,
+      "teacher_primary_balance_error_pct": 3.481138274822491e-09,
+      "teacher_secondary_balance_error_pct": 6.4263933673643e-09,
+      "teacher_cross_antisymmetry_pct": 2.2025403670600925e-09,
+      "observed_KCL_vs_dynamic_teacher_ground_error_pct": 0.09963539659435601,
+      "observed_primary_CM_vs_teacher_cross_plus_ground_error_pct": 0.038401666429136526,
+      "dynamic_ground_primary_norm_over_observed_CM": 0.31177924025176257,
+      "projected_ground_primary_error_vs_dynamic_pct": 16.43456415836623,
+      "zero_ground_replay_KCL_over_primary_CM": 9.790724345693535e-11,
+      "zero_ground_replay_primary_CM_vs_cross_error_pct": 4.237648254133862e-09
+    },
+    "SPS48": {
+      "time_domain": {
+        "p_CM_rms_mA": 46.446263405567024,
+        "s_CM_rms_mA": 31.02066120957163,
+        "KCL_rms_mA": 24.647338513785336,
+        "KCL_peak_mA": 349.3062386229,
+        "KCL_over_p_CM_rms": 0.5306635390357604
+      },
+      "full_teacher_replay_four_current_error_pct": 0.034804283401341715,
+      "teacher_primary_balance_error_pct": 2.569093109751535e-09,
+      "teacher_secondary_balance_error_pct": 2.46382782553812e-09,
+      "teacher_cross_antisymmetry_pct": 1.3561543824155247e-09,
+      "observed_KCL_vs_dynamic_teacher_ground_error_pct": 0.0019749575441046106,
+      "observed_primary_CM_vs_teacher_cross_plus_ground_error_pct": 0.0006514959659426288,
+      "dynamic_ground_primary_norm_over_observed_CM": 0.31150084570478664,
+      "projected_ground_primary_error_vs_dynamic_pct": 16.208767540320544,
+      "zero_ground_replay_KCL_over_primary_CM": 9.094384625701742e-11,
+      "zero_ground_replay_primary_CM_vs_cross_error_pct": 1.8445624337443066e-09
+    },
+    "TPS48": {
+      "time_domain": {
+        "p_CM_rms_mA": 164.00327660617074,
+        "s_CM_rms_mA": 156.82535512675952,
+        "KCL_rms_mA": 66.27533780382124,
+        "KCL_peak_mA": 1067.2393156937098,
+        "KCL_over_p_CM_rms": 0.4041098396038241
+      },
+      "full_teacher_replay_four_current_error_pct": 0.013727242309368552,
+      "teacher_primary_balance_error_pct": 1.3850259117971354e-09,
+      "teacher_secondary_balance_error_pct": 2.6705247896571663e-09,
+      "teacher_cross_antisymmetry_pct": 4.288188417165489e-10,
+      "observed_KCL_vs_dynamic_teacher_ground_error_pct": 0.0007862592809503535,
+      "observed_primary_CM_vs_teacher_cross_plus_ground_error_pct": 0.00011296652269776963,
+      "dynamic_ground_primary_norm_over_observed_CM": 0.2902761233412745,
+      "projected_ground_primary_error_vs_dynamic_pct": 12.074226101593707,
+      "zero_ground_replay_KCL_over_primary_CM": 2.96566078539399e-11,
+      "zero_ground_replay_primary_CM_vs_cross_error_pct": 8.86984113879229e-10
+    },
+    "TPS48_bus110": {
+      "time_domain": {
+        "p_CM_rms_mA": 174.93854790858936,
+        "s_CM_rms_mA": 172.15317952858635,
+        "KCL_rms_mA": 70.38268616667845,
+        "KCL_peak_mA": 1190.5419790097,
+        "KCL_over_p_CM_rms": 0.40232805752712386
+      },
+      "full_teacher_replay_four_current_error_pct": 0.16425650662576582,
+      "teacher_primary_balance_error_pct": 1.513337134321687e-09,
+      "teacher_secondary_balance_error_pct": 1.4290184424060965e-09,
+      "teacher_cross_antisymmetry_pct": 4.59304730685549e-10,
+      "observed_KCL_vs_dynamic_teacher_ground_error_pct": 0.007383554818655716,
+      "observed_primary_CM_vs_teacher_cross_plus_ground_error_pct": 0.003219173947999287,
+      "dynamic_ground_primary_norm_over_observed_CM": 0.29868254395219807,
+      "projected_ground_primary_error_vs_dynamic_pct": 11.839404585160489,
+      "zero_ground_replay_KCL_over_primary_CM": 2.345441694968952e-11,
+      "zero_ground_replay_primary_CM_vs_cross_error_pct": 1.510445835442753e-09
+    }
+  },
+  "H0_protocol": {
+    "training": "H0",
+    "fits": {
+      "direct3_oracle_ground": {
+        "z_pF_Mpc_Msc_Mcc": [
+          -0.381585556993352,
+          0.8252403682005118,
+          130.5867124309069
+        ],
+        "rank": 3,
+        "scaled_singular_values": [
+          1.4178640649683911,
+          0.9942481400473249,
+          0.0336471289078963
+        ],
+        "scaled_condition_number": 42.13922884325643
+      },
+      "direct3_raw": {
+        "z_pF_Mpc_Msc_Mcc": [
+          -0.38929661108831237,
+          0.8334373465708117,
+          179.10017356657693
+        ],
+        "rank": 3,
+        "scaled_singular_values": [
+          1.4178640649683911,
+          0.9942481400473249,
+          0.0336471289078963
+        ],
+        "scaled_condition_number": 42.13922884325643
+      },
+      "six6_oracle_background": {
+        "z_pF": [
+          16.645852901366883,
+          17.438529549174653,
+          132.63301085375787,
+          -13.368704893377538,
+          0.9249868448840857,
+          -0.6858064878990717
+        ],
+        "rank": 6,
+        "scaled_singular_values": [
+          1.4178640649683907,
+          1.3751754914771477,
+          1.0000516165074267,
+          0.994248140047325,
+          0.3298319753472491,
+          0.03364712890789636
+        ],
+        "scaled_condition_number": 42.13922884325635
+      },
+      "diagonal3_oracle_background": {
+        "z_pF_Mpp_Mss_Mcc": [
+          6.3245000642611515,
+          3.2629055652986465,
+          127.61941772516573
+        ],
+        "rank": 3,
+        "scaled_singular_values": [
+          1.0000000000000004,
+          1.0000000000000002,
+          1.0
+        ],
+        "scaled_condition_number": 1.0000000000000004
+      }
+    },
+    "scores": {
+      "H0": {
+        "direct3_oracle_ground": {
+          "primary_CM": {
+            "absolute_error_mA": 0.3527618065712337,
+            "relative_error_pct": 5.501760500546213,
+            "observed_norm_mA": 6.411798669466102
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.39024742730790807,
+            "relative_error_pct": 8.997431776071968,
+            "observed_norm_mA": 4.33732021559467
+          }
+        },
+        "direct3_raw": {
+          "primary_CM": {
+            "absolute_error_mA": 0.3527731685823307,
+            "relative_error_pct": 5.501937705285208,
+            "observed_norm_mA": 6.411798669466102
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 2.0730164054154145,
+            "relative_error_pct": 47.79486646989915,
+            "observed_norm_mA": 4.33732021559467
+          }
+        },
+        "six6_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 0.39803067992452235,
+            "relative_error_pct": 6.207785060688214,
+            "observed_norm_mA": 6.411798669466102
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.2339146518844899,
+            "relative_error_pct": 5.393068536730552,
+            "observed_norm_mA": 4.33732021559467
+          }
+        },
+        "diagonal3_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 0.4253264407520901,
+            "relative_error_pct": 6.633496506644152,
+            "observed_norm_mA": 6.411798669466102
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.238824991326051,
+            "relative_error_pct": 5.506279902216231,
+            "observed_norm_mA": 4.33732021559467
+          }
+        }
+      },
+      "H1": {
+        "direct3_oracle_ground": {
+          "primary_CM": {
+            "absolute_error_mA": 0.3564943259724425,
+            "relative_error_pct": 5.521106696247746,
+            "observed_norm_mA": 6.456936001883882
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.38673748728826157,
+            "relative_error_pct": 8.834304463800741,
+            "observed_norm_mA": 4.377678954500027
+          }
+        },
+        "direct3_raw": {
+          "primary_CM": {
+            "absolute_error_mA": 0.35651491174425803,
+            "relative_error_pct": 5.521425512661747,
+            "observed_norm_mA": 6.456936001883882
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 2.0984530385764844,
+            "relative_error_pct": 47.935288548727016,
+            "observed_norm_mA": 4.377678954500027
+          }
+        },
+        "six6_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 0.3991106831491603,
+            "relative_error_pct": 6.181115672088362,
+            "observed_norm_mA": 6.456936001883882
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.23875726644696146,
+            "relative_error_pct": 5.453969304933414,
+            "observed_norm_mA": 4.377678954500027
+          }
+        },
+        "diagonal3_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 0.42564312215520994,
+            "relative_error_pct": 6.592029439830655,
+            "observed_norm_mA": 6.456936001883882
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.2609893288612604,
+            "relative_error_pct": 5.96181975823003,
+            "observed_norm_mA": 4.377678954500027
+          }
+        }
+      },
+      "H2": {
+        "direct3_oracle_ground": {
+          "primary_CM": {
+            "absolute_error_mA": 0.36755286649590635,
+            "relative_error_pct": 5.651618741181622,
+            "observed_norm_mA": 6.503497198380717
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.41426268999285687,
+            "relative_error_pct": 9.431904018114398,
+            "observed_norm_mA": 4.392142765630848
+          }
+        },
+        "direct3_raw": {
+          "primary_CM": {
+            "absolute_error_mA": 0.3675752959241016,
+            "relative_error_pct": 5.651963623750356,
+            "observed_norm_mA": 6.503497198380717
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 2.106086701460893,
+            "relative_error_pct": 47.95123505413634,
+            "observed_norm_mA": 4.392142765630848
+          }
+        },
+        "six6_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 0.40663534177447896,
+            "relative_error_pct": 6.252564264588685,
+            "observed_norm_mA": 6.503497198380717
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.24422089947797043,
+            "relative_error_pct": 5.560404397348698,
+            "observed_norm_mA": 4.392142765630848
+          }
+        },
+        "diagonal3_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 0.43350334643190197,
+            "relative_error_pct": 6.665695904963847,
+            "observed_norm_mA": 6.503497198380717
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.22613630287337877,
+            "relative_error_pct": 5.148655563815639,
+            "observed_norm_mA": 4.392142765630848
+          }
+        }
+      },
+      "H3": {
+        "direct3_oracle_ground": {
+          "primary_CM": {
+            "absolute_error_mA": 0.4713274845947829,
+            "relative_error_pct": 5.895900242648784,
+            "observed_norm_mA": 7.994156366238568
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.5012148749143053,
+            "relative_error_pct": 9.27210615336579,
+            "observed_norm_mA": 5.4056205421285375
+          }
+        },
+        "direct3_raw": {
+          "primary_CM": {
+            "absolute_error_mA": 0.4712408272902658,
+            "relative_error_pct": 5.8948162345240105,
+            "observed_norm_mA": 7.994156366238568
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 2.591587596801554,
+            "relative_error_pct": 47.94246241674006,
+            "observed_norm_mA": 5.4056205421285375
+          }
+        },
+        "six6_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 0.517431595465422,
+            "relative_error_pct": 6.472622898029266,
+            "observed_norm_mA": 7.994156366238568
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.30600913250180667,
+            "relative_error_pct": 5.660943644063321,
+            "observed_norm_mA": 5.4056205421285375
+          }
+        },
+        "diagonal3_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 0.5308205903539981,
+            "relative_error_pct": 6.6401076740979645,
+            "observed_norm_mA": 7.994156366238568
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.2876185752476432,
+            "relative_error_pct": 5.3207318753896375,
+            "observed_norm_mA": 5.4056205421285375
+          }
+        }
+      }
+    },
+    "training_component_norms_mA_Mpc_Msc_Mcc": [
+      0.16993351066383616,
+      0.31309142434229387,
+      4.61429362356095
+    ],
+    "training_CM_cancellation_ratio": 0.9195294250438503
+  },
+  "TPS48_protocol": {
+    "training": "TPS48",
+    "fits": {
+      "direct3_oracle_ground": {
+        "z_pF_Mpc_Msc_Mcc": [
+          -1.1600837212380835,
+          2.5218311341852773,
+          127.1780831152874
+        ],
+        "rank": 3,
+        "scaled_singular_values": [
+          1.2238212658222012,
+          0.9785707016262313,
+          0.7380114438408731
+        ],
+        "scaled_condition_number": 1.6582686840911323
+      },
+      "direct3_raw": {
+        "z_pF_Mpc_Msc_Mcc": [
+          -5.554975112495739,
+          6.211139735769458,
+          160.3597374075362
+        ],
+        "rank": 3,
+        "scaled_singular_values": [
+          1.2238212658222012,
+          0.9785707016262313,
+          0.7380114438408731
+        ],
+        "scaled_condition_number": 1.6582686840911323
+      },
+      "six6_oracle_background": {
+        "z_pF": [
+          14.654365607719033,
+          15.140880546207853,
+          124.84474680269155,
+          -11.285908789682152,
+          -0.005596058246085419,
+          0.5702311959755905
+        ],
+        "rank": 6,
+        "scaled_singular_values": [
+          1.2238212658222014,
+          1.0995612619561823,
+          1.0121410845464047,
+          0.9785707016262317,
+          0.8755201060961169,
+          0.7380114438408728
+        ],
+        "scaled_condition_number": 1.6582686840911331
+      },
+      "diagonal3_oracle_background": {
+        "z_pF_Mpp_Mss_Mcc": [
+          9.705714588083007,
+          9.960222892159841,
+          124.94440180921602
+        ],
+        "rank": 3,
+        "scaled_singular_values": [
+          1.0000000000000002,
+          1.0,
+          0.9999999999999999
+        ],
+        "scaled_condition_number": 1.0000000000000004
+      }
+    },
+    "scores": {
+      "TPS48": {
+        "direct3_oracle_ground": {
+          "primary_CM": {
+            "absolute_error_mA": 1.4873507840331146,
+            "relative_error_pct": 4.332564554310891,
+            "observed_norm_mA": 34.32957005922057
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 1.3885886451167038,
+            "relative_error_pct": 4.9710161780394175,
+            "observed_norm_mA": 27.933697968055437
+          }
+        },
+        "direct3_raw": {
+          "primary_CM": {
+            "absolute_error_mA": 6.002150097693615,
+            "relative_error_pct": 17.483906985550785,
+            "observed_norm_mA": 34.32957005922057
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 7.490212180816635,
+            "relative_error_pct": 26.814252052779874,
+            "observed_norm_mA": 27.933697968055437
+          }
+        },
+        "six6_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 1.6507019618538605,
+            "relative_error_pct": 4.8083968398272985,
+            "observed_norm_mA": 34.32957005922057
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.9086685977588064,
+            "relative_error_pct": 3.2529477436104104,
+            "observed_norm_mA": 27.933697968055437
+          }
+        },
+        "diagonal3_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 1.6920537337447519,
+            "relative_error_pct": 4.928852096970214,
+            "observed_norm_mA": 34.32957005922057
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.924228511069585,
+            "relative_error_pct": 3.3086507634131324,
+            "observed_norm_mA": 27.933697968055437
+          }
+        }
+      },
+      "SPS48": {
+        "direct3_oracle_ground": {
+          "primary_CM": {
+            "absolute_error_mA": 0.8355480605532748,
+            "relative_error_pct": 7.0593184608284245,
+            "observed_norm_mA": 11.83610096625704
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 1.047518803492188,
+            "relative_error_pct": 13.083508190217492,
+            "observed_norm_mA": 8.006406143234697
+          }
+        },
+        "direct3_raw": {
+          "primary_CM": {
+            "absolute_error_mA": 1.0142031001133578,
+            "relative_error_pct": 8.56872633145577,
+            "observed_norm_mA": 11.83610096625704
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 4.528654808267278,
+            "relative_error_pct": 56.56289135536709,
+            "observed_norm_mA": 8.006406143234697
+          }
+        },
+        "six6_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 0.8164137206260251,
+            "relative_error_pct": 6.897657623515539,
+            "observed_norm_mA": 11.83610096625704
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.3947268240955778,
+            "relative_error_pct": 4.930137405396509,
+            "observed_norm_mA": 8.006406143234697
+          }
+        },
+        "diagonal3_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 0.8598684169673051,
+            "relative_error_pct": 7.264794541873728,
+            "observed_norm_mA": 11.83610096625704
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.32009986236992294,
+            "relative_error_pct": 3.998046772088909,
+            "observed_norm_mA": 8.006406143234697
+          }
+        }
+      },
+      "TPS48_bus110": {
+        "direct3_oracle_ground": {
+          "primary_CM": {
+            "absolute_error_mA": 1.4332070016070588,
+            "relative_error_pct": 4.396215083266211,
+            "observed_norm_mA": 32.60092999231156
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 1.3240794393084354,
+            "relative_error_pct": 4.875084141536489,
+            "observed_norm_mA": 27.160135104686066
+          }
+        },
+        "direct3_raw": {
+          "primary_CM": {
+            "absolute_error_mA": 6.6645770324641225,
+            "relative_error_pct": 20.442904647308715,
+            "observed_norm_mA": 32.60092999231156
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 7.19132350061278,
+            "relative_error_pct": 26.47749531765778,
+            "observed_norm_mA": 27.160135104686066
+          }
+        },
+        "six6_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 1.580879110062233,
+            "relative_error_pct": 4.849184089027704,
+            "observed_norm_mA": 32.60092999231156
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.8486677226321742,
+            "relative_error_pct": 3.1246815207695686,
+            "observed_norm_mA": 27.160135104686066
+          }
+        },
+        "diagonal3_oracle_background": {
+          "primary_CM": {
+            "absolute_error_mA": 1.626323805312204,
+            "relative_error_pct": 4.988581018074477,
+            "observed_norm_mA": 32.60092999231156
+          },
+          "secondary_CM": {
+            "absolute_error_mA": 0.8631791613004164,
+            "relative_error_pct": 3.1781107051690918,
+            "observed_norm_mA": 27.160135104686066
+          }
+        }
+      }
+    },
+    "training_component_norms_mA_Mpc_Msc_Mcc": [
+      0.32146761230997745,
+      0.678990275421715,
+      26.686701672221197
+    ],
+    "training_CM_cancellation_ratio": 0.9665674229957018
+  }
+}

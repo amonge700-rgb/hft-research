@@ -1,0 +1,256 @@
+{
+  "status": "direct_pretrained_task_training_completed",
+  "training": {
+    "device": "cuda",
+    "torch": "2.11.0+cu128",
+    "seed": 5801,
+    "epochs_completed": 76,
+    "best_epoch": 55,
+    "best_validation_loss": 0.00021603683126159012,
+    "training_seconds": 22.20300000000134,
+    "stop_reason": "validation_early_stop"
+  },
+  "source_encoder_sha256": "9d0bf8a09179bb11624f2258ae6991ab84f1e070b9139858332241b8e42f3052",
+  "script_sha256": "b534fa1d51f4391e3cfc98f882f24a4dc3a0eda0743e93e75f1dd01a86923fbf",
+  "classes": [
+    "open_baseline",
+    "P2_z_minus",
+    "P2_z_plus",
+    "S2_r_minus",
+    "S2_r_plus",
+    "reference_gap_minus",
+    "reference_gap_plus"
+  ],
+  "dab_window": {
+    "window_start_s": 5.719706701808319e-05,
+    "window_end_s": 7.148278081994786e-05,
+    "frequency_Hz": 70000.00237086319,
+    "adjacent_cycle_rms_mismatch": 0.0035166933213668468,
+    "positive_edge_count": 25,
+    "sample_count": 8192,
+    "voltage_peak_V": [
+      380.6286254636476,
+      300.60515237908464
+    ]
+  },
+  "frequencies_Hz": [
+    70000.00237086319,
+    350000.011854316,
+    770000.0260794951,
+    1050000.0355629479,
+    1330000.0450464007,
+    1750000.0592715798,
+    2030000.0687550325,
+    2310000.0782384854,
+    2730000.0924636647,
+    3010000.101947117,
+    3290000.11143057,
+    3710000.1256557493,
+    3990000.135139202,
+    4270000.144622655,
+    4690000.158847834,
+    4970000.168331287
+  ],
+  "test": {
+    "samples": 256,
+    "seven_class_accuracy": 1.0,
+    "family_accuracy": 1.0,
+    "healthy_false_update_rate": 0.0,
+    "acceptance_at_0p7": 1.0,
+    "accepted_accuracy": 1.0,
+    "confusion": [
+      [
+        40,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        36,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36
+      ]
+    ],
+    "coordinate_l2": {
+      "mean": 0.00604019458923075,
+      "p95": 0.01664053648710251
+    },
+    "healthy_coordinate_l2": {
+      "mean": 0.5806010090918453,
+      "p95": 0.957992821931839
+    },
+    "turn_voltage_nrmse": {
+      "mean": 3.0026103140812425e-06,
+      "p95": 1.0689944174209272e-05
+    },
+    "healthy_turn_voltage_nrmse": {
+      "mean": 0.0002953330574198761,
+      "p95": 0.0006568279487877509
+    },
+    "net_displacement_nrmse": {
+      "mean": 0.0002754027176230951,
+      "p95": 0.0009964007942326993
+    },
+    "healthy_net_displacement_nrmse": {
+      "mean": 0.02404943451187118,
+      "p95": 0.0651183681398372
+    }
+  },
+  "original_endpoints": {
+    "samples": 7,
+    "seven_class_accuracy": 1.0,
+    "family_accuracy": 1.0,
+    "healthy_false_update_rate": 0.0,
+    "acceptance_at_0p7": 1.0,
+    "accepted_accuracy": 1.0,
+    "confusion": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "coordinate_l2": {
+      "mean": 0.02953997254371643,
+      "p95": 0.04199780523777008
+    },
+    "healthy_coordinate_l2": {
+      "mean": 1.0,
+      "p95": 1.0
+    },
+    "turn_voltage_nrmse": {
+      "mean": 1.66352963019561e-05,
+      "p95": 2.8448196300646754e-05
+    },
+    "healthy_turn_voltage_nrmse": {
+      "mean": 0.0004901471228607872,
+      "p95": 0.0007277922785544573
+    },
+    "net_displacement_nrmse": {
+      "mean": 0.0013799810173040616,
+      "p95": 0.002989402880502608
+    },
+    "healthy_net_displacement_nrmse": {
+      "mean": 0.04091335303511184,
+      "p95": 0.07247000618205464
+    }
+  },
+  "total_seconds": 24.14099999999962,
+  "scope": "single-seed known seven-teacher convex matrix family; new amplitude/noise only, not unseen geometry or full turn localization",
+  "not_claimed": [
+    "pretraining superiority",
+    "hardware validity",
+    "closed-loop DAB",
+    "physical intermediate displacements"
+  ]
+}

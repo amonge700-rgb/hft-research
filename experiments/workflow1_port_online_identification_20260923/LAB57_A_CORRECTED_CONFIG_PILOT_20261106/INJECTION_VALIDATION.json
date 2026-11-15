@@ -1,0 +1,102 @@
+{
+  "sentinel_gate_passed": true,
+  "tolerance_uH": 0.5,
+  "rows": [
+    {
+      "config_id": 1,
+      "requested_L_uH": 35.65179036295015,
+      "residual_best_L_uH": 35.65179036295015,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 2.5596170552272557e-08,
+      "events": 5
+    },
+    {
+      "config_id": 2,
+      "requested_L_uH": 32.160178030653306,
+      "residual_best_L_uH": 32.160178030653306,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 3.023688373968149e-08,
+      "events": 5
+    },
+    {
+      "config_id": 3,
+      "requested_L_uH": 37.72479832736944,
+      "residual_best_L_uH": 37.72479832736944,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 3.362956530654001e-08,
+      "events": 5
+    },
+    {
+      "config_id": 4,
+      "requested_L_uH": 33.07123139045621,
+      "residual_best_L_uH": 33.07123139045621,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 2.4407253026083376e-08,
+      "events": 5
+    },
+    {
+      "config_id": 5,
+      "requested_L_uH": 34.360466557186285,
+      "residual_best_L_uH": 34.360466557186285,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 3.464903860138055e-08,
+      "events": 5
+    },
+    {
+      "config_id": 6,
+      "requested_L_uH": 37.40126069259443,
+      "residual_best_L_uH": 37.40126069259443,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 2.602531888470966e-08,
+      "events": 5
+    },
+    {
+      "config_id": 7,
+      "requested_L_uH": 36.70261219818734,
+      "residual_best_L_uH": 36.70261219818734,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 3.458013128747303e-08,
+      "events": 5
+    },
+    {
+      "config_id": 8,
+      "requested_L_uH": 33.55023701121845,
+      "residual_best_L_uH": 33.55023701121845,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 3.185277390647976e-08,
+      "events": 5
+    },
+    {
+      "config_id": 9,
+      "requested_L_uH": 35.733187278199715,
+      "residual_best_L_uH": 35.733187278199715,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 3.088761607168242e-08,
+      "events": 5
+    },
+    {
+      "config_id": 10,
+      "requested_L_uH": 31.363518045814082,
+      "residual_best_L_uH": 31.363518045814082,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 3.848094023551115e-08,
+      "events": 5
+    },
+    {
+      "config_id": 11,
+      "requested_L_uH": 39.921766278356806,
+      "residual_best_L_uH": 39.921766278356806,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 2.689991946711419e-08,
+      "events": 5
+    },
+    {
+      "config_id": 12,
+      "requested_L_uH": 31.505364860160213,
+      "residual_best_L_uH": 31.505364860160213,
+      "abs_L_error_uH": 0.0,
+      "requested_max_cap_error": 2.4704019500864846e-08,
+      "events": 5
+    }
+  ]
+}

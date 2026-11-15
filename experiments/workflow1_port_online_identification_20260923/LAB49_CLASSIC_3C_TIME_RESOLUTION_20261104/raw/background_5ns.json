@@ -1,0 +1,1 @@
+{"Fsw_Hz":100000,"turn_ratio_primary_over_secondary":1,"leakage_L_H":3.5E-5,"leakage_R_Ohm":0.02,"leakage_parallel_G_S":1E-9,"sample_dt_s":5E-9,"columns":["t_s","vp_V","vs_V","vps_V","ip_A","is_A"]}

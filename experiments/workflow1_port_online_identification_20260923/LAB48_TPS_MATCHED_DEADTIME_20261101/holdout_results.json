@@ -1,0 +1,94 @@
+{
+  "source_training_sha256": "8ed37d1c1988c5e0871ac36acfd831a15085328ff99447f3658ed2b0cc310289",
+  "holdout_sha256": "1c12829a52b309e2e5446f4b0fb1716ab4361f27e989ff42332dba188b99525c",
+  "frozen_z_pF": [
+    14.654365607719047,
+    15.140880546207852,
+    124.84474680269155,
+    -11.285908789682168,
+    -0.0055960582461057435,
+    0.5702311959755936
+  ],
+  "refit": false,
+  "frequency_band_Hz": [
+    100000,
+    2000000
+  ],
+  "numerical_gate_pass": true,
+  "device_stress_and_ZVS_verified": false,
+  "gate_pass": true,
+  "gates": {
+    "p": {
+      "both_on_samples": 0,
+      "both_off_fraction_by_leg": [
+        0.03537351640679544,
+        0.03444263439609029
+      ],
+      "both_off_interval_s_by_leg": [
+        [
+          9.876107990590996e-08,
+          9.920624461470285e-08
+        ],
+        [
+          9.961643835370443e-08,
+          9.955773531519405e-08
+        ]
+      ],
+      "gate_levels_V": [
+        0.0,
+        20.0
+      ]
+    },
+    "s": {
+      "both_on_samples": 0,
+      "both_off_fraction_by_leg": [
+        0.019083081219455435,
+        0.019083081219455435
+      ],
+      "both_off_interval_s_by_leg": [
+        [
+          9.999999999909441e-08,
+          9.999999999909441e-08
+        ],
+        [
+          9.999999999909441e-08,
+          9.999999999910796e-08
+        ]
+      ],
+      "gate_levels_V": [
+        0.0,
+        20.0
+      ]
+    }
+  },
+  "holdout_drift": 0.007412369345295583,
+  "holdout_primary_power_W": 147.51370135227333,
+  "holdout_secondary_power_W": -144.69368207387586,
+  "holdout_terminal_power_balance_W": 2.820019278397467,
+  "voltage_spectrum_change_h1_20": 0.07229866402784596,
+  "frozen_score_h1_20": {
+    "primary_CM": {
+      "absolute_error_A": 0.001580879110062235,
+      "relative_error": 0.048491840890277096,
+      "observed_norm_A": 0.03260092999231157
+    },
+    "secondary_CM": {
+      "absolute_error_A": 0.0008486677226321733,
+      "relative_error": 0.031246815207695657,
+      "observed_norm_A": 0.027160135104686067
+    },
+    "primary_DM": {
+      "absolute_error_A": 0.0008212974480394939,
+      "relative_error": 0.001666600007232481,
+      "observed_norm_A": 0.49279817861234876
+    },
+    "secondary_DM": {
+      "absolute_error_A": 0.0008208599647219025,
+      "relative_error": 0.0016678414382321457,
+      "observed_norm_A": 0.49216906709788055
+    }
+  },
+  "four_current_absolute_error_A": 0.0020751840862230555,
+  "four_current_relative_error": 0.0021058786707365226,
+  "caveat": "Frozen conditional four-terminal-voltage-driven prediction; oracle magnetic/ground background; one numerical run, no hardware or uncertainty interval."
+}

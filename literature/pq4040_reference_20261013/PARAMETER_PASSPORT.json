@@ -1,0 +1,44 @@
+{
+  "status": "candidate_not_teacher_certified",
+  "source_title": "Integration of Electrostatic Simulation in FEM Magnetics Toolbox for Capacitance Optimization in Magnetic Components",
+  "author": "Othman Abujazar",
+  "year": 2025,
+  "publication_type": "master_thesis",
+  "doi": "10.17619/UNIPB/1-2613",
+  "source_sha256": "01f4551310860de41b6dd58baba2dcea8ad5eda1a5da7798bcbcc78a520c17ca",
+  "declared_sample": {
+    "core_family": "PQ40/40",
+    "primary_turns": 58,
+    "secondary_turns": 50,
+    "wire_diameter_mm": 0.50,
+    "measurement_instrument": "Wayne Kerr 6515B",
+    "source_printed_page": 41
+  },
+  "unknown_sample_parameters": [
+    "core manufacturer and material grade",
+    "air gap",
+    "exact bobbin part and dimensions",
+    "conductor enamel thickness",
+    "layer insulation thickness and material",
+    "individual turn coordinates and winding connection order",
+    "leads and measurement de-embedding",
+    "raw measurement files and original model version"
+  ],
+  "vendor_option_not_assigned_to_sample": {
+    "manufacturer": "TDK",
+    "core_family": "PQ40/40",
+    "candidate_material": "N87",
+    "source": "https://www.tdk-electronics.tdk.com/inf/80/db/fer/pq_40_40.pdf"
+  },
+  "unresolved_source_conflicts": [
+    "Table 4.8: ABCD-vs-E measured 358.15 pF conflicts with Figure 4.22 ratio 0.95 and plotted value near 36 pF",
+    "Equation 5.1 states ratio 2.27, but 23.55/9.77 is approximately 2.41"
+  ],
+  "supporting_information": {
+    "requested": true,
+    "embedded_appendix_pdf_pages": [70, 71, 72, 73, 74, 75],
+    "independent_attachments_status": "not_found_on_official_landing_page"
+  },
+  "training_labels_allowed": false,
+  "hardware_validation_claim_allowed": false
+}

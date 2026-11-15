@@ -1,0 +1,12 @@
+{
+  "command": "python scripts/run_robustness.py",
+  "truth_used_by_estimator": false,
+  "input_sha256": "8a8ef0cd776c2af014e0bd428227d3422dbb18fd9819c68e7e413a8cba9ab83d",
+  "background_sha256": "7e909d8bc6d3d406205b27b952ba99f57dd9d10971d4dd12e77fb5edc412ea13",
+  "method_spec_sha256": "a095024f0783706ce0ac6142b0eca065e20496ae03a0f9f35973d4e10b01397f",
+  "runner_sha256": "cd9455845e0096718fe008d84740ad7962e8bd9009c1a9726f3fa32bac836758",
+  "core_estimator_sha256": "8f64d6228a842170ccb1c4bf4cf9c454eeba5def98fa28a8abb5fe2f14e9a29d",
+  "output_sha256": "079863649586d3ec20abdf64c62cfe610a3e0fd5139111fd96533c56ae4283e7",
+  "numpy_version": "2.5.3",
+  "condition_rows": 66
+}

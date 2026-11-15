@@ -1,0 +1,1106 @@
+{
+  "status": "intermediate_superseded",
+  "reason": "Ordinary fine mesh failed subsequent local-dense C comparison; retain for audit, not new training.",
+  "source_model_unchanged": true,
+  "source_sha256": "cc5a8e590bac55cb4b9865eccb2244481a3271f9521d0ac0448f257c4c95dd8f",
+  "teachers": [
+    {
+      "label": "open_baseline_fine",
+      "static_plane_current_max_error_A": 8.881784197001252e-16,
+      "model_sha256": "9d97adbbd77cfe960c4bcedef0796ed62b3bf154787c87115a57f5610ffa2968",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.0,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              13.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.0,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "approved_scope": "quasistatic ideal uniform-current/linear-core matrix teacher; not arbitrary MHz or hardware",
+      "C_sha256": "16db1d2988d780b6aafbf49438775833e7dfc3cd5685c4c96711439279810289",
+      "L_sha256": "426771b496792cb128fd859ff607395932e41f9e14adced0a54610e368f5bc31"
+    },
+    {
+      "label": "P2_z_minus_fine",
+      "static_plane_current_max_error_A": 7.771561172376096e-16,
+      "model_sha256": "52a9e2c806a8e1987a7e87a482a813cb30c8d62bdf56577a9f9348543d6885a2",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.0,
+              -1.175
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.0,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              13.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.0,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "approved_scope": "quasistatic ideal uniform-current/linear-core matrix teacher; not arbitrary MHz or hardware",
+      "C_sha256": "7b2e929de7f28f876e81d2cc8ddb81acc285e088168cee5a60bc87a7efcb6336",
+      "L_sha256": "956310ae64316985ceda8152deab5e107b13a7d17cd5815d64105c56d24aff72"
+    },
+    {
+      "label": "P2_z_plus_fine",
+      "static_plane_current_max_error_A": 4.440892098500626e-16,
+      "model_sha256": "6e7002fd9fe5875cdc3d41df6938e03c26c7e3500ffe969c31667294a1f4d7bb",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.0,
+              -1.075
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.0,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              13.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.0,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "approved_scope": "quasistatic ideal uniform-current/linear-core matrix teacher; not arbitrary MHz or hardware",
+      "C_sha256": "29581cb85821d6e5a1231fe39fe3321409660ce9733d492afe4215097dba00d5",
+      "L_sha256": "1e86752f3bd6f5d542cae89f91db0a5d34fe037722cac70baeda261b7cbcf423"
+    },
+    {
+      "label": "S2_r_minus_fine",
+      "static_plane_current_max_error_A": 9.992007221626409e-16,
+      "model_sha256": "9c4254732031922524e3963c74b0de5d82f64ab1cea9d4a88cbb0d1c4e780eb3",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.0,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              12.9,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.0,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "approved_scope": "quasistatic ideal uniform-current/linear-core matrix teacher; not arbitrary MHz or hardware",
+      "C_sha256": "dd06a862f8f31a71e2ed6f85effb34e89ea4b3b3146c946f151e60c5f38431a3",
+      "L_sha256": "3144c5684110afbd3ee67198e8cf12adfa00405de77ce875365a1fb0b8a629f9"
+    },
+    {
+      "label": "S2_r_plus_fine",
+      "static_plane_current_max_error_A": 9.992007221626409e-16,
+      "model_sha256": "390ad9a86b1a89dee3e16fead1bbb7b933ee94dcacbb99e77535a166045ae6b7",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.0,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              13.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.1,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.0,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "approved_scope": "quasistatic ideal uniform-current/linear-core matrix teacher; not arbitrary MHz or hardware",
+      "C_sha256": "e2b9f5a530d4727348b9d6c277196b3c63662fdbe860929dd0b4273300512a81",
+      "L_sha256": "307c28a03f23f050896852715b7131aa9fe7ab5aff92300d76ffb898d2df0e51"
+    },
+    {
+      "label": "reference_gap_minus_fine",
+      "static_plane_current_max_error_A": 6.661338147750939e-16,
+      "model_sha256": "07dc892a4aadacc189b7742b9415c4657b6ba09374eb376ce20bcb2dbbf720d8",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              10.9,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              10.9,
+              -1.125
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              10.9,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              10.9,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              12.9,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              12.9,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              12.9,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              12.9,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "approved_scope": "quasistatic ideal uniform-current/linear-core matrix teacher; not arbitrary MHz or hardware",
+      "C_sha256": "b4338f2dea13a3a180fd7a495df1794865f7ebb188c6493634a3fadfb1b3879a",
+      "L_sha256": "0bd879bd18767b007a5a75d7c4068ed20c42883a422af32e2f28b4401818ca73"
+    },
+    {
+      "label": "reference_gap_plus_fine",
+      "static_plane_current_max_error_A": 4.440892098500626e-16,
+      "model_sha256": "a4a242588ca5b32161cf9ed281c3646cf01bc4387a2761a116d9ca5861d15729",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.1,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.1,
+              -1.125
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.1,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.1,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              13.1,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.1,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.1,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.1,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "approved_scope": "quasistatic ideal uniform-current/linear-core matrix teacher; not arbitrary MHz or hardware",
+      "C_sha256": "1091b92f07b2839e77628913054f78ccec6cbb17e1a1bf1df809473b601016b4",
+      "L_sha256": "05368c09ea271670c4b705851f9380a1e914ba811b718cbf5e9cd24b2970b56a"
+    }
+  ],
+  "candidate_basis_coverage": [
+    {
+      "label": "P2_z_minus_fine",
+      "unweighted_log_edge_change_rms": 0.026856882396731414,
+      "unweighted_out_of_basis_fraction": 0.9701288135411269
+    },
+    {
+      "label": "P2_z_plus_fine",
+      "unweighted_log_edge_change_rms": 0.027520648136347144,
+      "unweighted_out_of_basis_fraction": 0.9681717290542352
+    },
+    {
+      "label": "S2_r_minus_fine",
+      "unweighted_log_edge_change_rms": 0.12596985942336886,
+      "unweighted_out_of_basis_fraction": 0.972302558954302
+    },
+    {
+      "label": "S2_r_plus_fine",
+      "unweighted_log_edge_change_rms": 0.11864092724632168,
+      "unweighted_out_of_basis_fraction": 0.9568417462643116
+    },
+    {
+      "label": "reference_gap_minus_fine",
+      "unweighted_log_edge_change_rms": 0.02478315648622066,
+      "unweighted_out_of_basis_fraction": 0.9210104314418924
+    },
+    {
+      "label": "reference_gap_plus_fine",
+      "unweighted_log_edge_change_rms": 0.023620263147146638,
+      "unweighted_out_of_basis_fraction": 0.9207063544912335
+    }
+  ],
+  "coverage_scope": "parameter-space diagnostic only; not an internal-task accuracy test",
+  "superseded_by": "verified_dense_manifest.json"
+}

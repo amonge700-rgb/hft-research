@@ -1,0 +1,14 @@
+{
+  "status": "READY_FOR_DAB_SIMULATION",
+  "effective_length_IW_m": 0.21806523,
+  "effective_length_OW_m": 0.50366831,
+  "corner_and_leads": "absorbed_into_effective_lengths",
+  "Cp_ground_F": 3.513057453581388e-10,
+  "Cs_ground_F": 2.1620712708652542e-11,
+  "Cps_F": 8.092243218129479e-11,
+  "Cturn_min_eigen_F": 2.9088700629754103e-12,
+  "Cturn_symmetry_relative_error": 0.0,
+  "Cnode_energy_relative_error": 1.4535151777265997e-16,
+  "source_IW": "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB60_IW_OW_CAP_CORRECTION_20261110\\IW_EPSR35_MAXWELL_C_56x56.csv",
+  "source_OW": "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB60_IW_OW_CAP_CORRECTION_20261110\\OW_EPSR35_MAXWELL_C_56x56.csv"
+}

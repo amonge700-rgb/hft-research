@@ -1,0 +1,45 @@
+{
+  "status": "STRUCTURAL_COUNTEREXAMPLE_NOT_IDENTIFICATION",
+  "input_sha256": {
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\Cturn_approx_56x56_F.csv": "9c4d8672bb76bf775aefabb560dc3a862fbf7c3c0e90cdc3d5d3b71d77ef855c",
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\Cnode_approx_58x58_F.csv": "8fef02ecec3774da22de3dd105af5027b8a91ecb53ed107de28beb0010a80116",
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\approx_dab_80us.csv": "5e3b1e2543ce9637b48e48d571aa5f6efd67a1d1c3ed7672fb20507f6cb705a4",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\LAB30_L56_100KHZ_20261020.csv": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\LAB30_R56_100KHZ_20261020.csv": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61"
+  },
+  "edge_candidate_count": 120,
+  "projection_rank": 6,
+  "projection_singular_values": [
+    6.997053936759071,
+    6.8210026813547415,
+    1.3576434156367811,
+    0.5170162311167252,
+    0.40152484344076655,
+    0.12498540062786218
+  ],
+  "max_projection_null_residual": 1.817990202823694e-15,
+  "variants": {
+    "0.1": {
+      "changed_edge_count": 120,
+      "max_relative_edge_change": 0.1,
+      "max_abs_six_coordinate_change_pF": 5.169878828456423e-14,
+      "ground_row_sum_max_abs_change_F": 3.554291694563791e-26,
+      "min_full_capacitance_eigen_F": 2.908489271551956e-12,
+      "h11_20_port_response_change_mA": 0.8097161782572476,
+      "h11_20_reference_norm_mA": 49.391871203617626,
+      "h11_20_port_response_change_pct_of_observed": 1.6393713348481953,
+      "h15_primary_cm_response_change_mA": 1.029644198744581
+    },
+    "0.5": {
+      "changed_edge_count": 120,
+      "max_relative_edge_change": 0.5,
+      "max_abs_six_coordinate_change_pF": 5.169878828456423e-14,
+      "ground_row_sum_max_abs_change_F": 5.169878828456423e-26,
+      "min_full_capacitance_eigen_F": 2.906051793867348e-12,
+      "h11_20_port_response_change_mA": 4.212598243901447,
+      "h11_20_reference_norm_mA": 49.391871203617626,
+      "h11_20_port_response_change_pct_of_observed": 8.52893024954459,
+      "h15_primary_cm_response_change_mA": 5.41527037300816
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "named": {
+    "geom1_air_dom": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "geom1_air_bnd": {
+      "error": "Exception:\r\n\tcom.comsol.util.exceptions.FlException: 未知特征。\r\nMessages:\r\n\t未知特征。\r\n\t- 标记: geom1_air_bnd\r\n"
+    },
+    "geom1_core_dom": [
+      2
+    ],
+    "geom1_core_bnd": {
+      "error": "Exception:\r\n\tcom.comsol.util.exceptions.FlException: 未知特征。\r\nMessages:\r\n\t未知特征。\r\n\t- 标记: geom1_core_bnd\r\n"
+    },
+    "geom1_P1_dom": [
+      3
+    ],
+    "geom1_P1_bnd": {
+      "error": "Exception:\r\n\tcom.comsol.util.exceptions.FlException: 未知特征。\r\nMessages:\r\n\t未知特征。\r\n\t- 标记: geom1_P1_bnd\r\n"
+    },
+    "geom1_P2_dom": [
+      4
+    ],
+    "geom1_P2_bnd": {
+      "error": "Exception:\r\n\tcom.comsol.util.exceptions.FlException: 未知特征。\r\nMessages:\r\n\t未知特征。\r\n\t- 标记: geom1_P2_bnd\r\n"
+    },
+    "geom1_P3_dom": [
+      5
+    ],
+    "geom1_P3_bnd": {
+      "error": "Exception:\r\n\tcom.comsol.util.exceptions.FlException: 未知特征。\r\nMessages:\r\n\t未知特征。\r\n\t- 标记: geom1_P3_bnd\r\n"
+    },
+    "geom1_P4_dom": [
+      6
+    ],
+    "geom1_P4_bnd": {
+      "error": "Exception:\r\n\tcom.comsol.util.exceptions.FlException: 未知特征。\r\nMessages:\r\n\t未知特征。\r\n\t- 标记: geom1_P4_bnd\r\n"
+    },
+    "geom1_S1_dom": [
+      7
+    ],
+    "geom1_S1_bnd": {
+      "error": "Exception:\r\n\tcom.comsol.util.exceptions.FlException: 未知特征。\r\nMessages:\r\n\t未知特征。\r\n\t- 标记: geom1_S1_bnd\r\n"
+    },
+    "geom1_S2_dom": [
+      8
+    ],
+    "geom1_S2_bnd": {
+      "error": "Exception:\r\n\tcom.comsol.util.exceptions.FlException: 未知特征。\r\nMessages:\r\n\t未知特征。\r\n\t- 标记: geom1_S2_bnd\r\n"
+    },
+    "geom1_S3_dom": [
+      9
+    ],
+    "geom1_S3_bnd": {
+      "error": "Exception:\r\n\tcom.comsol.util.exceptions.FlException: 未知特征。\r\nMessages:\r\n\t未知特征。\r\n\t- 标记: geom1_S3_bnd\r\n"
+    },
+    "geom1_S4_dom": [
+      10
+    ],
+    "geom1_S4_bnd": {
+      "error": "Exception:\r\n\tcom.comsol.util.exceptions.FlException: 未知特征。\r\nMessages:\r\n\t未知特征。\r\n\t- 标记: geom1_S4_bnd\r\n"
+    }
+  },
+  "physics_tags": [
+    "es",
+    "inductioncurrents"
+  ],
+  "geometry_unit": "m",
+  "getVertex": "[<java array 'double[]'>, <java array 'double[]'>, <java array 'double[]'>, <java array 'double[]'>]",
+  "getEdge": "[<java array 'double[]'>, <java array 'double[]'>, <java array 'double[]'>, <java array 'double[]'>, <java array 'double[]'>, <java array 'double[]'>, <java array 'double[]'>, <java array 'double[]'>]",
+  "getSD": "[nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan, nan]"
+}

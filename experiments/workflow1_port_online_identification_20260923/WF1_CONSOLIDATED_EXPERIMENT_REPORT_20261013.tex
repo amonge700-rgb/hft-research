@@ -1,0 +1,143 @@
+\documentclass[UTF8,a4paper,11pt]{ctexart}
+\usepackage[margin=23mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,array,tabularx}
+\usepackage{xcolor,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black}
+\definecolor{navy}{RGB}{28,57,85}
+\definecolor{pale}{RGB}{238,244,248}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{3pt}
+\pagestyle{plain}
+\newcommand{\src}[1]{\textsuperscript{\textcolor{navy}{[#1]}}}
+\newcommand{\Cx}{C_{\mathrm{x}}}
+\newcommand{\Cpp}{C_{\mathrm{pp}}}
+\newcommand{\Css}{C_{\mathrm{ss}}}
+\newcommand{\Cps}{C_{\mathrm{ps}}}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries 工作流一：端口在线电容辨识\par}
+\vspace{5pt}
+{\Large 近期实验结果、失败边界与路线收敛报告\par}
+\vspace{8pt}
+{\color{navy}\rule{0.94\linewidth}{1pt}}\par
+\small 证据截止：2026 年 10 月 12 日\qquad 报告整理：2026 年 10 月 13 日\par
+\small 性质：已有实验的只读汇总；\textbf{本报告未运行新实验，也不等同于实物验证。}
+\end{center}
+
+\section*{一页结论}
+\noindent\colorbox{pale}{\parbox{0.96\linewidth}{\vspace{5pt}\textbf{当前最强结论：}在已知器件标称矩阵、规定的 DAB 波形和测量链的同族数值模型中，单工况的自然上升事件包含估计跨绕组支路总电容 $\Cx$ 的信息；物理基线在匹配教师上取得较小误差。但保持 $\Cx$ 总和不变的支路重分布可使估计明显失效，名义 Fisher 门控未能拒绝这些大错误。\textbf{尚未证明：}实测自然 PWM 下的 $\Cx$ 在线真值辨识，更未证明三个电容的稳健实物联合辨识。\vspace{5pt}}}
+
+本报告的作用是把已经完成的实验放在同一张证据地图上。\textbf{建议}将近期决定性问题收敛到物理定义明确的 $\Cx$；这是一项路线建议，\textbf{不是}把原来的三电容任务悄悄改名为成功。若文章仍以三个电容为主张，必须另行完成三项各自的独立真值验证。
+
+\subsection*{术语先锁定}
+\begin{itemize}
+\item 原始分布量 $\Cpp,\Css,\Cps$ 分别是 4+4 匝 Maxwell 电容矩阵中原边内部 6 条、副边内部 6 条、跨绕组 16 条正互电容支路之和；近期单目标工作令 $\Cx=\Cps$。它们\textbf{不是} Liu 型 $\Pi$ 网络端口电容的直接同义词。\src{E34,E41}
+\item $\Cx,C_{d1},C_{d2}$ 是另一种能量等效拓扑的三个坐标；其中 $C_{d1},C_{d2}$ 依赖所选内部电位映射，不能称为 $\Cpp,\Css$ 的新名字，也不能由单次 LCR 读数直接给出真值。\src{E36}
+\item 本报告中的 P95 是有限合成测试样本\emph{相对误差的经验第 95 百分位}，不是参数置信区间，也不是实物总体性能上界。\src{E34,E41,E42}
+\end{itemize}
+
+\section{研究任务与共用仿真条件}
+目标保持为：从\textbf{固定正常 DAB 工况}的一份端口电压、电流记录中，估计事先定义的变压器电容参数；不以额外诊断脉冲、多负载窗口或人为错时作为主结果的必要条件。单沿、同周期两个自然事件、完整周期以及不重复计数的联合实现，都可以比较；完整周期 FFT 与其原始时域记录并非两份独立观测。\src{W1}
+
+主要数值链从 12 个 COMSOL 静电/电感矩阵出发，建立 4+4 匝四端电路；端口瞬态由频域网络求解及逆变换生成，\textbf{不是}完整 COMSOL 瞬态或实机波形。常见设定为 $100\,\mathrm{kHz}$、$30^\circ$ 相移、约 $40\,\mathrm{ns}$ 边沿、两侧差模与绕组净电流共四通道、名义 $50\,\mathrm{MHz}$ 电流链路。不同实验幅值和干扰条件不完全相同：EXP-034/035 的差模电压为 $\pm2\,\mathrm{V}$，EXP-036 的有利工况为 $\pm48\,\mathrm{V}$；不能把各表误差视作严格同条件算法排名。$20/30\,\mathrm{ns}$ 桥臂时差是\textbf{规定的数值波形}，不是已测得的器件天然时差。\src{E34,E35,E36,E38}
+
+\section{已完成的三段证据}
+\subsection{原始三电容：单沿可估一项，但三项联合未通过}
+EXP-034 在 12 几何、每几何 5 种噪声种子的配对比较中，四通道原副边事件使 $\Cps$ P95 为 $1.21\%$，仅原边一个上升事件为 $2.34\%$；对应的 $\Cpp/\Css$ 仍存在约 $88\%$--$105\%$ 量级的 P95 误差。只用差模电流的完整周期 FFT，$\Cps$ P95 为 $92.7\%$。\src{E34} 这证明“单沿必然不能辨电容”过强；但也不能推出“单沿能辨三个电容”。
+
+\begin{table}[htbp]
+\centering\small
+\caption{EXP-034 的原始三电容误差（每行 $12\times5=60$ 个合成例）。}\label{tab:e34}
+\begin{tabular}{p{0.47\linewidth}rrr}
+\toprule
+方法及通道 & $\Cpp$ P95 & $\Css$ P95 & $\Cps$ P95\\
+\midrule
+周期 FFT；仅差模电流 & 106.0\% & 41.8\% & 92.7\%\\
+同周期原、副上升事件；差模+净电流 & 88.4\% & 82.6\% & \textbf{1.21\%}\\
+同周期原、副事件 CWT；四通道 & 106.0\% & 93.5\% & 1.33\%\\
+仅原边上升事件；四通道 & 106.0\% & 104.5\% & 2.34\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+EXP-035 保持三个原始总量均未知，改用宽区间先验并容许有限支路分布变化。两只测试几何、两种校准条件共四案例中，$\Cpp$ 点误差为 $10.16\%$--$65.20\%$，$\Css$ 为 $37.74\%$--$56.79\%$，而 $\Cps$ 为 $0.38\%$--$0.92\%$。端口加权残差已接近设定噪声水平，前两项仍可在很宽的先验范围内变化；所有四案例的三项联合验收失败。\src{E35} 因而\textbf{端口拟合好并不保证内部电容总量正确}。
+
+\subsection{能量等效三坐标：有条件的数值正结果}
+EXP-036 改用 $\Cx,C_{d1},C_{d2}$ 和三个耦合比值描述四端电容能量。这是新的等效参数定义，不是对 EXP-034 失败量的重命名。在 $\pm48\,\mathrm{V}$、已知磁网络、对地背景、输入电压和名义带宽并联合估计四个增益的有利仿真下，三个目标 P95 依次为 $0.144\%$、$2.744\%$、$2.475\%$；$\pm2\,\mathrm{V}$ 下两个差模能量坐标明显退化。\src{E36}
+
+EXP-037 将背景扩展到 19 个联合坐标，显示结果会受对地路径等背景误差影响；当接地偏差增至设定的 $50\%$ 量级时，$C_{d1}$ P95 达 $22.733\%$，出现 $110/240$ 个错误接受。\src{E37} EXP-038 对规定波形做条件信息分析：零时差的六电容设计矩阵秩为 5，$10$--$30\,\mathrm{ns}$ 规定错时下为 6；但消去背景/增益干扰后最弱方向很小，19 维数据 Jacobian 的最小奇异值仅约 $2.40\times10^{-4}$，增益先验才显著抬升联合求解条件。\src{E38} 因此\textbf{六列满秩不等于 19 参数由数据独立、稳定地确定}。
+
+\subsection[Cx 单目标与神经网络]{$\Cx$ 单目标与神经网络：同族内成功，失配时暴露边界}
+EXP-041 在 8/2/2 几何训练/验证/测试切分、每组两只测试几何各 16 个扰动的条件下，物理线性化法对 $\Cx$ 的匹配教师 P95 为 $2.22\%$（规定 $20/30\,\mathrm{ns}$ 时差）与 $4.34\%$（零时差）。小 MLP 虽略降 P95，中位误差却上升，未满足其预设“网络有净增益”的要求；名义 Fisher 门控接受了全部 64 个测试例，未展示拒识能力。\src{E41}
+
+EXP-042 冻结估计器，仅改变测试教师：保持 $\Cx$ 总和不变、重新分配支路时，零时差物理法 P95 从 $4.34\%$ 升至 $26.93\%$，$13/32$ 次大错误仍被门控接受。此压力说明\textbf{同一个支路总和可能产生不同端口响应，反向端口拟合也可能误估总和}。所设 $35\,\mathrm{MHz}+1\,\mathrm{ns}$ 传感器失配是诊断压力，\textbf{不是}真实传感器统计，也不应取代主科学问题。\src{E42}
+
+\begin{table}[htbp]
+\centering\small
+\caption{$\Cx$ 相对误差 P95；各格 32 个合成例、仅两只测试几何。直接网络和大网络共用已看过的 g10/g11，属于开发诊断而非新的盲测。}\label{tab:cx}
+\begin{tabular}{p{0.34\linewidth}c rrr}
+\toprule
+教师场景 & 错时 / ns & 物理法 & 直接小 CNN & 多尺度网络\\
+\midrule
+匹配模型 & 20/30 & \textbf{2.22\%} & 10.94\% & 5.15\%\\
+匹配模型 & 0/0 & \textbf{4.34\%} & 13.23\% & 6.48\%\\
+$\Cx$ 不变的支路重分配 & 20/30 & \textbf{5.40\%} & 13.63\% & 8.75\%\\
+$\Cx$ 不变的支路重分配 & 0/0 & 26.93\% & 22.78\% & 27.08\%\\
+名义 35 MHz + 1 ns 链路失配 & 20/30 & \textbf{4.01\%} & 16.33\% & 28.61\%\\
+名义 35 MHz + 1 ns 链路失配 & 0/0 & \textbf{7.77\%} & 17.34\% & 60.61\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+EXP-043 的 6657 参数直接 CNN 未超过物理法；EXP-044 参考多尺度时间序列网络思路，将参数量增至 74114 并加入端电压特征，匹配数据上较小 CNN 有改进，但 P95 仍高于物理法，而且失配组退化。两者均用同一 COMSOL 矩阵教师，EXP-044 的 g10/g11 已被前次结果查看，\textbf{不能}再称其为独立盲测。\src{E43,E44} 这否定的是\emph{当前网络方案的净收益}，不是神经网络在未来任何数据链上必然无用。
+
+\section{这些结果合起来回答了什么}
+\begin{enumerate}
+\item \textbf{单沿还是多窗口？} EXP-034 的单原边沿对 $\Cps$ 已有条件性小误差；EXP-041 的同周期自然事件对单目标 $\Cx$ 也有效。因而多运行窗口不是辨参数的普适必要条件；但这些数字不证明真实器件单沿必然足够。全周期、双沿与单沿应在\emph{同一原始记录}上公平比较，不能把同一波形的时域和 FFT 当独立样本重复加权。\src{E34,E41,W1}
+\item \textbf{规定错时是否等于 natural PWM？} 不能。EXP-038 的六维秩结果属于规定波形；EXP-041 在受限单目标模型中零时差仍可估 $\Cx$，但 EXP-042 显示支路重分配会破坏这种稳健性。不能把“六维秩 5”误写成“$\Cx$ 必然不可辨”，也不能把规定 $20/30\,\mathrm{ns}$ 写成实机天然激励。\src{E38,E41,E42}
+\item \textbf{Fisher 与网络各自该做什么？} 目标条件信息应在磁、地、增益、时延及测量链干扰投影后评价，并给出可检查的拒识或区间；固定标称模型下的 Fisher 值不能认证模型偏差。网络只有在未见器件、独立数据链上稳定优于同输入的物理法，才有理由进入主结果。\src{E38,E42,E44}
+\end{enumerate}
+
+\section{论文主张的边界与当前缺口}
+\noindent\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{0.20\linewidth} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+层级 & 已可写入的有界结论 & 尚缺的证据\\
+\midrule
+同族数值 & 固定单工况边沿对所定义 $\Cx$ 有信息；匹配模型物理法误差较低。 & 独立教师、真实支路分布与新盲测器件。\\
+参数认证 & 原始三总量未联合通过；能量三坐标只在所声明投影/背景下数值通过。 & $C_{d1},C_{d2}$ 参考定义及 $H$ 频带敏感性；干扰投影后的目标区间/拒识。\\
+实物在线 & 尚无可确认的同步四端桥电压和相应校准电流的原始实测记录进入本链。 & 实测自然共模轨迹、链路复数校准、停机独立 $\Cx$ 参考与未见样机。\\
+\bottomrule
+\end{tabularx}
+
+当前论文草稿仍有三电容、19 参数的较强叙述；近期 EXP-041--044 则集中于 $\Cx$ 单目标。这是\textbf{待作者明确选择的主张范围}，不能借一份汇总报告自动把两条路线合并。工作流三的内部空间反演/图网络结果没有被用来证明本工作流的端口电容辨识。
+
+\section{建议的唯一下一项验证与停止规则}
+\textbf{建议下一步：}锁定 $\Cx$ 的 16 支路总和定义、现有物理估计器、单沿/双沿/全周期的比较协议和拒识规则，取得\textbf{一套未参与模型选择的新器件或真正独立的场路/开关数据链}作盲评。若实物平台已可用，优先用同一只样机的原始四端桥电压、同步电流、通道复频响校准和停机独立 $\Cx$ 参考完成该盲评；受控错时只能作为机理对照，不能计入自然 PWM 成功率。\src{W1,E44}
+
+判定必须同时报告：每只器件的 $\Cx$ 真值/参考不确定度、点估计与区间、相对误差、拒识/错误接受；以及各方法输入的相同测量通道、同一算力预算、模型失配组和失败例。沿用 $5\%$ P95 作为\emph{现有合成域合同}，不预先冒充实物门槛；实物误差门槛须在测量链与参考误差预算确认后、查看盲测结果前冻结。若网络不能在独立数据上稳定超过物理法，就保留物理法，停止以现有 g10/g11 继续调网络；若 $\Cx$ 独立真值仍不可落实，就不能把端口预测误差称作电容真值验证。
+
+\section*{来源索引与复核路径}
+\begingroup\scriptsize
+下表是本报告数值的\textbf{本地一手实验记录}。每份原报告含完整代码入口、原始表格及图；本汇总没有重算它们。相对路径以本 \texttt{.tex} 所在目录为基准。
+\setlength{\LTpre}{2pt}\setlength{\LTpost}{2pt}
+\renewcommand{\arraystretch}{0.82}
+\begin{longtable}{p{0.13\linewidth}p{0.80\linewidth}}
+\toprule 标记 & 本地报告/协议\\ \midrule\endfirsthead
+\toprule 标记 & 本地报告/协议\\ \midrule\endhead
+E34 & \path{../experiment34_comsol_edge_physical_identification_20260928/REPORT.md}\\
+E35 & \path{../experiment35_interval_pwm_identification_20260930/REPORT.md}\\
+E36 & \path{../experiment36_energy_complete_capacitance_topology_20260930/REPORT.md}\\
+E37 & \path{../experiment37_background_uncertainty_20260930/REPORT.md}\\
+E38 & \path{../experiment38_pwm_skew_conditional_information_20261008/REPORT.md}\\
+E41 & \path{../experiment41_wf1_cx_neural_20261012/REPORT.md}\\
+E42 & \path{../experiment42_wf1_cx_mismatch_20261012/REPORT.md}\\
+E43 & \path{../experiment43_wf1_direct_waveform_cx_20261012/REPORT.md}\\
+E44 & \path{../experiment44_wf1_inception_regression_20261012/REPORT.md}\\
+W1 & \path{WF1_EVIDENCE_CONVERGENCE_20261012.md}；\path{WF1_REFERENCE_METHOD_CROSSWALK_20261012.md}\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\noindent\textbf{阅读提醒：}本报告用于路线决策，不是论文投稿稿；外部文献的逐篇激励/接线/目标量对照见 W1。所有软件百分比均须连同模型假设、样本数与参数定义一起引用。
+\end{document}

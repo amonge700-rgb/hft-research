@@ -1,0 +1,22 @@
+{
+  "valid_candidates": 2304,
+  "max_matrix_difference": 2.1462148760444994e-16,
+  "max_noise_rms": 3.49998793250355e-14,
+  "bounds": [
+    {
+      "bound": 0.1,
+      "devices_with_over_10pct_change": 0,
+      "max_change_pct": 3.147962531316817
+    },
+    {
+      "bound": 0.2,
+      "devices_with_over_10pct_change": 0,
+      "max_change_pct": 6.295927238881093
+    },
+    {
+      "bound": 0.5,
+      "devices_with_over_10pct_change": 6,
+      "max_change_pct": 15.739834419058784
+    }
+  ]
+}

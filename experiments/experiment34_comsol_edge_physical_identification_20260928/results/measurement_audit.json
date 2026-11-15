@@ -1,0 +1,37 @@
+{
+  "case": "g01, [1.1,.9,1.15,1.05,1.02], deterministic audit seed 12",
+  "current_rms_A": [
+    4.326643676115621,
+    5.085591561048653,
+    5.6820478311559374e-05,
+    4.934005934819674e-05
+  ],
+  "bandlimit_80_vs_180_relative_error": 1.093841791085768e-10,
+  "peak_current_change_for_10pct_C_increase_A": {
+    "Cpp": [
+      2.0203299036403166e-05,
+      1.0694211161066391e-06,
+      2.463917227280639e-08,
+      8.069077565123792e-09
+    ],
+    "Css": [
+      3.456393726786189e-07,
+      1.5179448338287216e-05,
+      2.9920491138413045e-09,
+      1.3076785549640414e-08
+    ],
+    "Cps": [
+      1.1617291178822597e-05,
+      1.450294285554321e-05,
+      4.520971891950492e-05,
+      4.5184581676730525e-05
+    ]
+  },
+  "modal_channel_order": [
+    "primary differential",
+    "secondary differential",
+    "primary net",
+    "secondary net"
+  ],
+  "magnetic_projection_status": "one-case post-baseline diagnostic; no acceptance or full-dataset validation"
+}

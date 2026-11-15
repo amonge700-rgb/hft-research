@@ -1,0 +1,132 @@
+{
+  "source": "LAB38/43 saved SPS and LAB47 actual TPS four-terminal simulations",
+  "status": "exploratory TPS point; not yet power-matched or held-out validated",
+  "inner_leg_delay_s": 1e-06,
+  "fixed_background_Fisher": true,
+  "equal_noise_weighting": true,
+  "sps": {
+    "sha256": "3bda5a1ab8f9c349e655c7f2df7b375f6a63e7480d29b319fea99342742f8b12",
+    "sample_interval_s": 4.999999999999105e-09,
+    "max_adjacent_cycle_drift": 0.035146456592237155,
+    "primary_power_W": 91.67216856745348,
+    "secondary_power_W": -89.95166981349652,
+    "current_rms_A": [
+      0.9484665008969319,
+      0.9477035414640805,
+      0.9546911481838292,
+      0.9539374370376531
+    ],
+    "mode_rms_V": [
+      355.9542307871061,
+      299.8686182036885,
+      44.149848059509914
+    ],
+    "design_rank": 6,
+    "singular_values_A_per_pF": [
+      0.0009666176774375552,
+      0.0005857638675211621,
+      0.0005566567922493182,
+      0.00026704227263381217,
+      0.00015788684027668765,
+      3.6135106496927863e-06
+    ],
+    "smallest_Fisher_eigenvalue_A2_per_pF2": 1.3057459215443182e-11,
+    "condition_number": 267.5009903512351,
+    "column_normalized_singular_values": [
+      1.3790212880190298,
+      1.352659857220959,
+      1.047587572969244,
+      0.9992959439635856,
+      0.41438982497269433,
+      0.029335373710666586
+    ],
+    "column_normalized_condition_number": 47.008819509860416
+  },
+  "tps": {
+    "sha256": "cf7ba799617a724bc4663a1f4a361d6086f5ce72f1fe8ed4ea174705f66126ad",
+    "sample_interval_s": 4.999999999999105e-09,
+    "max_adjacent_cycle_drift": 0.03184443934713431,
+    "primary_power_W": 73.32405593394198,
+    "secondary_power_W": -70.045912313383,
+    "current_rms_A": [
+      0.8919744433727067,
+      0.8925892110460675,
+      0.886716287208031,
+      0.8885058731213658
+    ],
+    "mode_rms_V": [
+      325.7352164241713,
+      268.34504607753973,
+      64.76926764834852
+    ],
+    "design_rank": 6,
+    "singular_values_A_per_pF": [
+      0.0006915731811979218,
+      0.00043618206013146065,
+      0.0004171686435257292,
+      0.00021262304523869801,
+      0.00017411657455702312,
+      0.00012545747928786798
+    ],
+    "smallest_Fisher_eigenvalue_A2_per_pF2": 1.5739579109265823e-08,
+    "condition_number": 5.51241093893713,
+    "column_normalized_singular_values": [
+      1.3748169858577268,
+      1.2713735605455463,
+      1.0032612521611617,
+      0.9831140405463009,
+      0.6140652485345175,
+      0.37863575990363507
+    ],
+    "column_normalized_condition_number": 3.6309750199178903
+  },
+  "tps_primary_gates": {
+    "samples_in_last_cycle": 4008,
+    "gate_levels_V": [
+      0.0,
+      20.0
+    ],
+    "both_on_fraction_by_leg": [
+      0.0,
+      0.0
+    ],
+    "both_off_fraction_by_leg": [
+      0.0,
+      0.0
+    ],
+    "leg_rising_times_s": [
+      [
+        7.0102439295165e-05
+      ],
+      [
+        7.61024392951642e-05
+      ]
+    ]
+  },
+  "tps_secondary_gates": {
+    "samples_in_last_cycle": 4008,
+    "gate_levels_V": [
+      0.0,
+      20.0
+    ],
+    "both_on_fraction_by_leg": [
+      0.0,
+      0.0
+    ],
+    "both_off_fraction_by_leg": [
+      0.0,
+      0.0
+    ],
+    "leg_rising_times_s": [
+      [
+        7.00000000000009e-05
+      ],
+      [
+        7.60000000000009e-05
+      ]
+    ]
+  },
+  "power_ratio_tps_over_sps": 0.7998507843739865,
+  "sigma6_ratio_tps_over_sps": 34.71900084161482,
+  "column_scaled_sigma6_ratio_tps_over_sps": 12.907139470528032
+}

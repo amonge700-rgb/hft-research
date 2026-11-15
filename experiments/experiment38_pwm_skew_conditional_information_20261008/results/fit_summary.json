@@ -1,0 +1,93 @@
+{
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "rows": 1200,
+  "elapsed_s": 23.723475456237793,
+  "summary": [
+    {
+      "skew_primary_ns": 0,
+      "skew_secondary_ns": 0,
+      "n": 240,
+      "error_p95_pct": {
+        "Cx_error_pct": 3946372810911.7686,
+        "Cd1_error_pct": 3553.278197792099,
+        "Cd2_error_pct": 3620.939456139769
+      },
+      "physical_rate": 0.0,
+      "accepted_rate": 0.0,
+      "false_accept_count": 0
+    },
+    {
+      "skew_primary_ns": 10,
+      "skew_secondary_ns": 10,
+      "n": 240,
+      "error_p95_pct": {
+        "Cx_error_pct": 0.3558453938542903,
+        "Cd1_error_pct": 5.170300697526365,
+        "Cd2_error_pct": 2.87888825729877
+      },
+      "physical_rate": 1.0,
+      "accepted_rate": 1.0,
+      "false_accept_count": 0
+    },
+    {
+      "skew_primary_ns": 20,
+      "skew_secondary_ns": 20,
+      "n": 240,
+      "error_p95_pct": {
+        "Cx_error_pct": 0.3103454762507263,
+        "Cd1_error_pct": 5.3643932958385125,
+        "Cd2_error_pct": 3.037870238401227
+      },
+      "physical_rate": 1.0,
+      "accepted_rate": 1.0,
+      "false_accept_count": 0
+    },
+    {
+      "skew_primary_ns": 20,
+      "skew_secondary_ns": 30,
+      "n": 240,
+      "error_p95_pct": {
+        "Cx_error_pct": 0.2904073337687451,
+        "Cd1_error_pct": 5.325871067483696,
+        "Cd2_error_pct": 2.9728140698729386
+      },
+      "physical_rate": 1.0,
+      "accepted_rate": 1.0,
+      "false_accept_count": 0
+    },
+    {
+      "skew_primary_ns": 30,
+      "skew_secondary_ns": 30,
+      "n": 240,
+      "error_p95_pct": {
+        "Cx_error_pct": 0.26717601136597713,
+        "Cd1_error_pct": 5.701046854878998,
+        "Cd2_error_pct": 3.0077030295693796
+      },
+      "physical_rate": 1.0,
+      "accepted_rate": 1.0,
+      "false_accept_count": 0
+    }
+  ]
+}

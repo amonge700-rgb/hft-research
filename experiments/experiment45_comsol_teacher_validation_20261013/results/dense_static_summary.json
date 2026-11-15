@@ -1,0 +1,140 @@
+{
+  "records": [
+    {
+      "label": "open_baseline",
+      "C": {
+        "relative_frobenius": 6.332636424761027e-05,
+        "maximum_diagonal": 6.398749776656443e-05,
+        "maximum_important_mutual": 8.007863666737121e-05,
+        "maximum_all_entries": 8.007863666737121e-05,
+        "weakest_eigen_relative": 1.1925216742314504e-05,
+        "pass_important": true
+      },
+      "L": {
+        "relative_frobenius": 9.81708355811721e-06,
+        "maximum_diagonal": 9.435171054219886e-06,
+        "maximum_important_mutual": 1.285661572484853e-05,
+        "maximum_all_entries": 1.285661572484853e-05,
+        "weakest_eigen_relative": 5.4586471343043286e-08,
+        "pass_important": true
+      }
+    },
+    {
+      "label": "P2_z_minus",
+      "C": {
+        "relative_frobenius": 6.417675625777461e-05,
+        "maximum_diagonal": 6.439098692512955e-05,
+        "maximum_important_mutual": 9.043550955110086e-05,
+        "maximum_all_entries": 9.043550955110086e-05,
+        "weakest_eigen_relative": 8.567610864762543e-06,
+        "pass_important": true
+      },
+      "L": {
+        "relative_frobenius": 1.0893899497143458e-06,
+        "maximum_diagonal": 1.7278157530680632e-06,
+        "maximum_important_mutual": 2.2526327121371256e-06,
+        "maximum_all_entries": 2.2526327121371256e-06,
+        "weakest_eigen_relative": 1.9411524720958084e-08,
+        "pass_important": true
+      }
+    },
+    {
+      "label": "P2_z_plus",
+      "C": {
+        "relative_frobenius": 6.445637372853866e-05,
+        "maximum_diagonal": 6.701868423832388e-05,
+        "maximum_important_mutual": 8.973491049097015e-05,
+        "maximum_all_entries": 8.973491049097015e-05,
+        "weakest_eigen_relative": 9.171595563683965e-06,
+        "pass_important": true
+      },
+      "L": {
+        "relative_frobenius": 6.966027089996456e-06,
+        "maximum_diagonal": 6.699044436022828e-06,
+        "maximum_important_mutual": 9.130638642655418e-06,
+        "maximum_all_entries": 9.130638642655418e-06,
+        "weakest_eigen_relative": 3.728869035768412e-08,
+        "pass_important": true
+      }
+    },
+    {
+      "label": "S2_r_minus",
+      "C": {
+        "relative_frobenius": 4.442054530794611e-05,
+        "maximum_diagonal": 4.8167001539800915e-05,
+        "maximum_important_mutual": 0.00014458491567867292,
+        "maximum_all_entries": 0.00029559982972971816,
+        "weakest_eigen_relative": 4.677358928972808e-05,
+        "pass_important": true
+      },
+      "L": {
+        "relative_frobenius": 0.00012236789002047143,
+        "maximum_diagonal": 9.886463217864283e-05,
+        "maximum_important_mutual": 0.00015893004444971536,
+        "maximum_all_entries": 0.00015893004444971536,
+        "weakest_eigen_relative": 4.653652849739842e-07,
+        "pass_important": true
+      }
+    },
+    {
+      "label": "S2_r_plus",
+      "C": {
+        "relative_frobenius": 6.317160155457843e-05,
+        "maximum_diagonal": 6.413534512037897e-05,
+        "maximum_important_mutual": 8.020829397194003e-05,
+        "maximum_all_entries": 8.020829397194003e-05,
+        "weakest_eigen_relative": 5.73578457729873e-06,
+        "pass_important": true
+      },
+      "L": {
+        "relative_frobenius": 3.689590581847288e-07,
+        "maximum_diagonal": 6.293212496789375e-07,
+        "maximum_important_mutual": 8.2179712106719e-07,
+        "maximum_all_entries": 8.2179712106719e-07,
+        "weakest_eigen_relative": 1.4468142017776131e-08,
+        "pass_important": true
+      }
+    },
+    {
+      "label": "reference_gap_minus",
+      "C": {
+        "relative_frobenius": 6.285466050892143e-05,
+        "maximum_diagonal": 6.39147741108446e-05,
+        "maximum_important_mutual": 8.013816850500311e-05,
+        "maximum_all_entries": 8.013816850500311e-05,
+        "weakest_eigen_relative": 9.814064682922563e-06,
+        "pass_important": true
+      },
+      "L": {
+        "relative_frobenius": 9.335904637034141e-06,
+        "maximum_diagonal": 7.776985701120285e-06,
+        "maximum_important_mutual": 1.2150023638043236e-05,
+        "maximum_all_entries": 1.2150023638043236e-05,
+        "weakest_eigen_relative": 4.984281554154535e-08,
+        "pass_important": true
+      }
+    },
+    {
+      "label": "reference_gap_plus",
+      "C": {
+        "relative_frobenius": 6.349324275188108e-05,
+        "maximum_diagonal": 6.39707897646155e-05,
+        "maximum_important_mutual": 8.047895504782018e-05,
+        "maximum_all_entries": 8.047895504782018e-05,
+        "weakest_eigen_relative": 1.0205636157722964e-05,
+        "pass_important": true
+      },
+      "L": {
+        "relative_frobenius": 4.839014665756272e-06,
+        "maximum_diagonal": 6.019673416069894e-06,
+        "maximum_important_mutual": 7.928985814158574e-06,
+        "maximum_all_entries": 7.928985814158574e-06,
+        "weakest_eigen_relative": 3.4065776310931994e-08,
+        "pass_important": true
+      }
+    }
+  ],
+  "accepted": true,
+  "complete": true,
+  "teacher_count": 7
+}

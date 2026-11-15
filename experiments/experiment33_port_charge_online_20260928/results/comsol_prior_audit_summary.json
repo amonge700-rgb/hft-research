@@ -1,0 +1,22 @@
+{
+  "n_geometries": 12,
+  "calibration_sample": "g01_gps1_gt0p15_zo0p625",
+  "rp_calibrated": -0.07141994456988113,
+  "rs_calibrated": 0.10122684850448804,
+  "cross_C_range_pF": [
+    6.463182877965146,
+    12.785310043282243
+  ],
+  "rp_range": [
+    -0.07141994456988113,
+    0.00017246624725104513
+  ],
+  "rs_range": [
+    -0.0001883668788989511,
+    0.10122684850448804
+  ],
+  "calibrated_C_error_max_pct": 100.07681277526801,
+  "calibrated_C_error_median_pct": 59.909969505534924,
+  "ratio_mismatch_max_pct": 200.0,
+  "ratio_gate_15pct_false_accept_count": 2
+}

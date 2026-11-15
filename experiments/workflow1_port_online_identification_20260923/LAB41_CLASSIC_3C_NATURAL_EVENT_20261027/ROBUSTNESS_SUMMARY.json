@@ -1,0 +1,78 @@
+{
+  "truth_path": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\wf1_classic_3c_closedloop_20261022\\truth.json",
+  "truth_pF": {
+    "Cp": 5.31,
+    "Cs": 215.59,
+    "Cps": 28.36
+  },
+  "summary_excluding_nominal_where_applicable": {
+    "leakage_L_error": {
+      "M1_full_cycle": {
+        "worst_max_parameter_error_percent": 25.150191799127025,
+        "worst_holdout_total_current_relative_error": 0.01982780158519583,
+        "worst_holdout_cap_increment_relative_error": 0.14220183805230266
+      },
+      "M5_E4_fixed160": {
+        "worst_max_parameter_error_percent": 1.3226938766932754,
+        "worst_holdout_total_current_relative_error": 0.03937178353960459,
+        "worst_holdout_cap_increment_relative_error": 0.2742151774005985
+      },
+      "M5_E5_fixed160": {
+        "worst_max_parameter_error_percent": 1.2851905424252603,
+        "worst_holdout_total_current_relative_error": 0.0393718156592209,
+        "worst_holdout_cap_increment_relative_error": 0.2742154002104141
+      }
+    },
+    "leakage_R_error": {
+      "M1_full_cycle": {
+        "worst_max_parameter_error_percent": 0.045036173922121815,
+        "worst_holdout_total_current_relative_error": 0.0002774844861227188,
+        "worst_holdout_cap_increment_relative_error": 0.0020005845856576583
+      },
+      "M5_E4_fixed160": {
+        "worst_max_parameter_error_percent": 0.005339225531268905,
+        "worst_holdout_total_current_relative_error": 0.00021747923249082975,
+        "worst_holdout_cap_increment_relative_error": 0.0015672376856212472
+      },
+      "M5_E5_fixed160": {
+        "worst_max_parameter_error_percent": 0.005976433460293735,
+        "worst_holdout_total_current_relative_error": 0.00021747849853945926,
+        "worst_holdout_cap_increment_relative_error": 0.0015672323847702421
+      }
+    },
+    "current_delay": {
+      "M1_full_cycle": {
+        "worst_max_parameter_error_percent": 100.51047415805392,
+        "worst_holdout_total_current_relative_error": 0.13729226628881397,
+        "worst_holdout_cap_increment_relative_error": 0.9999723242507964
+      },
+      "M5_E4_fixed160": {
+        "worst_max_parameter_error_percent": 102.05417835224036,
+        "worst_holdout_total_current_relative_error": 0.1482482829921477,
+        "worst_holdout_cap_increment_relative_error": 1.0001199205416906
+      },
+      "M5_E5_fixed160": {
+        "worst_max_parameter_error_percent": 102.91289613054366,
+        "worst_holdout_total_current_relative_error": 0.14826804769456037,
+        "worst_holdout_cap_increment_relative_error": 1.0002513585875794
+      }
+    },
+    "current_bandwidth": {
+      "M1_full_cycle": {
+        "worst_max_parameter_error_percent": 83.4920470478993,
+        "worst_holdout_total_current_relative_error": 0.047674078671686576,
+        "worst_holdout_cap_increment_relative_error": 0.864580142253055
+      },
+      "M5_E4_fixed160": {
+        "worst_max_parameter_error_percent": 83.82821391652844,
+        "worst_holdout_total_current_relative_error": 0.062045180361472996,
+        "worst_holdout_cap_increment_relative_error": 0.9165534645317351
+      },
+      "M5_E5_fixed160": {
+        "worst_max_parameter_error_percent": 84.58981128660402,
+        "worst_holdout_total_current_relative_error": 0.06205522186547417,
+        "worst_holdout_cap_increment_relative_error": 0.9166111602013612
+      }
+    }
+  }
+}

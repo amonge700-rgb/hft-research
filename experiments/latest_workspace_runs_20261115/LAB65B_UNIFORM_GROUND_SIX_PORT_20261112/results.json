@@ -1,0 +1,131 @@
+{
+  "status": "H0_STRUCTURAL_FIT_ONLY_NOT_INDEPENDENT_VALIDATION",
+  "model": "fixed 56-turn R/L + uniform per-turn ground Cp/Cs + six terminal modal C",
+  "input_sha256": {
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\LAB30_L56_100KHZ_20261020.csv": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\LAB30_R56_100KHZ_20261020.csv": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61",
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\approx_dab_80us.csv": "5e3b1e2543ce9637b48e48d571aa5f6efd67a1d1c3ed7672fb20507f6cb705a4",
+    "D:\\高频变压器\\LAB62B_RLC_ON_LAB61_20261112\\results.json": "62bf9b2a1c589993f6097a32a5b7cc57eae46b7ed6a601ee687fe51504f73ffb"
+  },
+  "ground_parameter_bounds_pF": [
+    1,
+    10000
+  ],
+  "searched_grid_starts_pF": [
+    [
+      100.00000000000004,
+      100.00000000000004
+    ],
+    [
+      100.00000000000004,
+      10.000000000000002
+    ],
+    [
+      100.00000000000004,
+      1.0
+    ]
+  ],
+  "local_minima": [
+    {
+      "ground_pF": [
+        343.8378520705118,
+        73.71233743916335
+      ],
+      "cost": 1.580242001510971e-05
+    },
+    {
+      "ground_pF": [
+        344.1818618988291,
+        73.15533762309622
+      ],
+      "cost": 1.5745714617685484e-05
+    },
+    {
+      "ground_pF": [
+        344.5262159090376,
+        72.96646849963287
+      ],
+      "cost": 1.5727040045975515e-05
+    }
+  ],
+  "ground_total_pF": [
+    344.5262159090376,
+    72.96646849963287
+  ],
+  "teacher_ground_totals_audit_only_pF": [
+    351.30574535813884,
+    21.62071270865254
+  ],
+  "ground_relative_error_vs_teacher_pct": [
+    -1.9298088740876806,
+    237.48410370594266
+  ],
+  "six_C_pF": [
+    15.997706854221542,
+    12.357717077473586,
+    180.7543336604923,
+    -10.764551040851916,
+    11.617802545741931,
+    -14.05191871809311
+  ],
+  "six_C_fixed_ground_low_band_only_pF": [
+    18.982023583278806,
+    16.404651420314384,
+    105.08030210403494,
+    -14.229912215486108,
+    1.4354475053708844,
+    -1.392142722536566
+  ],
+  "six_C_fixed_ground_high_band_only_pF": [
+    15.403802392934882,
+    12.73718386408014,
+    211.86915516779453,
+    -10.462915288253226,
+    12.976074981710827,
+    -20.081634793863856
+  ],
+  "fixed_ground_low_to_high_error_pct": 8.902546169270872,
+  "fixed_ground_high_to_low_error_pct": 0.2639285195372296,
+  "six_C_energy_eigen_pF": [
+    3.1961901627154368,
+    23.060083829156618,
+    182.85348360031537
+  ],
+  "ground_port_trace_pF": 283.12899890220376,
+  "scores": {
+    "h1_10": {
+      "absolute_mA": 2.6784983857100353,
+      "reference_mA": 1299.5490235160617,
+      "relative_pct": 0.2061098378930782
+    },
+    "h11_20": {
+      "absolute_mA": 2.9244976395484263,
+      "reference_mA": 49.391871203617626,
+      "relative_pct": 5.92101001294769
+    },
+    "h1_20": {
+      "absolute_mA": 3.9657332293001732,
+      "reference_mA": 1300.4873015383669,
+      "relative_pct": 0.30494209552135154
+    },
+    "h21_40": {
+      "absolute_mA": 33.63702873967142,
+      "reference_mA": 47.41285037372796,
+      "relative_pct": 70.9449621242559
+    }
+  },
+  "old_A0_h11_20_pct": 36.812459620684585,
+  "jacobian_rank": 8,
+  "jacobian_singular_values": [
+    1.4033353276879719,
+    1.382201576340144,
+    1.3698162946185266,
+    1.0089765222085134,
+    0.9999298455583429,
+    0.3517721179389272,
+    0.2673671258678478,
+    0.17507129422864776
+  ],
+  "jacobian_condition": 8.015793416453405,
+  "evaluations": 1072
+}

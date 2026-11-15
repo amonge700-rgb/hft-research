@@ -1,0 +1,58 @@
+{
+  "PhysicsSymbols": {
+    "PhysicsSymbols": "0",
+    "physicsSymbolButtons": "0"
+  },
+  "ShapeProperty": {
+    "order_magneticvectorpotential": "2",
+    "order_magneticvectorpotentialExpr": "2",
+    "boundaryFlux_magneticvectorpotential": "0",
+    "boundaryFluxSmooth_magneticvectorpotential": "1",
+    "order_electricpotential": "2",
+    "order_electricpotentialExpr": "2",
+    "boundaryFlux_electricpotential": "0",
+    "boundaryFluxSmooth_electricpotential": "1",
+    "frame": "spatial",
+    "hiddenRowLabels": "unavailable",
+    "valueType": "unavailable"
+  },
+  "EquationForm": {
+    "form": "Automatic",
+    "freq_src": "fromSolver",
+    "freq": "1[kHz]",
+    "showAllModelInputs": "0"
+  },
+  "components": {
+    "components": "outofplane"
+  },
+  "d": {},
+  "NormalVector": {},
+  "SpatialIdentity": {},
+  "TotalMagneticEnergy": {},
+  "BackgroundField": {
+    "SolveFor": "fullField"
+  },
+  "PortSweepSettings": {
+    "useSweep": "0",
+    "sweepOn": "Terminals",
+    "PortParamName": "PortName",
+    "ExportTouchstone": "0",
+    "zref": "50[ohm]",
+    "TouchstoneFile": "",
+    "format": "MA",
+    "parameter": "Z",
+    "IfFileExists": "Overwrite"
+  },
+  "MaxwellStressTensor": {},
+  "TotalElectricEnergy": {},
+  "CoilUniqueNameCheck": {},
+  "EquationDisplay": {},
+  "ElectroMagneticHeating": {},
+  "ErrorCheckDisabling": {
+    "ErrorCheck": "1"
+  },
+  "LumpedMatrices": {},
+  "StudyStep": {
+    "StudyStep": "stdC2/step1"
+  }
+}

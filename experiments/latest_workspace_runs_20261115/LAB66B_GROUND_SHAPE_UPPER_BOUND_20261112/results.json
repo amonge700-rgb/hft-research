@@ -1,0 +1,61 @@
+{
+  "status": "ORACLE_GROUND_SPATIAL_SHAPE_DIAGNOSTIC_NOT_DEPLOYABLE",
+  "input_sha256": {
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\Cturn_approx_56x56_F.csv": "9c4d8672bb76bf775aefabb560dc3a862fbf7c3c0e90cdc3d5d3b71d77ef855c",
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\Cnode_approx_58x58_F.csv": "8fef02ecec3774da22de3dd105af5027b8a91ecb53ed107de28beb0010a80116",
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\approx_dab_80us.csv": "5e3b1e2543ce9637b48e48d571aa5f6efd67a1d1c3ed7672fb20507f6cb705a4",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\LAB30_L56_100KHZ_20261020.csv": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\LAB30_R56_100KHZ_20261020.csv": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61",
+    "D:\\高频变压器\\LAB65B_UNIFORM_GROUND_SIX_PORT_20261112\\results.json": "571d34a262dc1abd62c4b3ceef0b9fbd5cc2754393bb3d909b46829118be44ad"
+  },
+  "teacher_information_entering_forward_model": "all 56 teacher turn-to-ground row sums; no internal voltages and no interturn teacher C",
+  "ground_totals_from_teacher_pF": [
+    351.3057453581388,
+    21.620712708652533
+  ],
+  "six_C_fitted_pF": [
+    13.96917688001343,
+    16.763547412712956,
+    269.53412386162455,
+    -11.803069558474862,
+    20.50279656456604,
+    -27.714500761403897
+  ],
+  "six_C_energy_eigen_pF": [
+    3.436997136870224,
+    22.489259907131828,
+    274.3405911103488
+  ],
+  "six_design_rank": 6,
+  "scores": {
+    "oracle_ground_plus_six": {
+      "h1_20": {
+        "absolute_mA": 16.063372340948032,
+        "relative_pct": 1.2351810219097423
+      },
+      "h11_20": {
+        "absolute_mA": 15.66746374267378,
+        "relative_pct": 31.72073331274447
+      },
+      "h21_40": {
+        "absolute_mA": 49.682686524288435,
+        "relative_pct": 104.78738597799683
+      }
+    },
+    "full_teacher": {
+      "h1_20": {
+        "absolute_mA": 2.6630824498329067,
+        "relative_pct": 0.204775736501441
+      },
+      "h11_20": {
+        "absolute_mA": 0.652227761703199,
+        "relative_pct": 1.3205164044390927
+      },
+      "h21_40": {
+        "absolute_mA": 0.326176737309826,
+        "relative_pct": 0.6879500699467849
+      }
+    }
+  },
+  "LAB65_uniform_ground_h11_20_pct": 5.92101001294769
+}

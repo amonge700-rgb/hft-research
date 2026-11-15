@@ -1,0 +1,100 @@
+{
+  "input_sha256": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+  "data_columns": [
+    "t",
+    "vp+",
+    "vp-",
+    "vs+",
+    "vs-",
+    "ip+",
+    "ip-",
+    "is+",
+    "is-"
+  ],
+  "comparison_to_uninstrumented_run": {
+    "voltage_relative_change": 0.0,
+    "positive_current_relative_change": 0.0
+  },
+  "fit_harmonics": [
+    1,
+    20
+  ],
+  "holdout_harmonics": [
+    21,
+    40
+  ],
+  "frequency_Hz": 100000.0000000179,
+  "time_step_s": 4.999999999999105e-09,
+  "scaled_design_rank": 6,
+  "scaled_design_singular_values": [
+    1.4178640649683907,
+    1.375175491477148,
+    1.000051616507426,
+    0.9942481400473252,
+    0.3298319753472495,
+    0.03364712890789633
+  ],
+  "scaled_design_condition_number": 42.13922884325638,
+  "projected_reference_pF": {
+    "Cx": 114.06747315905213,
+    "Cd1": 14.546069665538845,
+    "Cd2": 6.440928018024531
+  },
+  "fitted_pF": {
+    "Cx": 132.633010743628,
+    "Cd1": 16.63940201014163,
+    "Cd2": 6.701760423665752
+  },
+  "relative_parameter_error": {
+    "Cx": 0.16275926055352063,
+    "Cd1": 0.14391051278697686,
+    "Cd2": 0.04049609076693583
+  },
+  "fitted_M_min_eigenvalue_pF": 3.667344238863071,
+  "scores": {
+    "full_56turn_BE": {
+      "fit_h1_20": {
+        "total_current_relative_error": 0.0024659795662036535,
+        "increment_relative_error": 0.27538461758832616,
+        "observed_current_norm_A": 1.302560426335469,
+        "observed_increment_norm_A": 0.011664004413966766
+      },
+      "holdout_h21_40": {
+        "total_current_relative_error": 0.01820330259695512,
+        "increment_relative_error": 0.017043732148929625,
+        "observed_current_norm_A": 0.021681960166943192,
+        "observed_increment_norm_A": 0.023157092493898482
+      }
+    },
+    "projected_reference": {
+      "fit_h1_20": {
+        "total_current_relative_error": 0.0025153092388169674,
+        "increment_relative_error": 0.28089343575314496,
+        "observed_current_norm_A": 1.302560426335469,
+        "observed_increment_norm_A": 0.011664004413966766
+      },
+      "holdout_h21_40": {
+        "total_current_relative_error": 0.26823569274001086,
+        "increment_relative_error": 0.25114878333166035,
+        "observed_current_norm_A": 0.021681960166943192,
+        "observed_increment_norm_A": 0.023157092493898482
+      }
+    },
+    "fitted_six_coefficients": {
+      "fit_h1_20": {
+        "total_current_relative_error": 0.002413302419440603,
+        "increment_relative_error": 0.26950197520320723,
+        "observed_current_norm_A": 1.302560426335469,
+        "observed_increment_norm_A": 0.011664004413966766
+      },
+      "holdout_h21_40": {
+        "total_current_relative_error": 0.23341350808008804,
+        "increment_relative_error": 0.2185448102326489,
+        "observed_current_norm_A": 0.021681960166943192,
+        "observed_increment_norm_A": 0.023157092493898482
+      }
+    }
+  },
+  "strict_success": false,
+  "caveat": "Actual four-current simulation log; oracle 100-kHz magnetic/ground backgrounds and LF-H IW-only-C references, not physical truth."
+}

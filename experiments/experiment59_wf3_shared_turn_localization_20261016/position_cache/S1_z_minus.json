@@ -1,0 +1,151 @@
+{
+  "turn": "S1",
+  "sign": -1,
+  "origin": "new_direct_FEM_5um",
+  "seconds": 108.40599999999904,
+  "elements": 324943,
+  "binding": {
+    "bindings": [
+      {
+        "turn": "P1",
+        "domains": [
+          3
+        ],
+        "boundaries": [
+          9,
+          10,
+          11,
+          21
+        ],
+        "position_mm": [
+          11.0,
+          -2.375
+        ]
+      },
+      {
+        "turn": "P2",
+        "domains": [
+          4
+        ],
+        "boundaries": [
+          12,
+          13,
+          14,
+          22
+        ],
+        "position_mm": [
+          11.0,
+          -1.125
+        ]
+      },
+      {
+        "turn": "P3",
+        "domains": [
+          5
+        ],
+        "boundaries": [
+          15,
+          16,
+          17,
+          23
+        ],
+        "position_mm": [
+          11.0,
+          0.125
+        ]
+      },
+      {
+        "turn": "P4",
+        "domains": [
+          6
+        ],
+        "boundaries": [
+          18,
+          19,
+          20,
+          24
+        ],
+        "position_mm": [
+          11.0,
+          1.375
+        ]
+      },
+      {
+        "turn": "S1",
+        "domains": [
+          7
+        ],
+        "boundaries": [
+          25,
+          26,
+          27,
+          37
+        ],
+        "position_mm": [
+          13.0,
+          -2.425
+        ]
+      },
+      {
+        "turn": "S2",
+        "domains": [
+          8
+        ],
+        "boundaries": [
+          28,
+          29,
+          30,
+          38
+        ],
+        "position_mm": [
+          13.0,
+          -1.125
+        ]
+      },
+      {
+        "turn": "S3",
+        "domains": [
+          9
+        ],
+        "boundaries": [
+          31,
+          32,
+          33,
+          39
+        ],
+        "position_mm": [
+          13.0,
+          0.125
+        ]
+      },
+      {
+        "turn": "S4",
+        "domains": [
+          10
+        ],
+        "boundaries": [
+          34,
+          35,
+          36,
+          40
+        ],
+        "position_mm": [
+          13.0,
+          1.375
+        ]
+      }
+    ],
+    "ground_boundaries": [
+      3,
+      4,
+      6,
+      8
+    ],
+    "outer_right": [
+      41
+    ],
+    "domain_scale": 8,
+    "outer_ground": false,
+    "uniform_dielectric_epsilon": 3.5
+  }
+}

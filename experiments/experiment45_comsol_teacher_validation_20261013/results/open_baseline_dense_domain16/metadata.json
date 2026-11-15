@@ -1,0 +1,8 @@
+{
+  "relative_frobenius": 7.839620098053677e-06,
+  "maximum_diagonal": 1.0564146099614072e-05,
+  "maximum_important_mutual": 0.00014817855423042748,
+  "maximum_all_entries": 0.00034542795919884463,
+  "weakest_eigen_relative": 2.5697995020390607e-05,
+  "pass_important": true
+}

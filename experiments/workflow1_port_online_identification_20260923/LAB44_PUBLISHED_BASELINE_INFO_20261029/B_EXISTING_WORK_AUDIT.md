@@ -1,0 +1,15 @@
+# Existing-work audit for the workflow-B paper
+
+Date: 2026-10-29. Source checkout: `D:/高频变压器/hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923`. This is the six-coordinate CM/DM workstream, not classic `Cp,Cs,Cps` recovery. The experiment folders are separate local records; no paper manuscript was rewritten in this audit.
+
+| Source | Reusable result | Status / exact boundary |
+|---|---|---|
+| [LAB37](../LAB37_CM_DM_56T_CROSSVALIDATION_20261026/REPORT.md) | Fixed four-voltage excitation with two positive-terminal currents has a six-coordinate null direction; four-current design was predicted to remove it. | Two-versus-four rank comparison in LAB37 was initially a *design* check, not an invented four-current record. |
+| [LAB38](../LAB38_FOUR_CURRENT_DAB_20261026/REPORT.md) | Actual Simulink export of synchronized four terminal voltages and four terminal currents from one 56-turn closed-loop 100-kHz DAB run. H0 h1–20 six-column design rank 6; archived coefficient vector. | Exact four-current numerical records exist. Three projected energy-coordinate errors include 16.28% and 14.39%; h21–40 increment test failed. This is not six physical capacitances recovered. |
+| [LAB40](../LAB40_CROSS_OPERATING_DAB_20261026/REPORT.md) | H1 secondary bus −10%, new measured voltage drives frozen H0 six-coefficient current predictor. | H1 influenced study/band selection, so it is development evidence, not a blind holdout. |
+| [LAB42](../LAB42_CM_PAPER_PLAN_AUDIT_20261028/REPORT.md) | H2 secondary bus +10%, same frozen protocol; baseline fitted on H0. | First new frozen test. H2 voltage h1–40 changes 6.88% from H0. |
+| [LAB43](../LAB43_CM_POWER_CONDITION_20261028/REPORT.md) | H3 normal controller reference changed before inspecting results, yielding power-flow reversal; second frozen test. | H3 voltage h1–40 changes 25.25% from H0. Last-two-cycle max channel drift 3.51%. |
+| [LAB43 24-row table](../LAB43_CM_POWER_CONDITION_20261028/B_CROSS_CONDITION_RESULTS.csv) | Uniform complex-spectrum side/band/model scores and absolute mA errors for H1/H2/H3. | Recomputed from saved waveforms; 24 rows checked against JSON with zero mismatch. One deterministic 56-turn teacher per condition. |
+| This [LAB44 audit](audit_results.json) | Exact terminal-matrix mapping of the three-coordinate diagonal model to Østergaard et al. 2020 Fig. 4 symmetric CM/DM capacitance subnetwork, plus H0–H3 information-direction audit. | Reuses archived waveforms; does not rerun DAB/COMSOL, implement the paper's offline impedance extraction, or claim its ideal magnetic model was reproduced. |
+
+The H0 waveform SHA256 is `37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095`; the LAB44 script verifies it against the archived H3 score. The LAB38 `.slx` SHA256 cited in LAB42/43 is `4F65D21F1E1748287B288662214FC6168069B46A567EFEB806DEAACFB2F661C6`. All numeric claims are scoped to these archived versions. No working branch identity is asserted for the non-root worktree; the exact local checkout above and SHA256s are the version identity used here.

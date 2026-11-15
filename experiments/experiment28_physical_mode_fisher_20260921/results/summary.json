@@ -1,0 +1,77 @@
+{
+  "experiment": "EXP-028",
+  "scope": "simulation-only Fisher audit of seven physically predefined turn-level modes",
+  "graphs": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "frequencies_hz": [
+    20000.0,
+    60000.0,
+    100000.0,
+    140000.0,
+    180000.0,
+    220000.0,
+    420000.0,
+    820000.0,
+    1620000.0,
+    2420000.0,
+    4820000.0,
+    8020000.0,
+    10020000.0
+  ],
+  "relative_noise_std": 0.003,
+  "candidate_modes": [
+    "C_WW_lower",
+    "C_WW_middle",
+    "C_WW_upper",
+    "C_IT_adjacent",
+    "C_TC_reference",
+    "L_mode_1",
+    "L_mode_2"
+  ],
+  "aggregate_singular_values": [
+    2249.2220258751277,
+    354.9428056195399,
+    5.842095179287519,
+    2.5673242803698315,
+    1.0247594985251238,
+    0.054253301615515885,
+    0.007488908270680383
+  ],
+  "recommended_subsets": {
+    "3": {
+      "modes": [
+        "C_TC_reference",
+        "L_mode_1",
+        "L_mode_2"
+      ],
+      "sigma_min": 5.1717515787063135,
+      "condition_number": 434.9051358170154
+    },
+    "4": {
+      "modes": [
+        "C_WW_lower",
+        "C_TC_reference",
+        "L_mode_1",
+        "L_mode_2"
+      ],
+      "sigma_min": 2.2107242666187457,
+      "condition_number": 1017.4139726555757
+    },
+    "5": {
+      "modes": [
+        "C_WW_lower",
+        "C_IT_adjacent",
+        "C_TC_reference",
+        "L_mode_1",
+        "L_mode_2"
+      ],
+      "sigma_min": 1.0237723508099643,
+      "condition_number": 2196.9941256946454
+    }
+  },
+  "interpretation_boundary": "Selected modes are locally identifiable coordinates under the present COMSOL family, frequency set, two-port observation, scaling, and noise model; they are not universal modes."
+}

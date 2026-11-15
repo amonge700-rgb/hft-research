@@ -1,0 +1,53 @@
+{
+  "frequency_Hz": 100000.0000000179,
+  "model": "symmetric 3 DM + 3 CM effective port-capacitance coordinates",
+  "basis_order": [
+    "DM11",
+    "DM22",
+    "DM12",
+    "CM11",
+    "CM22",
+    "CM12"
+  ],
+  "rank_of_alpha_plus_six": 7,
+  "scaled_condition": 46.26804685224667,
+  "design_column_norms_for_one_pF": [
+    0.9224916135959117,
+    0.00022267949754978505,
+    0.0001897074827105577,
+    0.00029253219929676336,
+    3.534623134891973e-05,
+    1.76930332591726e-08,
+    3.534623577716277e-05
+  ],
+  "CM22_to_DM11_column_norm_ratio": 7.945515170392784e-05,
+  "magnetic_amplitude": 0.9987855557149056,
+  "identified_modal_coefficients_pF": [
+    74.81422075727362,
+    86.21313431339355,
+    -63.1658746867556,
+    169.80495775886948,
+    -18812.13144614145,
+    -158.44285531841507
+  ],
+  "independent_100k_modal_projection_pF": [
+    41.06753379154982,
+    38.05589383195935,
+    -22.545304551603543,
+    81.33670117235926,
+    72.29849892590536,
+    -57.05103011396773
+  ],
+  "independent_100k_six_mode_matrix_residual": 2.6977733363566225e-09,
+  "independent_100k_DM_CM_crossblock_norm_pF": 2.8568579373069445e-07,
+  "fit_h1_to_h20_current_relative_error": 0.0037777398361008943,
+  "heldout_h21_to_h40_current_relative_error": 0.6764828659112492,
+  "effective_C_frequency_drift_relative_to_100k": {
+    "2": 0.0008791867749994555,
+    "5": 0.00712479778477456,
+    "10": 0.030865734878726556,
+    "20": 0.16370565928864175,
+    "40": 1.190203289228012
+  },
+  "warning": "Effective port coefficients are frequency dependent; the six-mode fit is not a physical three-capacitance identification or hardware validation."
+}

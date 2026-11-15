@@ -1,0 +1,1264 @@
+{
+  "status": "complete_numerical_static_family",
+  "complete": true,
+  "teacher_count": 7,
+  "source_model_unchanged": true,
+  "source_sha256": "cc5a8e590bac55cb4b9865eccb2244481a3271f9521d0ac0448f257c4c95dd8f",
+  "scope": "2D axisymmetric 4+4 rectangular turns; uniform epsilon_r=3.5; linear mu_r=2000 core; core V=0; enlarged open outer domain; magnetostatic uniform turn current",
+  "frequency_scope": "Baseline only: 0.1, 1, 10 MHz, primary voltage drive and shorted secondary. Separate field Z and midpoint C mapping required.",
+  "not_validated": [
+    "real hardware/material correspondence",
+    "3D leads and closed-core geometry",
+    "nonlinear/frequency-dependent core material",
+    "continuous frequency band to 80 MHz",
+    "frequency field anchors for six perturbations"
+  ],
+  "teachers": [
+    {
+      "label": "open_baseline",
+      "model": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\hft-worktrees\\experiments\\experiments\\experiment45_comsol_teacher_validation_20261013\\models\\open_baseline_dense2p5.mph",
+      "model_sha256": "fd986283d04b08ef226d592604765ac5eae3d5037e52c975bc0059d661d97011",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.0,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              13.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.0,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "energy_checks": [
+        {
+          "C_energy_relative": 1.158961815406201e-12,
+          "L_flux_energy_relative": 2.1289636720212e-12
+        },
+        {
+          "C_energy_relative": 4.18332035678759e-13,
+          "L_flux_energy_relative": 2.7959856652159942e-12
+        }
+      ],
+      "dense_mesh_comparison": {
+        "label": "open_baseline",
+        "C": {
+          "relative_frobenius": 6.332636424761027e-05,
+          "maximum_diagonal": 6.398749776656443e-05,
+          "maximum_important_mutual": 8.007863666737121e-05,
+          "maximum_all_entries": 8.007863666737121e-05,
+          "weakest_eigen_relative": 1.1925216742314504e-05,
+          "pass_important": true
+        },
+        "L": {
+          "relative_frobenius": 9.81708355811721e-06,
+          "maximum_diagonal": 9.435171054219886e-06,
+          "maximum_important_mutual": 1.285661572484853e-05,
+          "maximum_all_entries": 1.285661572484853e-05,
+          "weakest_eigen_relative": 5.4586471343043286e-08,
+          "pass_important": true
+        }
+      }
+    },
+    {
+      "label": "P2_z_minus",
+      "model": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\hft-worktrees\\experiments\\experiments\\experiment45_comsol_teacher_validation_20261013\\models\\P2_z_minus_dense2p5.mph",
+      "model_sha256": "d1549a124c382131ff58539dbfe8c0fe59ef1434b03be7d12026ba52d1197db4",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.0,
+              -1.175
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.0,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              13.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.0,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "energy_checks": [
+        {
+          "C_energy_relative": 9.992007221626409e-13,
+          "L_flux_energy_relative": 8.886225089099753e-13
+        },
+        {
+          "C_energy_relative": 4.723998969780041e-13,
+          "L_flux_energy_relative": 1.4639400802707314e-12
+        }
+      ],
+      "dense_mesh_comparison": {
+        "label": "P2_z_minus",
+        "C": {
+          "relative_frobenius": 6.417675625777461e-05,
+          "maximum_diagonal": 6.439098692512955e-05,
+          "maximum_important_mutual": 9.043550955110086e-05,
+          "maximum_all_entries": 9.043550955110086e-05,
+          "weakest_eigen_relative": 8.567610864762543e-06,
+          "pass_important": true
+        },
+        "L": {
+          "relative_frobenius": 1.0893899497143458e-06,
+          "maximum_diagonal": 1.7278157530680632e-06,
+          "maximum_important_mutual": 2.2526327121371256e-06,
+          "maximum_all_entries": 2.2526327121371256e-06,
+          "weakest_eigen_relative": 1.9411524720958084e-08,
+          "pass_important": true
+        }
+      }
+    },
+    {
+      "label": "P2_z_plus",
+      "model": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\hft-worktrees\\experiments\\experiments\\experiment45_comsol_teacher_validation_20261013\\models\\P2_z_plus_dense2p5.mph",
+      "model_sha256": "488dc7d52f36c1bbc60891e5b55c6b8a3a987840cf2b48590124700bcdbe5686",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.0,
+              -1.075
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.0,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              13.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.0,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "energy_checks": [
+        {
+          "C_energy_relative": 1.8112178423734804e-12,
+          "L_flux_energy_relative": 1.5426260269180148e-10
+        },
+        {
+          "C_energy_relative": 2.7322588636025102e-12,
+          "L_flux_energy_relative": 1.5379764128908846e-10
+        }
+      ],
+      "dense_mesh_comparison": {
+        "label": "P2_z_plus",
+        "C": {
+          "relative_frobenius": 6.445637372853866e-05,
+          "maximum_diagonal": 6.701868423832388e-05,
+          "maximum_important_mutual": 8.973491049097015e-05,
+          "maximum_all_entries": 8.973491049097015e-05,
+          "weakest_eigen_relative": 9.171595563683965e-06,
+          "pass_important": true
+        },
+        "L": {
+          "relative_frobenius": 6.966027089996456e-06,
+          "maximum_diagonal": 6.699044436022828e-06,
+          "maximum_important_mutual": 9.130638642655418e-06,
+          "maximum_all_entries": 9.130638642655418e-06,
+          "weakest_eigen_relative": 3.728869035768412e-08,
+          "pass_important": true
+        }
+      }
+    },
+    {
+      "label": "S2_r_minus",
+      "model": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\hft-worktrees\\experiments\\experiments\\experiment45_comsol_teacher_validation_20261013\\models\\S2_r_minus_dense2p5.mph",
+      "model_sha256": "5fc020c9364e6b3c7aa416b4c166af7bc15a904152333c127636f825c54b2cbf",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.0,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              12.9,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.0,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "energy_checks": [
+        {
+          "C_energy_relative": 4.3509640335059885e-13,
+          "L_flux_energy_relative": 9.239276010930553e-13
+        },
+        {
+          "C_energy_relative": 7.216449660063518e-14,
+          "L_flux_energy_relative": 8.308909116294672e-13
+        }
+      ],
+      "dense_mesh_comparison": {
+        "label": "S2_r_minus",
+        "C": {
+          "relative_frobenius": 4.442054530794611e-05,
+          "maximum_diagonal": 4.8167001539800915e-05,
+          "maximum_important_mutual": 0.00014458491567867292,
+          "maximum_all_entries": 0.00029559982972971816,
+          "weakest_eigen_relative": 4.677358928972808e-05,
+          "pass_important": true
+        },
+        "L": {
+          "relative_frobenius": 0.00012236789002047143,
+          "maximum_diagonal": 9.886463217864283e-05,
+          "maximum_important_mutual": 0.00015893004444971536,
+          "maximum_all_entries": 0.00015893004444971536,
+          "weakest_eigen_relative": 4.653652849739842e-07,
+          "pass_important": true
+        }
+      }
+    },
+    {
+      "label": "S2_r_plus",
+      "model": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\hft-worktrees\\experiments\\experiments\\experiment45_comsol_teacher_validation_20261013\\models\\S2_r_plus_dense2p5.mph",
+      "model_sha256": "73ab38166907c0af2932af84697ff5b30c9ba9d56633a4b0a712ed6d64ed7c63",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.0,
+              -1.125
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.0,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              13.0,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.1,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.0,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.0,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "energy_checks": [
+        {
+          "C_energy_relative": 1.8047785488306545e-12,
+          "L_flux_energy_relative": 4.440892098500626e-14
+        },
+        {
+          "C_energy_relative": 2.667421838964401e-12,
+          "L_flux_energy_relative": 6.625811010962934e-13
+        }
+      ],
+      "dense_mesh_comparison": {
+        "label": "S2_r_plus",
+        "C": {
+          "relative_frobenius": 6.317160155457843e-05,
+          "maximum_diagonal": 6.413534512037897e-05,
+          "maximum_important_mutual": 8.020829397194003e-05,
+          "maximum_all_entries": 8.020829397194003e-05,
+          "weakest_eigen_relative": 5.73578457729873e-06,
+          "pass_important": true
+        },
+        "L": {
+          "relative_frobenius": 3.689590581847288e-07,
+          "maximum_diagonal": 6.293212496789375e-07,
+          "maximum_important_mutual": 8.2179712106719e-07,
+          "maximum_all_entries": 8.2179712106719e-07,
+          "weakest_eigen_relative": 1.4468142017776131e-08,
+          "pass_important": true
+        }
+      }
+    },
+    {
+      "label": "reference_gap_minus",
+      "model": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\hft-worktrees\\experiments\\experiments\\experiment45_comsol_teacher_validation_20261013\\models\\reference_gap_minus_dense2p5.mph",
+      "model_sha256": "97cede7a6b720d7c92676b37a2fced38bd5a1e9eac4d2dd4d93ce4c1a6e3ccd1",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              10.9,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              10.9,
+              -1.125
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              10.9,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              10.9,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              12.9,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              12.9,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              12.9,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              12.9,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "energy_checks": [
+        {
+          "C_energy_relative": 2.2923885012460232e-12,
+          "L_flux_energy_relative": 1.392057580318351e-10
+        },
+        {
+          "C_energy_relative": 2.745137450688162e-12,
+          "L_flux_energy_relative": 1.378237524107817e-10
+        }
+      ],
+      "dense_mesh_comparison": {
+        "label": "reference_gap_minus",
+        "C": {
+          "relative_frobenius": 6.285466050892143e-05,
+          "maximum_diagonal": 6.39147741108446e-05,
+          "maximum_important_mutual": 8.013816850500311e-05,
+          "maximum_all_entries": 8.013816850500311e-05,
+          "weakest_eigen_relative": 9.814064682922563e-06,
+          "pass_important": true
+        },
+        "L": {
+          "relative_frobenius": 9.335904637034141e-06,
+          "maximum_diagonal": 7.776985701120285e-06,
+          "maximum_important_mutual": 1.2150023638043236e-05,
+          "maximum_all_entries": 1.2150023638043236e-05,
+          "weakest_eigen_relative": 4.984281554154535e-08,
+          "pass_important": true
+        }
+      }
+    },
+    {
+      "label": "reference_gap_plus",
+      "model": "D:\\\u9ad8\u9891\u53d8\u538b\u5668\\hft-worktrees\\experiments\\experiments\\experiment45_comsol_teacher_validation_20261013\\models\\reference_gap_plus_dense2p5.mph",
+      "model_sha256": "b88f54c0f87152e85b8402a3cc18b8fd26455deaf19387486c01f36d026350da",
+      "binding": {
+        "bindings": [
+          {
+            "turn": "P1",
+            "domains": [
+              3
+            ],
+            "boundaries": [
+              9,
+              10,
+              11,
+              21
+            ],
+            "position_mm": [
+              11.1,
+              -2.375
+            ]
+          },
+          {
+            "turn": "P2",
+            "domains": [
+              4
+            ],
+            "boundaries": [
+              12,
+              13,
+              14,
+              22
+            ],
+            "position_mm": [
+              11.1,
+              -1.125
+            ]
+          },
+          {
+            "turn": "P3",
+            "domains": [
+              5
+            ],
+            "boundaries": [
+              15,
+              16,
+              17,
+              23
+            ],
+            "position_mm": [
+              11.1,
+              0.125
+            ]
+          },
+          {
+            "turn": "P4",
+            "domains": [
+              6
+            ],
+            "boundaries": [
+              18,
+              19,
+              20,
+              24
+            ],
+            "position_mm": [
+              11.1,
+              1.375
+            ]
+          },
+          {
+            "turn": "S1",
+            "domains": [
+              7
+            ],
+            "boundaries": [
+              25,
+              26,
+              27,
+              37
+            ],
+            "position_mm": [
+              13.1,
+              -2.375
+            ]
+          },
+          {
+            "turn": "S2",
+            "domains": [
+              8
+            ],
+            "boundaries": [
+              28,
+              29,
+              30,
+              38
+            ],
+            "position_mm": [
+              13.1,
+              -1.125
+            ]
+          },
+          {
+            "turn": "S3",
+            "domains": [
+              9
+            ],
+            "boundaries": [
+              31,
+              32,
+              33,
+              39
+            ],
+            "position_mm": [
+              13.1,
+              0.125
+            ]
+          },
+          {
+            "turn": "S4",
+            "domains": [
+              10
+            ],
+            "boundaries": [
+              34,
+              35,
+              36,
+              40
+            ],
+            "position_mm": [
+              13.1,
+              1.375
+            ]
+          }
+        ],
+        "ground_boundaries": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "outer_right": [
+          41
+        ],
+        "domain_scale": 8,
+        "outer_ground": false,
+        "uniform_dielectric_epsilon": 3.5
+      },
+      "energy_checks": [
+        {
+          "C_energy_relative": 7.65831842386433e-13,
+          "L_flux_energy_relative": 3.531619441332623e-12
+        },
+        {
+          "C_energy_relative": 4.902744876744691e-13,
+          "L_flux_energy_relative": 3.6518565948995274e-12
+        }
+      ],
+      "dense_mesh_comparison": {
+        "label": "reference_gap_plus",
+        "C": {
+          "relative_frobenius": 6.349324275188108e-05,
+          "maximum_diagonal": 6.39707897646155e-05,
+          "maximum_important_mutual": 8.047895504782018e-05,
+          "maximum_all_entries": 8.047895504782018e-05,
+          "weakest_eigen_relative": 1.0205636157722964e-05,
+          "pass_important": true
+        },
+        "L": {
+          "relative_frobenius": 4.839014665756272e-06,
+          "maximum_diagonal": 6.019673416069894e-06,
+          "maximum_important_mutual": 7.928985814158574e-06,
+          "maximum_all_entries": 7.928985814158574e-06,
+          "weakest_eigen_relative": 3.4065776310931994e-08,
+          "pass_important": true
+        }
+      }
+    }
+  ]
+}

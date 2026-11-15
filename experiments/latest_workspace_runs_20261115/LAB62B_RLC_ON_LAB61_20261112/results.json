@@ -1,0 +1,663 @@
+{
+  "status": "H0_ONLY_NO_CROSS_CONDITION_VALIDATION",
+  "input_sha256": {
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\Cnode_approx_58x58_F.csv": "8fef02ecec3774da22de3dd105af5027b8a91ecb53ed107de28beb0010a80116",
+    "D:\\高频变压器\\LAB61_APPROX_PROTOTYPE_DAB_20261112\\approx_dab_80us.csv": "5e3b1e2543ce9637b48e48d571aa5f6efd67a1d1c3ed7672fb20507f6cb705a4",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB38_FOUR_CURRENT_DAB_20261026\\closedloop_80us_5ns_four_current.csv": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB51_TOTAL_PORT_CURRENT_20261105\\results.json": "54e6b35ed10f38b9708e14f34bec09a0b5b08038e3fe4d5573f3bb2d0b50bea7",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\LAB30_L56_100KHZ_20261020.csv": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+    "D:\\高频变压器\\hft-worktrees\\experiments\\experiments\\workflow1_port_online_identification_20260923\\LAB33_CLOSEDLOOP_4T_20261020\\LAB30_R56_100KHZ_20261020.csv": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61"
+  },
+  "old_LAB51_replay_max_abs_pF": 5.5138116294983774e-12,
+  "low_order_RL_vs_56turn_magnetic_relative_error": 3.4258910497815664e-13,
+  "low_order_RL_gate_pass": true,
+  "nominal_Lport_H": [
+    [
+      0.10282569074420128,
+      0.10276605355991741
+    ],
+    [
+      0.10276605359754334,
+      0.10279984004144577
+    ]
+  ],
+  "nominal_Rport_ohm": [
+    [
+      0.5829751211102182,
+      0.16971775645806725
+    ],
+    [
+      0.16971777433527394,
+      0.4220088971059929
+    ]
+  ],
+  "A0_z_pF": [
+    18.046586990091033,
+    22.114152026849027,
+    492.53411049538084,
+    -15.908090817771058,
+    53.66084115142104,
+    -65.42801718126918
+  ],
+  "A0_singular_values_normalized": [
+    1.0,
+    0.9910394533376156,
+    0.7299778407720579,
+    0.7234327197093802,
+    0.25450131439609935,
+    0.19343569740080493
+  ],
+  "highband_in_sample_z_pF": [
+    17.186678922466783,
+    26.458355302228174,
+    629.842790852697,
+    -16.091839574984846,
+    59.3370519923807,
+    -92.37926638379285
+  ],
+  "highband_in_sample_M_eigen_pF": [
+    4.830595404781476,
+    19.090362530664173,
+    649.5668671419462
+  ],
+  "A1_z_pF": [
+    17.506280005654077,
+    22.693462608579722,
+    494.4794225234117,
+    -15.86382239515784,
+    54.19720391749849,
+    -66.13427601052118
+  ],
+  "A1_gamma": -0.000986279288597688,
+  "A1_singular_values_normalized": [
+    1.0,
+    0.9911047248639491,
+    0.8442258211975497,
+    0.7296085876040985,
+    0.5756662213039372,
+    0.2538131583224377,
+    0.19277477251335615
+  ],
+  "reference_z_pF_conditional_H": [
+    10.286217191186807,
+    11.459679160331053,
+    80.92243218129168,
+    -7.57632316826555,
+    0.006327953960637367,
+    -0.007016684792973302
+  ],
+  "A0_M_eigen_pF": [
+    4.009977430486935,
+    20.968859580897412,
+    507.7160125009366
+  ],
+  "A1_M_eigen_pF": [
+    4.016583056426707,
+    20.750709321946243,
+    509.91187275927257
+  ],
+  "B_joint_RL": {
+    "q": [
+      0.0019853036558573765,
+      8.113571481937249e-05,
+      0.0008797386705060417,
+      0.15764200289094155,
+      -1.3185000000000002
+    ],
+    "z_pF": [
+      18.02656191027776,
+      21.816611589444356,
+      492.3277445311459,
+      -15.763727409844376,
+      53.605223358752696,
+      -65.35283674876906
+    ],
+    "Lport_H": [
+      [
+        0.10323478281822326,
+        0.10317763998922773
+      ],
+      [
+        0.10317763998922773,
+        0.10321393294773269
+      ]
+    ],
+    "Rport_ohm": [
+      [
+        0.799053991488668,
+        0.05315854185260456
+      ],
+      [
+        0.053158547452055435,
+        0.030205571587086245
+      ]
+    ],
+    "M_eigen_pF": [
+      4.004022578377958,
+      20.693452783441497,
+      507.4734426690487
+    ],
+    "L_eigen_H": [
+      4.671736708926344e-05,
+      0.2064019983988667
+    ],
+    "joint_scaled_singular_values": [
+      1.7102872710800743,
+      1.4038001617530986,
+      1.383329278554693,
+      1.3738103839355524,
+      1.0089746740268961,
+      0.8978387152382088,
+      0.5314850153303211,
+      0.3518804843425501,
+      0.26651250094475315,
+      0.04287574910369117,
+      3.341439875653193e-05
+    ],
+    "joint_scaled_condition": 51184.14021278006,
+    "joint_rank": 11,
+    "iterations": 30,
+    "initial_cost_A2": 0.0003518477213338995,
+    "final_cost_A2": 0.0003482923759434393
+  },
+  "scores": {
+    "A0_fixed": {
+      "h1_20_fit": {
+        "four": {
+          "absolute_mA": 18.75757401592736,
+          "reference_mA": 1300.4873015383669,
+          "relative_pct": 1.44234964799262
+        },
+        "pCM": {
+          "absolute_mA": 22.598719017215963,
+          "reference_mA": 42.604785310801084,
+          "relative_pct": 53.04267784090155
+        },
+        "sCM": {
+          "absolute_mA": 12.415807726840105,
+          "reference_mA": 3.3288681830666222,
+          "relative_pct": 372.97384708704226
+        },
+        "pDM": {
+          "absolute_mA": 3.93650335516887,
+          "reference_mA": 1296.348308499319,
+          "relative_pct": 0.3036609319701934
+        },
+        "sDM": {
+          "absolute_mA": 4.831430898997703,
+          "reference_mA": 1303.9130557216158,
+          "relative_pct": 0.3705332098484033
+        }
+      },
+      "h11_20_in_fit": {
+        "four": {
+          "absolute_mA": 18.18236264273228,
+          "reference_mA": 49.391871203617626,
+          "relative_pct": 36.812459620684585
+        },
+        "pCM": {
+          "absolute_mA": 22.354942571910758,
+          "reference_mA": 41.869737182500806,
+          "relative_pct": 53.391647706004385
+        },
+        "sCM": {
+          "absolute_mA": 11.824821259783379,
+          "reference_mA": 3.0879519224856637,
+          "relative_pct": 382.93411156041975
+        },
+        "pDM": {
+          "absolute_mA": 2.8082428396156294,
+          "reference_mA": 32.75386929335343,
+          "relative_pct": 8.573774336290374
+        },
+        "sDM": {
+          "absolute_mA": 3.706823367540912,
+          "reference_mA": 45.20716303304322,
+          "relative_pct": 8.199637223046905
+        }
+      },
+      "h21_40_out_of_band": {
+        "four": {
+          "absolute_mA": 165.1001622779732,
+          "reference_mA": 47.41285037372796,
+          "relative_pct": 348.2181749812224
+        },
+        "pCM": {
+          "absolute_mA": 194.21442597589197,
+          "reference_mA": 37.26520325227935,
+          "relative_pct": 521.1682991800474
+        },
+        "sCM": {
+          "absolute_mA": 122.76713458033599,
+          "reference_mA": 26.180448459435564,
+          "relative_pct": 468.9267824061666
+        },
+        "pDM": {
+          "absolute_mA": 15.976017128090685,
+          "reference_mA": 37.184625302682264,
+          "relative_pct": 42.964039567552874
+        },
+        "sDM": {
+          "absolute_mA": 38.33903304646022,
+          "reference_mA": 32.23583638206555,
+          "relative_pct": 118.93295583231772
+        }
+      }
+    },
+    "highband_in_sample_diagnostic": {
+      "h1_20_fit": {
+        "four": {
+          "absolute_mA": 20.52505991456302,
+          "reference_mA": 1300.4873015383669,
+          "relative_pct": 1.5782591564164912
+        },
+        "pCM": {
+          "absolute_mA": 22.081222308715237,
+          "reference_mA": 42.604785310801084,
+          "relative_pct": 51.82803327756061
+        },
+        "sCM": {
+          "absolute_mA": 17.02485396160961,
+          "reference_mA": 3.3288681830666222,
+          "relative_pct": 511.4307033307028
+        },
+        "pDM": {
+          "absolute_mA": 4.316807899032092,
+          "reference_mA": 1296.348308499319,
+          "relative_pct": 0.3329975339752109
+        },
+        "sDM": {
+          "absolute_mA": 6.8187467686239245,
+          "reference_mA": 1303.9130557216158,
+          "relative_pct": 0.522944895651058
+        }
+      },
+      "h11_20_in_fit": {
+        "four": {
+          "absolute_mA": 17.511294189678015,
+          "reference_mA": 49.391871203617626,
+          "relative_pct": 35.45379788809344
+        },
+        "pCM": {
+          "absolute_mA": 19.8723487648875,
+          "reference_mA": 41.869737182500806,
+          "relative_pct": 47.46232028700917
+        },
+        "sCM": {
+          "absolute_mA": 13.699082080600324,
+          "reference_mA": 3.0879519224856637,
+          "relative_pct": 443.63003131127675
+        },
+        "pDM": {
+          "absolute_mA": 3.0368677733858456,
+          "reference_mA": 32.75386929335343,
+          "relative_pct": 9.271783269899355
+        },
+        "sDM": {
+          "absolute_mA": 4.63607455047069,
+          "reference_mA": 45.20716303304322,
+          "relative_pct": 10.25517692203346
+        }
+      },
+      "h21_40_out_of_band": {
+        "four": {
+          "absolute_mA": 203.1114462198963,
+          "reference_mA": 47.41285037372796,
+          "relative_pct": 428.38902242511625
+        },
+        "pCM": {
+          "absolute_mA": 231.8067324222636,
+          "reference_mA": 37.26520325227935,
+          "relative_pct": 622.0460703057752
+        },
+        "sCM": {
+          "absolute_mA": 160.4260225804812,
+          "reference_mA": 26.180448459435564,
+          "relative_pct": 612.7703382508822
+        },
+        "pDM": {
+          "absolute_mA": 18.033480367635924,
+          "reference_mA": 37.184625302682264,
+          "relative_pct": 48.49714154934647
+        },
+        "sDM": {
+          "absolute_mA": 52.08111787995507,
+          "reference_mA": 32.23583638206555,
+          "relative_pct": 161.5627938505435
+        }
+      }
+    },
+    "A1_gamma": {
+      "h1_20_fit": {
+        "four": {
+          "absolute_mA": 18.719601362750428,
+          "reference_mA": 1300.4873015383669,
+          "relative_pct": 1.4394297691801157
+        },
+        "pCM": {
+          "absolute_mA": 22.54582173019907,
+          "reference_mA": 42.604785310801084,
+          "relative_pct": 52.91851975248258
+        },
+        "sCM": {
+          "absolute_mA": 12.491359362757658,
+          "reference_mA": 3.3288681830666222,
+          "relative_pct": 375.2434363817422
+        },
+        "pDM": {
+          "absolute_mA": 3.8700235870155337,
+          "reference_mA": 1296.348308499319,
+          "relative_pct": 0.29853269847634983
+        },
+        "sDM": {
+          "absolute_mA": 4.639152032111992,
+          "reference_mA": 1303.9130557216158,
+          "relative_pct": 0.35578691476055335
+        }
+      },
+      "h11_20_in_fit": {
+        "four": {
+          "absolute_mA": 18.161260687748392,
+          "reference_mA": 49.391871203617626,
+          "relative_pct": 36.769736082439
+        },
+        "pCM": {
+          "absolute_mA": 22.296896243622538,
+          "reference_mA": 41.869737182500806,
+          "relative_pct": 53.25301218499501
+        },
+        "sCM": {
+          "absolute_mA": 11.896443341343009,
+          "reference_mA": 3.0879519224856637,
+          "relative_pct": 385.2535155977073
+        },
+        "pDM": {
+          "absolute_mA": 2.778621710876193,
+          "reference_mA": 32.75386929335343,
+          "relative_pct": 8.483338826292636
+        },
+        "sDM": {
+          "absolute_mA": 3.6421277643576166,
+          "reference_mA": 45.20716303304322,
+          "relative_pct": 8.05652803670843
+        }
+      },
+      "h21_40_out_of_band": {
+        "four": {
+          "absolute_mA": 165.9109870291497,
+          "reference_mA": 47.41285037372796,
+          "relative_pct": 349.92831209549684
+        },
+        "pCM": {
+          "absolute_mA": 194.99729064881433,
+          "reference_mA": 37.26520325227935,
+          "relative_pct": 523.2690918890593
+        },
+        "sCM": {
+          "absolute_mA": 123.568051020503,
+          "reference_mA": 26.180448459435564,
+          "relative_pct": 471.98599829930896
+        },
+        "pDM": {
+          "absolute_mA": 15.944634518767486,
+          "reference_mA": 37.184625302682264,
+          "relative_pct": 42.87964283350554
+        },
+        "sDM": {
+          "absolute_mA": 38.803005948669686,
+          "reference_mA": 32.23583638206555,
+          "relative_pct": 120.37226361608471
+        }
+      }
+    },
+    "projected_reference": {
+      "h1_20_fit": {
+        "four": {
+          "absolute_mA": 23.061890218836673,
+          "reference_mA": 1300.4873015383669,
+          "relative_pct": 1.7733268284554873
+        },
+        "pCM": {
+          "absolute_mA": 32.33309872598945,
+          "reference_mA": 42.604785310801084,
+          "relative_pct": 75.8907678799931
+        },
+        "sCM": {
+          "absolute_mA": 0.5054630004015911,
+          "reference_mA": 3.3288681830666222,
+          "relative_pct": 15.184229972601324
+        },
+        "pDM": {
+          "absolute_mA": 3.3213923543086272,
+          "reference_mA": 1296.348308499319,
+          "relative_pct": 0.2562114157539607
+        },
+        "sDM": {
+          "absolute_mA": 2.64294299801074,
+          "reference_mA": 1303.9130557216158,
+          "relative_pct": 0.20269319234234323
+        }
+      },
+      "h11_20_in_fit": {
+        "four": {
+          "absolute_mA": 22.88607272872094,
+          "reference_mA": 49.391871203617626,
+          "relative_pct": 46.33570701213824
+        },
+        "pCM": {
+          "absolute_mA": 32.291357246208804,
+          "reference_mA": 41.869737182500806,
+          "relative_pct": 77.12338175293056
+        },
+        "sCM": {
+          "absolute_mA": 0.503908583183789,
+          "reference_mA": 3.0879519224856637,
+          "relative_pct": 16.318537199833248
+        },
+        "pDM": {
+          "absolute_mA": 2.0607591178467444,
+          "reference_mA": 32.75386929335343,
+          "relative_pct": 6.291650917300702
+        },
+        "sDM": {
+          "absolute_mA": 0.5587889443536592,
+          "reference_mA": 45.20716303304322,
+          "relative_pct": 1.236062842397839
+        }
+      },
+      "h21_40_out_of_band": {
+        "four": {
+          "absolute_mA": 50.28134149647612,
+          "reference_mA": 47.41285037372796,
+          "relative_pct": 106.05002884268188
+        },
+        "pCM": {
+          "absolute_mA": 66.78457054027248,
+          "reference_mA": 37.26520325227935,
+          "relative_pct": 179.2142929911098
+        },
+        "sCM": {
+          "absolute_mA": 7.384138008500639,
+          "reference_mA": 26.180448459435564,
+          "relative_pct": 28.204780448821374
+        },
+        "pDM": {
+          "absolute_mA": 23.1042468304738,
+          "reference_mA": 37.184625302682264,
+          "relative_pct": 62.133870228368835
+        },
+        "sDM": {
+          "absolute_mA": 2.8135435645867064,
+          "reference_mA": 32.23583638206555,
+          "relative_pct": 8.727999271494085
+        }
+      }
+    },
+    "full_teacher_replay": {
+      "h1_20_fit": {
+        "four": {
+          "absolute_mA": 2.6630824498329235,
+          "reference_mA": 1300.4873015383669,
+          "relative_pct": 0.20477573650144232
+        },
+        "pCM": {
+          "absolute_mA": 0.6810262619825236,
+          "reference_mA": 42.604785310801084,
+          "relative_pct": 1.5984736386170009
+        },
+        "sCM": {
+          "absolute_mA": 0.009847179434585674,
+          "reference_mA": 3.3288681830666222,
+          "relative_pct": 0.2958116360592641
+        },
+        "pDM": {
+          "absolute_mA": 2.6185176782012287,
+          "reference_mA": 1296.348308499319,
+          "relative_pct": 0.2019918305160194
+        },
+        "sDM": {
+          "absolute_mA": 2.6198258914880554,
+          "reference_mA": 1303.9130557216158,
+          "relative_pct": 0.20092028989142857
+        }
+      },
+      "h11_20_in_fit": {
+        "four": {
+          "absolute_mA": 0.6522277617031971,
+          "reference_mA": 49.391871203617626,
+          "relative_pct": 1.3205164044390887
+        },
+        "pCM": {
+          "absolute_mA": 0.6726856138880696,
+          "reference_mA": 41.869737182500806,
+          "relative_pct": 1.6066153244668906
+        },
+        "sCM": {
+          "absolute_mA": 0.008970248513805353,
+          "reference_mA": 3.0879519224856637,
+          "relative_pct": 0.29049184504740294
+        },
+        "pDM": {
+          "absolute_mA": 0.4458374705857903,
+          "reference_mA": 32.75386929335343,
+          "relative_pct": 1.3611749701775289
+        },
+        "sDM": {
+          "absolute_mA": 0.4465922699779088,
+          "reference_mA": 45.20716303304322,
+          "relative_pct": 0.9878794421394715
+        }
+      },
+      "h21_40_out_of_band": {
+        "four": {
+          "absolute_mA": 0.3261767373098254,
+          "reference_mA": 47.41285037372796,
+          "relative_pct": 0.6879500699467836
+        },
+        "pCM": {
+          "absolute_mA": 0.09832404340028546,
+          "reference_mA": 37.26520325227935,
+          "relative_pct": 0.26384947570162903
+        },
+        "sCM": {
+          "absolute_mA": 0.005088217446114601,
+          "reference_mA": 26.180448459435564,
+          "relative_pct": 0.019435180623427334
+        },
+        "pDM": {
+          "absolute_mA": 0.31602556159055567,
+          "reference_mA": 37.184625302682264,
+          "relative_pct": 0.8498823344812879
+        },
+        "sDM": {
+          "absolute_mA": 0.32127381604821037,
+          "reference_mA": 32.23583638206555,
+          "relative_pct": 0.9966355835797438
+        }
+      }
+    },
+    "B_joint_RL": {
+      "h1_20_fit": {
+        "four": {
+          "absolute_mA": 18.662592958735377,
+          "reference_mA": 1300.4873015383669,
+          "relative_pct": 1.4350461505205858
+        },
+        "pCM": {
+          "absolute_mA": 22.604267092750312,
+          "reference_mA": 42.604785310801084,
+          "relative_pct": 53.055700029592025
+        },
+        "sCM": {
+          "absolute_mA": 12.407949463890345,
+          "reference_mA": 3.3288681830666222,
+          "relative_pct": 372.7377829800364
+        },
+        "pDM": {
+          "absolute_mA": 3.442212120444045,
+          "reference_mA": 1296.348308499319,
+          "relative_pct": 0.2655314237597783
+        },
+        "sDM": {
+          "absolute_mA": 4.452620229246503,
+          "reference_mA": 1303.9130557216158,
+          "relative_pct": 0.3414813748285018
+        }
+      },
+      "h11_20_in_fit": {
+        "four": {
+          "absolute_mA": 18.185275016897616,
+          "reference_mA": 49.391871203617626,
+          "relative_pct": 36.81835608521279
+        },
+        "pCM": {
+          "absolute_mA": 22.361097113068816,
+          "reference_mA": 41.869737182500806,
+          "relative_pct": 53.4063469651166
+        },
+        "sCM": {
+          "absolute_mA": 11.81752590818078,
+          "reference_mA": 3.0879519224856637,
+          "relative_pct": 382.69785944945016
+        },
+        "pDM": {
+          "absolute_mA": 2.8199090455357974,
+          "reference_mA": 32.75386929335343,
+          "relative_pct": 8.609392130987182
+        },
+        "sDM": {
+          "absolute_mA": 3.7126789740951285,
+          "reference_mA": 45.20716303304322,
+          "relative_pct": 8.212590052115024
+        }
+      },
+      "h21_40_out_of_band": {
+        "four": {
+          "absolute_mA": 164.99072011189233,
+          "reference_mA": 47.41285037372796,
+          "relative_pct": 347.98734691410937
+        },
+        "pCM": {
+          "absolute_mA": 194.131973890158,
+          "reference_mA": 37.26520325227935,
+          "relative_pct": 520.9470416031713
+        },
+        "sCM": {
+          "absolute_mA": 122.68277827134156,
+          "reference_mA": 26.180448459435564,
+          "relative_pct": 468.60457131369753
+        },
+        "pDM": {
+          "absolute_mA": 15.939943178544958,
+          "reference_mA": 37.184625302682264,
+          "relative_pct": 42.8670264895614
+        },
+        "sDM": {
+          "absolute_mA": 38.09863890852536,
+          "reference_mA": 32.23583638206555,
+          "relative_pct": 118.18722013901765
+        }
+      }
+    }
+  }
+}

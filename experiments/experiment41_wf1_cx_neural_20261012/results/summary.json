@@ -1,0 +1,128 @@
+{
+  "experiment": "EXP-041",
+  "count": 384,
+  "seed": 41,
+  "training": {
+    "best_epoch": 399,
+    "validation_residual_mse": 0.00042646663496270776,
+    "train_n": 256,
+    "validation_n": 64
+  },
+  "fisher_relative_sd_range": [
+    0.006348578535078929,
+    0.014048265349300733
+  ],
+  "test": [
+    {
+      "skew_ns": "20/30",
+      "method": "nominal",
+      "n": 32,
+      "median": 0.0928284130414194,
+      "p95": 0.23364236850522435,
+      "max": 0.24918336630195223,
+      "accepted": 0,
+      "false_accept": 0,
+      "false_accept_rate": 0.0
+    },
+    {
+      "skew_ns": "20/30",
+      "method": "physics",
+      "n": 32,
+      "median": 0.007398487995525028,
+      "p95": 0.02219942302892624,
+      "max": 0.025972430890452432,
+      "accepted": 32,
+      "false_accept": 0,
+      "false_accept_rate": 0.0
+    },
+    {
+      "skew_ns": "20/30",
+      "method": "hybrid",
+      "n": 32,
+      "median": 0.009204985337595978,
+      "p95": 0.019541154967105432,
+      "max": 0.03954100612304285,
+      "accepted": 32,
+      "false_accept": 0,
+      "false_accept_rate": 0.0
+    },
+    {
+      "skew_ns": "20/30",
+      "method": "gated_physics",
+      "n": 32,
+      "median": 0.007398487995525028,
+      "p95": 0.02219942302892624,
+      "max": 0.025972430890452432,
+      "accepted": 32,
+      "false_accept": 0,
+      "false_accept_rate": 0.0
+    },
+    {
+      "skew_ns": "20/30",
+      "method": "gated_hybrid",
+      "n": 32,
+      "median": 0.009204985337595978,
+      "p95": 0.019541154967105432,
+      "max": 0.03954100612304285,
+      "accepted": 32,
+      "false_accept": 0,
+      "false_accept_rate": 0.0
+    },
+    {
+      "skew_ns": "0/0",
+      "method": "nominal",
+      "n": 32,
+      "median": 0.13780267850338745,
+      "p95": 0.2149878065231387,
+      "max": 0.2469356688660582,
+      "accepted": 0,
+      "false_accept": 0,
+      "false_accept_rate": 0.0
+    },
+    {
+      "skew_ns": "0/0",
+      "method": "physics",
+      "n": 32,
+      "median": 0.01142046978704966,
+      "p95": 0.04336441754038542,
+      "max": 0.05461890496112787,
+      "accepted": 32,
+      "false_accept": 0,
+      "false_accept_rate": 0.0
+    },
+    {
+      "skew_ns": "0/0",
+      "method": "hybrid",
+      "n": 32,
+      "median": 0.013892837578791308,
+      "p95": 0.037590526577090375,
+      "max": 0.042556452707243154,
+      "accepted": 32,
+      "false_accept": 0,
+      "false_accept_rate": 0.0
+    },
+    {
+      "skew_ns": "0/0",
+      "method": "gated_physics",
+      "n": 32,
+      "median": 0.01142046978704966,
+      "p95": 0.04336441754038542,
+      "max": 0.05461890496112787,
+      "accepted": 32,
+      "false_accept": 0,
+      "false_accept_rate": 0.0
+    },
+    {
+      "skew_ns": "0/0",
+      "method": "gated_hybrid",
+      "n": 32,
+      "median": 0.013892837578791308,
+      "p95": 0.037590526577090375,
+      "max": 0.042556452707243154,
+      "accepted": 32,
+      "false_accept": 0,
+      "false_accept_rate": 0.0
+    }
+  ],
+  "model_scope": "same COMSOL-matrix network teacher; unseen geometry, not independent physics"
+}

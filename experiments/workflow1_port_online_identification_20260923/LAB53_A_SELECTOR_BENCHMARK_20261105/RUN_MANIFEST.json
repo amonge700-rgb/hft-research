@@ -1,0 +1,28 @@
+{
+  "experiment": "LAB53_A_SELECTOR_BENCHMARK_20261105",
+  "command": "python scripts/run_benchmark.py --noise-seeds 30",
+  "instances": 360,
+  "split_counts": {
+    "ood": 60,
+    "test": 60,
+    "train": 180,
+    "val": 60
+  },
+  "truth_used_by_estimator": false,
+  "truth_used_by_oracle_only": true,
+  "runtime_s": 46.25226740000289,
+  "input_sha256": {
+    "cfg_01.csv": "87709eef6433470f881f82d862c4ff65d4304bf90031200ec21b7a66f317173b",
+    "cfg_02.csv": "571c0a181b2e50dcd9853459c70b33acd26045c9966482e94afe13a4c11872be",
+    "cfg_03.csv": "47a4f64f6c255f67a8929905b7f42bff68953582710bb310c6bb1c4e8c43790f",
+    "cfg_04.csv": "9e0d160c7fdfea6aca18c2b563d640215ae13597c8cd84c2a5e7e856b602e886",
+    "cfg_05.csv": "3afae633a92d9d2bf583a3a20ec05132b0ccab45f929d1c2f41723a29267a276",
+    "cfg_06.csv": "8d7ad0fb670865893b8248a7253fa8c21690f188c9d2c2609e143f21e09c2090",
+    "cfg_07.csv": "26d248039be457fb3e29d01b3156b40de35b8e605e5950590ee3e8f0df8f510b",
+    "cfg_08.csv": "4490e97d400b719d5318947a924ff519e060a99fd421cea8084256844c4aea70",
+    "cfg_09.csv": "434dd1613b5aec92d8477ca2fc3a34d1bb2ae2f44579aff27d05d8e80bc0ee07",
+    "cfg_10.csv": "3b0a5ff24d7fc6bf13458e392a2bb378c5fdeebd375569a3dfa279f492b52b82",
+    "cfg_11.csv": "3fcc43d67ad99bb685448df9f4043180b3b094eefd3224e24b6c48ba5b50d11b",
+    "cfg_12.csv": "74d9dbef506ae28d09adcb410a252f007964b167a81aab0746aba4656b7a086b"
+  }
+}

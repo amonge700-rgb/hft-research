@@ -1,0 +1,992 @@
+{
+  "experiment": "EXP-040",
+  "summary": [
+    {
+      "skew": false,
+      "budget": 0,
+      "method": "zero",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.06298333606667668,
+        "internal_voltage_nrmse": 0.008744058962231408,
+        "edge_current_nrmse": 0.22583363364559783,
+        "falling_wrms": 12146.717250526652
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": false,
+      "budget": 0,
+      "method": "linear",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.06842351269078482,
+        "internal_voltage_nrmse": 0.0028059198687873355,
+        "edge_current_nrmse": 0.24323251977754431,
+        "falling_wrms": 1804.3539749819113
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": false,
+      "budget": 0,
+      "method": "mlp",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.0337727941960732,
+        "internal_voltage_nrmse": 0.006883895251699663,
+        "edge_current_nrmse": 0.12126981824716825,
+        "falling_wrms": 8418.898034944983
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": false,
+      "budget": 0,
+      "method": "gnn",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.039123356429420074,
+        "internal_voltage_nrmse": 0.00548193018773552,
+        "edge_current_nrmse": 0.1441947063394409,
+        "falling_wrms": 6796.180235494424
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "method": "zero",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.012045010766256985,
+        "internal_voltage_nrmse": 0.0009803564357802597,
+        "edge_current_nrmse": 0.04239824672983852,
+        "falling_wrms": 1.0720064669551321,
+        "forward_calls": 204.83333333333334,
+        "seconds": 0.8830961333345234,
+        "cost": 3067.5716128828717
+      },
+      "budget_stop_rate": 1.0
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "method": "linear",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.012091070960332045,
+        "internal_voltage_nrmse": 0.0011448446873936686,
+        "edge_current_nrmse": 0.04225576288942445,
+        "falling_wrms": 1.019291262841879,
+        "forward_calls": 205.41666666666666,
+        "seconds": 0.8644926666687146,
+        "cost": 2766.2571996816455
+      },
+      "budget_stop_rate": 1.0
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "method": "mlp",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.013949852441004267,
+        "internal_voltage_nrmse": 0.0014262257510231364,
+        "edge_current_nrmse": 0.04801649610168971,
+        "falling_wrms": 1.0363263297460898,
+        "forward_calls": 205.75,
+        "seconds": 0.8948559708308798,
+        "cost": 2875.984327334765
+      },
+      "budget_stop_rate": 1.0
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "method": "gnn",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.013727835392336907,
+        "internal_voltage_nrmse": 0.0011528420553052426,
+        "edge_current_nrmse": 0.047652143861963425,
+        "falling_wrms": 1.029236508319869,
+        "forward_calls": 205.45833333333334,
+        "seconds": 0.8879035083349057,
+        "cost": 2820.7837556871305
+      },
+      "budget_stop_rate": 1.0
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "method": "zero",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.01227422612995996,
+        "internal_voltage_nrmse": 8.624129937902426e-05,
+        "edge_current_nrmse": 0.04387624774438348,
+        "falling_wrms": 1.0041686431546761,
+        "forward_calls": 681.1666666666666,
+        "seconds": 2.946091775000241,
+        "cost": 2603.3778679407947
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "method": "linear",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.012270174330671837,
+        "internal_voltage_nrmse": 8.625947193392948e-05,
+        "edge_current_nrmse": 0.04386073220791307,
+        "falling_wrms": 1.0041684469994694,
+        "forward_calls": 796.4583333333334,
+        "seconds": 3.392829824996928,
+        "cost": 2603.377868070704
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "method": "mlp",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.012272627842048883,
+        "internal_voltage_nrmse": 8.63187081588272e-05,
+        "edge_current_nrmse": 0.04387000806918964,
+        "falling_wrms": 1.0041685120500932,
+        "forward_calls": 853.2916666666666,
+        "seconds": 3.7060606583315043,
+        "cost": 2603.377865382081
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "method": "gnn",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.012274133527242876,
+        "internal_voltage_nrmse": 8.630668097911519e-05,
+        "edge_current_nrmse": 0.04387569107982403,
+        "falling_wrms": 1.0041685796133824,
+        "forward_calls": 767.7916666666666,
+        "seconds": 3.3162766541693904,
+        "cost": 2603.3778639555153
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "budget": 0,
+      "method": "zero",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.06298333606667668,
+        "internal_voltage_nrmse": 0.008708962630793073,
+        "edge_current_nrmse": 0.21592860372051362,
+        "falling_wrms": 12134.597568047277
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "budget": 0,
+      "method": "linear",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.009531123530321496,
+        "internal_voltage_nrmse": 0.002789098528587394,
+        "edge_current_nrmse": 0.036890072318146415,
+        "falling_wrms": 1801.0426000860514
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "budget": 0,
+      "method": "mlp",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.022876808440689355,
+        "internal_voltage_nrmse": 0.005249043171088747,
+        "edge_current_nrmse": 0.0843209815338593,
+        "falling_wrms": 7373.081588789177
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "budget": 0,
+      "method": "gnn",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.02897515199211333,
+        "internal_voltage_nrmse": 0.004587013818110021,
+        "edge_current_nrmse": 0.10683528234470042,
+        "falling_wrms": 6440.242627542953
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "method": "zero",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.0019462629187941966,
+        "internal_voltage_nrmse": 0.0010354622199154964,
+        "edge_current_nrmse": 0.004666102161968084,
+        "falling_wrms": 1.02598888324154,
+        "forward_calls": 205.25,
+        "seconds": 0.8873659416664547,
+        "cost": 2839.3390430650047
+      },
+      "budget_stop_rate": 1.0
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "method": "linear",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.001956477499402473,
+        "internal_voltage_nrmse": 0.001049145087951414,
+        "edge_current_nrmse": 0.004689477214911217,
+        "falling_wrms": 1.0233593555927676,
+        "forward_calls": 205.625,
+        "seconds": 0.8749079958348981,
+        "cost": 2824.343581070571
+      },
+      "budget_stop_rate": 1.0
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "method": "mlp",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.0015320852774639094,
+        "internal_voltage_nrmse": 0.001007809252454781,
+        "edge_current_nrmse": 0.0040394509655718525,
+        "falling_wrms": 1.0340678771711513,
+        "forward_calls": 205.66666666666666,
+        "seconds": 0.8842912666635433,
+        "cost": 2876.1514830545607
+      },
+      "budget_stop_rate": 1.0
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "method": "gnn",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.001508097745987361,
+        "internal_voltage_nrmse": 0.0009282901460110457,
+        "edge_current_nrmse": 0.003943192963750018,
+        "falling_wrms": 1.0251209963365742,
+        "forward_calls": 205.58333333333334,
+        "seconds": 0.8743752875003944,
+        "cost": 2821.499787800933
+      },
+      "budget_stop_rate": 1.0
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "method": "zero",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.0015139552152997361,
+        "internal_voltage_nrmse": 3.8546193742793225e-05,
+        "edge_current_nrmse": 0.0038241258040637156,
+        "falling_wrms": 1.0001873777707482,
+        "forward_calls": 682.7916666666666,
+        "seconds": 2.932802237504802,
+        "cost": 2620.466962584404
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "method": "linear",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.0015139781055489327,
+        "internal_voltage_nrmse": 3.8532137042832116e-05,
+        "edge_current_nrmse": 0.0038241820937185357,
+        "falling_wrms": 1.00018744779018,
+        "forward_calls": 729.5833333333334,
+        "seconds": 3.0818503000033766,
+        "cost": 2620.4669647514093
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "method": "mlp",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.0015138780622965383,
+        "internal_voltage_nrmse": 3.849689908407195e-05,
+        "edge_current_nrmse": 0.0038239125968223893,
+        "falling_wrms": 1.0001874877473378,
+        "forward_calls": 696.75,
+        "seconds": 2.977136079167394,
+        "cost": 2620.4669653219485
+      },
+      "budget_stop_rate": 0.0
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "method": "gnn",
+      "cases": 24,
+      "means": {
+        "target_rmse": 0.0015141015042393208,
+        "internal_voltage_nrmse": 3.8496799967566404e-05,
+        "edge_current_nrmse": 0.003824520699143541,
+        "falling_wrms": 1.0001874728212938,
+        "forward_calls": 702.125,
+        "seconds": 2.991600016667993,
+        "cost": 2620.4669660178024
+      },
+      "budget_stop_rate": 0.0
+    }
+  ],
+  "gnn_comparisons": [
+    {
+      "skew": false,
+      "budget": 0,
+      "control": "zero",
+      "metric": "target_rmse",
+      "relative_mean_gain": 0.378830038662885,
+      "paired_mean_difference": -0.023859979637256612,
+      "paired_bootstrap_95ci": [
+        -0.031044056242533626,
+        -0.015638534200304373
+      ],
+      "win_fraction": 0.9166666666666666
+    },
+    {
+      "skew": false,
+      "budget": 0,
+      "control": "zero",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": 0.3615003043978534,
+      "paired_mean_difference": -0.08163892730615692,
+      "paired_bootstrap_95ci": [
+        -0.11563830974135864,
+        -0.04495452629958631
+      ],
+      "win_fraction": 0.9166666666666666
+    },
+    {
+      "skew": false,
+      "budget": 0,
+      "control": "linear",
+      "metric": "target_rmse",
+      "relative_mean_gain": 0.4282176566084257,
+      "paired_mean_difference": -0.029300156261364747,
+      "paired_bootstrap_95ci": [
+        -0.04998853832062424,
+        -0.00941385276349444
+      ],
+      "win_fraction": 0.6666666666666666
+    },
+    {
+      "skew": false,
+      "budget": 0,
+      "control": "linear",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": 0.40717340563129245,
+      "paired_mean_difference": -0.0990378134381034,
+      "paired_bootstrap_95ci": [
+        -0.160425851837482,
+        -0.036530541522972804
+      ],
+      "win_fraction": 0.625
+    },
+    {
+      "skew": false,
+      "budget": 0,
+      "control": "mlp",
+      "metric": "target_rmse",
+      "relative_mean_gain": -0.15842817749349836,
+      "paired_mean_difference": 0.005350562233346873,
+      "paired_bootstrap_95ci": [
+        0.001809187138990687,
+        0.00929398881975849
+      ],
+      "win_fraction": 0.25
+    },
+    {
+      "skew": false,
+      "budget": 0,
+      "control": "mlp",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.18904034345584564,
+      "paired_mean_difference": 0.022924888092272663,
+      "paired_bootstrap_95ci": [
+        0.006901631368584278,
+        0.041155756049350956
+      ],
+      "win_fraction": 0.2916666666666667
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "control": "zero",
+      "metric": "target_rmse",
+      "relative_mean_gain": -0.13971134262446694,
+      "paired_mean_difference": 0.001682824626079921,
+      "paired_bootstrap_95ci": [
+        0.00017226803111065843,
+        0.003260144551149524
+      ],
+      "win_fraction": 0.3333333333333333
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "control": "zero",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.1239177922993544,
+      "paired_mean_difference": 0.0052538971321249165,
+      "paired_bootstrap_95ci": [
+        -0.0007715395978575036,
+        0.011220984955957244
+      ],
+      "win_fraction": 0.3333333333333333
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "control": "zero",
+      "metric": "forward_calls",
+      "relative_mean_gain": -0.0030512611879576212,
+      "paired_mean_difference": 0.625,
+      "paired_bootstrap_95ci": [
+        -0.20833333333333334,
+        1.5010416666666704
+      ],
+      "win_fraction": 0.2916666666666667
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "control": "linear",
+      "metric": "target_rmse",
+      "relative_mean_gain": -0.13536968208810451,
+      "paired_mean_difference": 0.0016367644320048628,
+      "paired_bootstrap_95ci": [
+        4.6565330723934084e-05,
+        0.0032955187351148382
+      ],
+      "win_fraction": 0.375
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "control": "linear",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.12770757415172707,
+      "paired_mean_difference": 0.005396380972538972,
+      "paired_bootstrap_95ci": [
+        -0.0009374185062214379,
+        0.01159113708004393
+      ],
+      "win_fraction": 0.375
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "control": "linear",
+      "metric": "forward_calls",
+      "relative_mean_gain": -0.00020283975659229903,
+      "paired_mean_difference": 0.041666666666666664,
+      "paired_bootstrap_95ci": [
+        -0.8333333333333334,
+        1.0
+      ],
+      "win_fraction": 0.4166666666666667
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "control": "mlp",
+      "metric": "target_rmse",
+      "relative_mean_gain": 0.015915368969406596,
+      "paired_mean_difference": -0.0002220170486673577,
+      "paired_bootstrap_95ci": [
+        -0.0006336198663625538,
+        0.00010158665561254911
+      ],
+      "win_fraction": 0.5
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "control": "mlp",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": 0.0075880638802685585,
+      "paired_mean_difference": -0.0003643522397262881,
+      "paired_bootstrap_95ci": [
+        -0.0016575895235487288,
+        0.0007282642138618205
+      ],
+      "win_fraction": 0.4166666666666667
+    },
+    {
+      "skew": false,
+      "budget": 8,
+      "control": "mlp",
+      "metric": "forward_calls",
+      "relative_mean_gain": 0.0014175779667880972,
+      "paired_mean_difference": -0.2916666666666667,
+      "paired_bootstrap_95ci": [
+        -0.875,
+        0.2916666666666667
+      ],
+      "win_fraction": 0.375
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "control": "zero",
+      "metric": "target_rmse",
+      "relative_mean_gain": 7.544485176036453e-06,
+      "paired_mean_difference": -9.260271708530036e-08,
+      "paired_bootstrap_95ci": [
+        -4.150607469824637e-06,
+        4.381812924890432e-06
+      ],
+      "win_fraction": 0.5
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "control": "zero",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": 1.268715052138436e-05,
+      "paired_mean_difference": -5.566645594516213e-07,
+      "paired_bootstrap_95ci": [
+        -1.4656799188584654e-05,
+        1.4794335133589705e-05
+      ],
+      "win_fraction": 0.4583333333333333
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "control": "zero",
+      "metric": "forward_calls",
+      "relative_mean_gain": -0.12717151945192073,
+      "paired_mean_difference": 86.625,
+      "paired_bootstrap_95ci": [
+        -47.50208333333333,
+        227.25520833333334
+      ],
+      "win_fraction": 0.4583333333333333
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "control": "linear",
+      "metric": "target_rmse",
+      "relative_mean_gain": -0.00032266832274263635,
+      "paired_mean_difference": 3.959196571037906e-06,
+      "paired_bootstrap_95ci": [
+        -1.090929791594875e-06,
+        9.126761891477312e-06
+      ],
+      "win_fraction": 0.4166666666666667
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "control": "linear",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.00034105385746996397,
+      "paired_mean_difference": 1.495887191095691e-05,
+      "paired_bootstrap_95ci": [
+        -3.897406192165892e-06,
+        3.3395136315614925e-05
+      ],
+      "win_fraction": 0.4166666666666667
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "control": "linear",
+      "metric": "forward_calls",
+      "relative_mean_gain": 0.03599267590897215,
+      "paired_mean_difference": -28.666666666666668,
+      "paired_bootstrap_95ci": [
+        -186.76041666666666,
+        131.83437500000002
+      ],
+      "win_fraction": 0.5
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "control": "mlp",
+      "metric": "target_rmse",
+      "relative_mean_gain": -0.00012268645422741642,
+      "paired_mean_difference": 1.5056851939906008e-06,
+      "paired_bootstrap_95ci": [
+        -2.5620118420104297e-06,
+        5.751548740625859e-06
+      ],
+      "win_fraction": 0.3333333333333333
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "control": "mlp",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.00012954204670823088,
+      "paired_mean_difference": 5.683010634384773e-06,
+      "paired_bootstrap_95ci": [
+        -1.04385613390511e-05,
+        2.2957754709312827e-05
+      ],
+      "win_fraction": 0.3333333333333333
+    },
+    {
+      "skew": false,
+      "budget": 80,
+      "control": "mlp",
+      "metric": "forward_calls",
+      "relative_mean_gain": 0.1002002050881391,
+      "paired_mean_difference": -85.5,
+      "paired_bootstrap_95ci": [
+        -211.34062500000002,
+        37.05625000000005
+      ],
+      "win_fraction": 0.5
+    },
+    {
+      "skew": true,
+      "budget": 0,
+      "control": "zero",
+      "metric": "target_rmse",
+      "relative_mean_gain": 0.5399552675101383,
+      "paired_mean_difference": -0.03400818407456335,
+      "paired_bootstrap_95ci": [
+        -0.03914105749618204,
+        -0.028630366413406955
+      ],
+      "win_fraction": 1.0
+    },
+    {
+      "skew": true,
+      "budget": 0,
+      "control": "zero",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": 0.5052286704776627,
+      "paired_mean_difference": -0.10909332137581318,
+      "paired_bootstrap_95ci": [
+        -0.13262948922069906,
+        -0.08546048518012814
+      ],
+      "win_fraction": 1.0
+    },
+    {
+      "skew": true,
+      "budget": 0,
+      "control": "linear",
+      "metric": "target_rmse",
+      "relative_mean_gain": -2.040056285067996,
+      "paired_mean_difference": 0.019444028461791836,
+      "paired_bootstrap_95ci": [
+        0.014412397231337516,
+        0.024922142479115176
+      ],
+      "win_fraction": 0.08333333333333333
+    },
+    {
+      "skew": true,
+      "budget": 0,
+      "control": "linear",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -1.8960442642490456,
+      "paired_mean_difference": 0.069945210026554,
+      "paired_bootstrap_95ci": [
+        0.04833965506814292,
+        0.09352200945955821
+      ],
+      "win_fraction": 0.08333333333333333
+    },
+    {
+      "skew": true,
+      "budget": 0,
+      "control": "mlp",
+      "metric": "target_rmse",
+      "relative_mean_gain": -0.26657317900067223,
+      "paired_mean_difference": 0.006098343551423974,
+      "paired_bootstrap_95ci": [
+        0.003479532392935994,
+        0.009085118701717658
+      ],
+      "win_fraction": 0.125
+    },
+    {
+      "skew": true,
+      "budget": 0,
+      "control": "mlp",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.26700710073922074,
+      "paired_mean_difference": 0.022514300810841142,
+      "paired_bootstrap_95ci": [
+        0.012755736517217547,
+        0.03204131193494254
+      ],
+      "win_fraction": 0.16666666666666666
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "control": "zero",
+      "metric": "target_rmse",
+      "relative_mean_gain": 0.2251315423911483,
+      "paired_mean_difference": -0.0004381651728068358,
+      "paired_bootstrap_95ci": [
+        -0.0008189646060928097,
+        -9.057534828408678e-05
+      ],
+      "win_fraction": 0.625
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "control": "zero",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": 0.15492785479715154,
+      "paired_mean_difference": -0.000722909198218066,
+      "paired_bootstrap_95ci": [
+        -0.0015278721209210004,
+        1.6720092160172996e-05
+      ],
+      "win_fraction": 0.5833333333333334
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "control": "zero",
+      "metric": "forward_calls",
+      "relative_mean_gain": -0.0016240357287859997,
+      "paired_mean_difference": 0.3333333333333333,
+      "paired_bootstrap_95ci": [
+        -0.6666666666666666,
+        1.4166666666666667
+      ],
+      "win_fraction": 0.3333333333333333
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "control": "linear",
+      "metric": "target_rmse",
+      "relative_mean_gain": 0.22917705598559213,
+      "paired_mean_difference": -0.0004483797534151122,
+      "paired_bootstrap_95ci": [
+        -0.0008416086637816488,
+        -9.11232136564845e-05
+      ],
+      "win_fraction": 0.625
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "control": "linear",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": 0.15914018065558044,
+      "paired_mean_difference": -0.0007462842511611994,
+      "paired_bootstrap_95ci": [
+        -0.0015904242332667896,
+        1.8396945121940032e-05
+      ],
+      "win_fraction": 0.5833333333333334
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "control": "linear",
+      "metric": "forward_calls",
+      "relative_mean_gain": 0.00020263424518740525,
+      "paired_mean_difference": -0.041666666666666664,
+      "paired_bootstrap_95ci": [
+        -1.0833333333333333,
+        1.125
+      ],
+      "win_fraction": 0.4583333333333333
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "control": "mlp",
+      "metric": "target_rmse",
+      "relative_mean_gain": 0.01565678610021981,
+      "paired_mean_difference": -2.3987531476548615e-05,
+      "paired_bootstrap_95ci": [
+        -0.00013170527445103213,
+        6.621599345310394e-05
+      ],
+      "win_fraction": 0.5416666666666666
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "control": "mlp",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": 0.0238294764912953,
+      "paired_mean_difference": -9.625800182183471e-05,
+      "paired_bootstrap_95ci": [
+        -0.00035472688854863385,
+        0.00010893848125898643
+      ],
+      "win_fraction": 0.5833333333333334
+    },
+    {
+      "skew": true,
+      "budget": 8,
+      "control": "mlp",
+      "metric": "forward_calls",
+      "relative_mean_gain": 0.0004051863857373883,
+      "paired_mean_difference": -0.08333333333333333,
+      "paired_bootstrap_95ci": [
+        -0.625,
+        0.4166666666666667
+      ],
+      "win_fraction": 0.2916666666666667
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "control": "zero",
+      "metric": "target_rmse",
+      "relative_mean_gain": -9.662699273160769e-05,
+      "paired_mean_difference": 1.4628893958478886e-07,
+      "paired_bootstrap_95ci": [
+        3.6450768828009764e-08,
+        2.5292823890795917e-07
+      ],
+      "win_fraction": 0.375
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "control": "zero",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.00010326414455441579,
+      "paired_mean_difference": 3.9489507982520534e-07,
+      "paired_bootstrap_95ci": [
+        7.43248811178952e-08,
+        7.343847925660074e-07
+      ],
+      "win_fraction": 0.3333333333333333
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "control": "zero",
+      "metric": "forward_calls",
+      "relative_mean_gain": -0.02831512784524315,
+      "paired_mean_difference": 19.333333333333332,
+      "paired_bootstrap_95ci": [
+        -112.75625,
+        147.128125
+      ],
+      "win_fraction": 0.4583333333333333
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "control": "linear",
+      "metric": "target_rmse",
+      "relative_mean_gain": -8.150625820535495e-05,
+      "paired_mean_difference": 1.233986903882087e-07,
+      "paired_bootstrap_95ci": [
+        -1.6996213697917483e-08,
+        2.700403397300177e-07
+      ],
+      "win_fraction": 0.4583333333333333
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "control": "linear",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -8.854322746842946e-05,
+      "paired_mean_difference": 3.3860542500435556e-07,
+      "paired_bootstrap_95ci": [
+        -2.643003744749173e-08,
+        7.051223829569243e-07
+      ],
+      "win_fraction": 0.4166666666666667
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "control": "linear",
+      "metric": "forward_calls",
+      "relative_mean_gain": 0.03763563677898352,
+      "paired_mean_difference": -27.458333333333332,
+      "paired_bootstrap_95ci": [
+        -164.12708333333333,
+        109.29583333333335
+      ],
+      "win_fraction": 0.5416666666666666
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "control": "mlp",
+      "metric": "target_rmse",
+      "relative_mean_gain": -0.00014759573333367193,
+      "paired_mean_difference": 2.2344194278252138e-07,
+      "paired_bootstrap_95ci": [
+        -3.4712576655148626e-09,
+        5.14016925438487e-07
+      ],
+      "win_fraction": 0.4166666666666667
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "control": "mlp",
+      "metric": "edge_current_nrmse",
+      "relative_mean_gain": -0.00015902620830221537,
+      "paired_mean_difference": 6.081023211504905e-07,
+      "paired_bootstrap_95ci": [
+        -5.190206662529819e-09,
+        1.40596749849454e-06
+      ],
+      "win_fraction": 0.4166666666666667
+    },
+    {
+      "skew": true,
+      "budget": 80,
+      "control": "mlp",
+      "metric": "forward_calls",
+      "relative_mean_gain": -0.007714388231072844,
+      "paired_mean_difference": 5.375,
+      "paired_bootstrap_95ci": [
+        -86.26041666666666,
+        98.75
+      ],
+      "win_fraction": 0.4583333333333333
+    }
+  ],
+  "bootstrap_scope": "case resampling conditional on two test geometries; not geometry population inference"
+}

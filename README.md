@@ -2,6 +2,17 @@
 
 高频变压器宽频建模、分段梯形网络、在线参数辨识与物理引导 AI 实验仓库。
 
+## 最近公开同步：2026-11-15
+
+本次同步代码、研究报告、轻量数值结果和报告图表；按作者选择，**未发表论文的LaTeX/PDF、冻结稿及修订稿不公开上传**。大型COMSOL模型、原始MAT日志、仿真模型二进制、依赖环境及第三方论文原文保留本地，公开清单见[同步范围与说明](docs/PUBLIC_SYNC_20261115.md)。本次上传没有重新运行研究实验，也不代表完成实物验证。
+
+- [正常DAB三电容路线最新状态](docs/NORMAL_DAB_3C_STATUS_20261115.md)：与六系数方向分开阅读。
+- [六系数IW端口电流预测](experiments/workflow1_port_online_identification_20260923/LAB51_TOTAL_PORT_CURRENT_20261105/REPORT.md)：同背景下H2/H3高次四端误差由三系数的10.91%/10.08%降至1.56%/2.24%；是教师背景条件下的数值结果。
+- [正常SPS/TPS信息与冻结预测](experiments/workflow1_port_online_identification_20260923/LAB48_TPS_MATCHED_DEADTIME_20261101/REPORT.md)：单个TPS点最弱信息方向增强，两者均为秩6，不能推广为TPS必然提升秩。
+- [近期工作区实验归档](experiments/latest_workspace_runs_20261115/README.md)：收录原工作区根目录的LAB60–LAB69等代码、报告和轻量数据，保留原实验身份。
+- [LAB69B虚拟离线标定与冻结测试](experiments/latest_workspace_runs_20261115/LAB69B_VIRTUAL_OFFLINE_ANCHOR_20261113/REPORT.md)：锚点准确而高次预测仍失败的结果一并公开，不将虚拟标定写成实物成功。
+- [文件清单及SHA256](shared_data_manifest/sync_20261115/included_files.csv)：不含论文草稿内容；[本地保留的模型与数据清单](shared_data_manifest/sync_20261115/local_only_files.csv)。
+
 ## 当前研究主线
 
 1. 每匝作为一个导体段，建立包含完整电感矩阵和分布电容矩阵的四端子模型；
@@ -13,12 +24,13 @@
 
 ## 实验导航
 
+- [轻度总控（新对话从这里接管）](docs/LIGHTWEIGHT_CONTROL.md)
 - [完整实验索引](EXPERIMENT_INDEX.md)
 - [下一阶段实施路线](docs/NEXT_EXPERIMENT_PLAN.md)
 - [PDF 报告合集与阅读顺序](reports/experiment_report_pdf_collection_20260908/README_报告索引.md)
 - [参考文献与来源说明](literature/README.md)
 
-### 当前核心实验（EXP-013 至 EXP-019）
+### 历史核心实验（EXP-013 至 EXP-029）
 
 - `experiment13_parametric_four_terminal_hft_20260821`：参数化四端子 Simscape 模型；
 - `experiment14_dab_switching_20260821`：分布参数变压器接入 DAB 开关运行；
@@ -30,8 +42,15 @@
 - `experiment20_comsol_turn_matrix_teacher_20260915`：COMSOL 逐匝 Maxwell 电容矩阵与阻抗矩阵教师数据。
 - `experiment21_comsol_gnn_minimal_20260916`：12 个参数化 COMSOL 匝级教师、DAB 风格多窗口观测、CUDA GNN 与低维物理反演闭环。
 - `experiment22_model_mismatch_robust_inverse_20260916`：复杂前向/简化反演模型失配实验；证明未观测的测量链路与寄生变量会和内部参数混淆，当前 GNN 未超过纯物理反演。
+- `experiment23_edge_selection_measurement_update_20260917`：区分离线结构重要性学习与在线参数变化估计；后者受两端口低秩观测限制。
+- `experiment24_fisher_identifiable_graph_modes_20260917`：用 Fisher/SVD 证明逐边反演失败主要来自观测信息不足。
+- `experiment25_dab_pwm_time_domain_observability_20260917`：多 DAB 窗口改善端口矩阵恢复，但不自动解除内部参数混淆。
+- `experiment26a_task_preserving_graph_sparsification_20260920`：任务保持的电容稀疏化与正定低秩磁模态压缩。
+- `experiment27_online_modal_identification_20260920`：低维在线模态更新及参数补偿审计。
+- `experiment28_physical_mode_fisher_20260921`：七个物理候选模态的 Fisher 审计与 3--5 维子集选择。
+- `experiment29_auxiliary_observation_rank_20260922`：附加内部观测的条件 Fisher 增益审计；单个理想测点改善显著但仍未达到实用轴向定位精度。
 
-当前最新实验节点为 EXP-022。它在复杂前向、简化反演条件下检验 AI 残差补偿，结果仍由纯物理反演取得最佳参数精度。下一步必须通过温度/测量链路校准量或额外端口观测解除参数混淆，而不是继续盲目扩大网络。
+以上保留2026-09-22的阶段记录：当时两端口观测下，轴向三个跨绕组电容区域几乎共线；单个P3高阻抽头或第三端口虽改善信息，但仍不足以证明实用定位。后续EXP-030至EXP-060及WF1各支线的推进，以本页顶部的新入口和实验原报告为准，不把历史“下一步”当当前执行指令。
 
 ## 仓库目录
 

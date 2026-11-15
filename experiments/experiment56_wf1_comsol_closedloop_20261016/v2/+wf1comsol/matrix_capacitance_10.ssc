@@ -1,0 +1,46 @@
+component matrix_capacitance_10
+% Exact reciprocal 10-node Maxwell capacitance to a declared chassis node.
+
+nodes
+    n1  = foundation.electrical.electrical;
+    n2  = foundation.electrical.electrical;
+    n3  = foundation.electrical.electrical;
+    n4  = foundation.electrical.electrical;
+    n5  = foundation.electrical.electrical;
+    n6  = foundation.electrical.electrical;
+    n7  = foundation.electrical.electrical;
+    n8  = foundation.electrical.electrical;
+    n9  = foundation.electrical.electrical;
+    n10 = foundation.electrical.electrical;
+    r   = foundation.electrical.electrical;
+end
+
+parameters
+    C = { eye(10), 'F' };
+end
+
+variables
+    i = { zeros(10,1), 'A' };
+    v = { zeros(10,1), 'V' };
+end
+
+branches
+    i(1)  : n1.i  -> r.i;
+    i(2)  : n2.i  -> r.i;
+    i(3)  : n3.i  -> r.i;
+    i(4)  : n4.i  -> r.i;
+    i(5)  : n5.i  -> r.i;
+    i(6)  : n6.i  -> r.i;
+    i(7)  : n7.i  -> r.i;
+    i(8)  : n8.i  -> r.i;
+    i(9)  : n9.i  -> r.i;
+    i(10) : n10.i -> r.i;
+end
+
+equations
+    v == [n1.v-r.v; n2.v-r.v; n3.v-r.v; n4.v-r.v; n5.v-r.v; ...
+          n6.v-r.v; n7.v-r.v; n8.v-r.v; n9.v-r.v; n10.v-r.v];
+    i == C * v.der;
+end
+
+end

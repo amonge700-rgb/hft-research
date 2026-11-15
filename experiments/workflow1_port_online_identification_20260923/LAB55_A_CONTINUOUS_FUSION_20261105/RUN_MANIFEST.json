@@ -1,0 +1,41 @@
+{
+  "experiment": "LAB55_A_CONTINUOUS_FUSION_20261105",
+  "command": "python scripts/run_continuous_fusion.py --seeds 5 --epochs 250",
+  "status": "complete",
+  "runtime_s": 45.55946210000184,
+  "device": "cuda",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.11.0+cu128",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "truth_used_at_inference": false,
+  "truth_used_for_training_risk": true,
+  "candidate_allocations": 32,
+  "models": [
+    {
+      "seed": 0,
+      "best_epoch": 7,
+      "val_loss": 0.4597002863883972
+    },
+    {
+      "seed": 1,
+      "best_epoch": 1,
+      "val_loss": 0.4616429805755615
+    },
+    {
+      "seed": 2,
+      "best_epoch": 7,
+      "val_loss": 0.4610491693019867
+    },
+    {
+      "seed": 3,
+      "best_epoch": 0,
+      "val_loss": 0.4601885974407196
+    },
+    {
+      "seed": 4,
+      "best_epoch": 1,
+      "val_loss": 0.44679737091064453
+    }
+  ],
+  "input_sha256": "8918aba95b0fe4871f1b24f4cc7ad53413be7456063ae6b22a33dd474da207a8"
+}

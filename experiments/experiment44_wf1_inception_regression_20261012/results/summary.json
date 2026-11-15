@@ -1,0 +1,197 @@
+{
+  "experiment": "EXP-044",
+  "status": "development, no new blind geometry",
+  "training": {
+    "best_epoch": 188,
+    "validation_mse": 0.0007880308548919857,
+    "trained_epochs": 219,
+    "parameters": 74114,
+    "train_n": 256,
+    "validation_n": 64,
+    "device": "cuda"
+  },
+  "replay_truth_max_difference_pF": 0.0,
+  "metrics": [
+    {
+      "scenario": "matched",
+      "skew_ns": "20/30",
+      "method": "physics",
+      "n": 32,
+      "median": 0.007398487995525107,
+      "p95": 0.02219942302892624,
+      "maximum": 0.025972430890452588,
+      "big_error": 0
+    },
+    {
+      "scenario": "matched",
+      "skew_ns": "20/30",
+      "method": "small_cnn",
+      "n": 32,
+      "median": 0.04334725376837504,
+      "p95": 0.10937223375783409,
+      "maximum": 0.1263645627340941,
+      "big_error": 3
+    },
+    {
+      "scenario": "matched",
+      "skew_ns": "20/30",
+      "method": "inception",
+      "n": 32,
+      "median": 0.016916119033655655,
+      "p95": 0.05146012350444673,
+      "maximum": 0.06615645192432285,
+      "big_error": 0
+    },
+    {
+      "scenario": "matched",
+      "skew_ns": "0/0",
+      "method": "physics",
+      "n": 32,
+      "median": 0.01142046978704966,
+      "p95": 0.04336441754038542,
+      "maximum": 0.0546189049611281,
+      "big_error": 0
+    },
+    {
+      "scenario": "matched",
+      "skew_ns": "0/0",
+      "method": "small_cnn",
+      "n": 32,
+      "median": 0.03849959397177656,
+      "p95": 0.1322896523165173,
+      "maximum": 0.18144969423303023,
+      "big_error": 5
+    },
+    {
+      "scenario": "matched",
+      "skew_ns": "0/0",
+      "method": "inception",
+      "n": 32,
+      "median": 0.019908684768720403,
+      "p95": 0.06476559213228845,
+      "maximum": 0.08099777658683473,
+      "big_error": 0
+    },
+    {
+      "scenario": "redistribution",
+      "skew_ns": "20/30",
+      "method": "physics",
+      "n": 32,
+      "median": 0.017201868471093024,
+      "p95": 0.05398951729659716,
+      "maximum": 0.057857488386388864,
+      "big_error": 0
+    },
+    {
+      "scenario": "redistribution",
+      "skew_ns": "20/30",
+      "method": "small_cnn",
+      "n": 32,
+      "median": 0.04451163838848883,
+      "p95": 0.1363182855304621,
+      "maximum": 0.1547201655955245,
+      "big_error": 6
+    },
+    {
+      "scenario": "redistribution",
+      "skew_ns": "20/30",
+      "method": "inception",
+      "n": 32,
+      "median": 0.02609368183535612,
+      "p95": 0.08750762588890436,
+      "maximum": 0.13366318477771283,
+      "big_error": 1
+    },
+    {
+      "scenario": "redistribution",
+      "skew_ns": "0/0",
+      "method": "physics",
+      "n": 32,
+      "median": 0.08885885340305115,
+      "p95": 0.26933139781737087,
+      "maximum": 0.3655619726572964,
+      "big_error": 13
+    },
+    {
+      "scenario": "redistribution",
+      "skew_ns": "0/0",
+      "method": "small_cnn",
+      "n": 32,
+      "median": 0.08733333768299806,
+      "p95": 0.22779636560138364,
+      "maximum": 0.3252927908700972,
+      "big_error": 14
+    },
+    {
+      "scenario": "redistribution",
+      "skew_ns": "0/0",
+      "method": "inception",
+      "n": 32,
+      "median": 0.07862155616683061,
+      "p95": 0.27080783465817304,
+      "maximum": 0.3621166708059369,
+      "big_error": 14
+    },
+    {
+      "scenario": "sensor_35MHz_1ns",
+      "skew_ns": "20/30",
+      "method": "physics",
+      "n": 32,
+      "median": 0.02896004515922926,
+      "p95": 0.040113867802872384,
+      "maximum": 0.042491695512564855,
+      "big_error": 0
+    },
+    {
+      "scenario": "sensor_35MHz_1ns",
+      "skew_ns": "20/30",
+      "method": "small_cnn",
+      "n": 32,
+      "median": 0.07650944426349404,
+      "p95": 0.16331419187018023,
+      "maximum": 0.21742572358219522,
+      "big_error": 8
+    },
+    {
+      "scenario": "sensor_35MHz_1ns",
+      "skew_ns": "20/30",
+      "method": "inception",
+      "n": 32,
+      "median": 0.05975377348815235,
+      "p95": 0.2861080685917783,
+      "maximum": 0.3033608425368012,
+      "big_error": 11
+    },
+    {
+      "scenario": "sensor_35MHz_1ns",
+      "skew_ns": "0/0",
+      "method": "physics",
+      "n": 32,
+      "median": 0.05090469025882814,
+      "p95": 0.07765968329844579,
+      "maximum": 0.091723400962418,
+      "big_error": 0
+    },
+    {
+      "scenario": "sensor_35MHz_1ns",
+      "skew_ns": "0/0",
+      "method": "small_cnn",
+      "n": 32,
+      "median": 0.06766421080618965,
+      "p95": 0.17340699667778664,
+      "maximum": 0.2224218719079616,
+      "big_error": 9
+    },
+    {
+      "scenario": "sensor_35MHz_1ns",
+      "skew_ns": "0/0",
+      "method": "inception",
+      "n": 32,
+      "median": 0.16651747168496,
+      "p95": 0.6061499358150393,
+      "maximum": 1.055849360454162,
+      "big_error": 27
+    }
+  ],
+  "n_test": 192
+}

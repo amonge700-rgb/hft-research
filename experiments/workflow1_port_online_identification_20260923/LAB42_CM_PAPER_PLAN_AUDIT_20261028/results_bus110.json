@@ -1,0 +1,462 @@
+{
+  "source_data_sha256": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+  "new_data_sha256": "220fcb8efe7302bbb8da5b8a56281e6babdba9ed9c5d27ab4e1778623dc9c0ef",
+  "training": "LAB38 70–80 us h1–20 only; both models fitted on H0 only",
+  "new_condition": "secondary DC bus 1.1*Vout, IpRef amplitude stays 8; same closed-loop model and 100 kHz carrier",
+  "voltage_spectrum_change_h1_40": 0.06877639672937803,
+  "current_spectrum_change_h1_40": 0.3658112975521008,
+  "Cx_from_full_C_crosswinding_sum_pF": 114.06747315924908,
+  "frozen_z_pF": [
+    16.645852897611995,
+    17.438529545204577,
+    132.63301074362536,
+    -13.368704889327368,
+    0.9249868254031555,
+    -0.6858064660550967
+  ],
+  "three_diagonal_z_pF": [
+    6.3245000643024465,
+    3.2629055655938135,
+    127.61941771946447,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scores": {
+    "h1_20": {
+      "frozen_six_C": {
+        "total_current_relative_error": 0.004557605652068472,
+        "increment_relative_error": 0.31803498083889165,
+        "absolute_spectral_error_A": 0.003871404235392854,
+        "observed_total_norm_A": 0.8494381767399763,
+        "observed_increment_norm_A": 0.012172888105519461
+      },
+      "three_diagonal_C": {
+        "total_current_relative_error": 0.007457661683679455,
+        "increment_relative_error": 0.5204042367280044,
+        "absolute_spectral_error_A": 0.006334822543328259,
+        "observed_total_norm_A": 0.8494381767399763,
+        "observed_increment_norm_A": 0.012172888105519461
+      },
+      "projected_reference": {
+        "total_current_relative_error": 0.004725585337781704,
+        "increment_relative_error": 0.3297567971182102,
+        "absolute_spectral_error_A": 0.004014092593354455,
+        "observed_total_norm_A": 0.8494381767399763,
+        "observed_increment_norm_A": 0.012172888105519461
+      },
+      "full_56turn": {
+        "total_current_relative_error": 0.004657740671587024,
+        "increment_relative_error": 0.32502251803387283,
+        "absolute_spectral_error_A": 0.003956462743800515,
+        "observed_total_norm_A": 0.8494381767399763,
+        "observed_increment_norm_A": 0.012172888105519461
+      }
+    },
+    "h21_40": {
+      "frozen_six_C": {
+        "total_current_relative_error": 0.23875761887446326,
+        "increment_relative_error": 0.22246983312517157,
+        "absolute_spectral_error_A": 0.005421446518048299,
+        "observed_total_norm_A": 0.02270690478320966,
+        "observed_increment_norm_A": 0.02436935579934538
+      },
+      "three_diagonal_C": {
+        "total_current_relative_error": 0.6333080885551923,
+        "increment_relative_error": 0.5901044977826437,
+        "absolute_spectral_error_A": 0.014380466465259263,
+        "observed_total_norm_A": 0.02270690478320966,
+        "observed_increment_norm_A": 0.02436935579934538
+      },
+      "projected_reference": {
+        "total_current_relative_error": 0.2756864689924325,
+        "increment_relative_error": 0.2568794371494467,
+        "absolute_spectral_error_A": 0.0062599864014304465,
+        "observed_total_norm_A": 0.02270690478320966,
+        "observed_increment_norm_A": 0.02436935579934538
+      },
+      "full_56turn": {
+        "total_current_relative_error": 0.021409705711571084,
+        "increment_relative_error": 0.019949158813719798,
+        "absolute_spectral_error_A": 0.0004861481490291846,
+        "observed_total_norm_A": 0.02270690478320966,
+        "observed_increment_norm_A": 0.02436935579934538
+      }
+    },
+    "h1_40": {
+      "frozen_six_C": {
+        "total_current_relative_error": 0.007839819073280302,
+        "increment_relative_error": 0.24455575900509627,
+        "absolute_spectral_error_A": 0.006661820554613862,
+        "observed_total_norm_A": 0.8497416193338826,
+        "observed_increment_norm_A": 0.02724049755244176
+      },
+      "three_diagonal_C": {
+        "total_current_relative_error": 0.018492605152803016,
+        "increment_relative_error": 0.5768593696937222,
+        "absolute_spectral_error_A": 0.015713936248244936,
+        "observed_total_norm_A": 0.8497416193338826,
+        "observed_increment_norm_A": 0.02724049755244176
+      },
+      "projected_reference": {
+        "total_current_relative_error": 0.008751391746057683,
+        "increment_relative_error": 0.2729914084500138,
+        "absolute_spectral_error_A": 0.00743642179372023,
+        "observed_total_norm_A": 0.8497416193338826,
+        "observed_increment_norm_A": 0.02724049755244176
+      },
+      "full_56turn": {
+        "total_current_relative_error": 0.004691094741178298,
+        "increment_relative_error": 0.14633427433340673,
+        "absolute_spectral_error_A": 0.003986218441817508,
+        "observed_total_norm_A": 0.8497416193338826,
+        "observed_increment_norm_A": 0.02724049755244176
+      }
+    },
+    "h11_20": {
+      "frozen_six_C": {
+        "total_current_relative_error": 0.015622854450835366,
+        "increment_relative_error": 0.06549227460561896,
+        "absolute_spectral_error_A": 0.0006194977638513775,
+        "observed_total_norm_A": 0.039653301885447224,
+        "observed_increment_norm_A": 0.00945909678022127
+      },
+      "three_diagonal_C": {
+        "total_current_relative_error": 0.10906988409244493,
+        "increment_relative_error": 0.4572298117904747,
+        "absolute_spectral_error_A": 0.004324981040528457,
+        "observed_total_norm_A": 0.039653301885447224,
+        "observed_increment_norm_A": 0.00945909678022127
+      },
+      "projected_reference": {
+        "total_current_relative_error": 0.02395684727924804,
+        "increment_relative_error": 0.10042904935426146,
+        "absolute_spectral_error_A": 0.0009499680973875775,
+        "observed_total_norm_A": 0.039653301885447224,
+        "observed_increment_norm_A": 0.00945909678022127
+      },
+      "full_56turn": {
+        "total_current_relative_error": 0.01701304121018985,
+        "increment_relative_error": 0.07132005039929738,
+        "absolute_spectral_error_A": 0.0006746232590972126,
+        "observed_total_norm_A": 0.039653301885447224,
+        "observed_increment_norm_A": 0.00945909678022127
+      }
+    }
+  },
+  "modes_by_band": {
+    "h1_20": {
+      "primary_CM": {
+        "actual_norm_A": 0.006503497198380717,
+        "frozen_six_C": {
+          "absolute_error_A": 0.0004066353419115801,
+          "relative_error": 0.06252564266696799
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.00043350334678013793,
+          "relative_error": 0.06665695910318442
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.0007895692111831691,
+          "relative_error": 0.12140686573675487
+        },
+        "full_56turn": {
+          "absolute_error_A": 4.422536083659425e-07,
+          "relative_error": 6.800242928928419e-05
+        }
+      },
+      "secondary_CM": {
+        "actual_norm_A": 0.004392142765630849,
+        "frozen_six_C": {
+          "absolute_error_A": 0.0002442208995338423,
+          "relative_error": 0.05560404398620785
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.00022613630279672245,
+          "relative_error": 0.05148655562070333
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.00035771504982678233,
+          "relative_error": 0.08144431292761116
+        },
+        "full_56turn": {
+          "absolute_error_A": 1.9480019012662025e-07,
+          "relative_error": 4.4351971354610756e-05
+        }
+      },
+      "primary_DM": {
+        "actual_norm_A": 0.42496625866619203,
+        "frozen_six_C": {
+          "absolute_error_A": 0.0019286198301945408,
+          "relative_error": 0.004538289313245121
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.0030856461541296167,
+          "relative_error": 0.007260920346510074
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.0019842232516254148,
+          "relative_error": 0.004669131280806009
+        },
+        "full_56turn": {
+          "absolute_error_A": 0.001977926067707496,
+          "relative_error": 0.004654313201042022
+        }
+      },
+      "secondary_DM": {
+        "actual_norm_A": 0.4244536375724163,
+        "frozen_six_C": {
+          "absolute_error_A": 0.001928227655185993,
+          "relative_error": 0.004542846342922475
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.0032379021672152074,
+          "relative_error": 0.007628400090369792
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.001982796727526632,
+          "relative_error": 0.004671409435590821
+        },
+        "full_56turn": {
+          "absolute_error_A": 0.0019785366142278144,
+          "relative_error": 0.00466137273682866
+        }
+      }
+    },
+    "h21_40": {
+      "primary_CM": {
+        "actual_norm_A": 0.015956271915014867,
+        "frozen_six_C": {
+          "absolute_error_A": 0.006939986618493924,
+          "relative_error": 0.43493785111316574
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.007239221786168011,
+          "relative_error": 0.45369130237470423
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.007617260257896041,
+          "relative_error": 0.4773834576438994
+        },
+        "full_56turn": {
+          "absolute_error_A": 8.266213691815343e-07,
+          "relative_error": 5.180542006204362e-05
+        }
+      },
+      "secondary_CM": {
+        "actual_norm_A": 0.011115783280569414,
+        "frozen_six_C": {
+          "absolute_error_A": 0.0028614113540049438,
+          "relative_error": 0.2574187784865095
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.0031369365833928574,
+          "relative_error": 0.2822056263795893
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.003865856020775391,
+          "relative_error": 0.34778080169419784
+        },
+        "full_56turn": {
+          "absolute_error_A": 3.373098836121128e-07,
+          "relative_error": 3.0345129542219167e-05
+        }
+      },
+      "primary_DM": {
+        "actual_norm_A": 0.008024214703149303,
+        "frozen_six_C": {
+          "absolute_error_A": 0.00039097058854565815,
+          "relative_error": 0.04872384438968364
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.006210340760508818,
+          "relative_error": 0.773949973954637
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.0009302233133632892,
+          "relative_error": 0.11592702186772244
+        },
+        "full_56turn": {
+          "absolute_error_A": 0.000243035490158382,
+          "relative_error": 0.030287760129722934
+        }
+      },
+      "secondary_DM": {
+        "actual_norm_A": 0.009943486711059544,
+        "frozen_six_C": {
+          "absolute_error_A": 0.0006748413683937055,
+          "relative_error": 0.06786767941703185
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.007019180843816205,
+          "relative_error": 0.7059073992635995
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.0006975136614078051,
+          "relative_error": 0.07014779439811615
+        },
+        "full_56turn": {
+          "absolute_error_A": 0.00024311224291572519,
+          "relative_error": 0.024449395868888325
+        }
+      }
+    },
+    "h1_40": {
+      "primary_CM": {
+        "actual_norm_A": 0.01723073095475749,
+        "frozen_six_C": {
+          "absolute_error_A": 0.006951889424190109,
+          "relative_error": 0.4034587646016641
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.007252189822460464,
+          "relative_error": 0.420886951430119
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.007658072432131396,
+          "relative_error": 0.44444269092466815
+        },
+        "full_56turn": {
+          "absolute_error_A": 9.374919424188407e-07,
+          "relative_error": 5.440813537628794e-05
+        }
+      },
+      "secondary_CM": {
+        "actual_norm_A": 0.011952052376653555,
+        "frozen_six_C": {
+          "absolute_error_A": 0.0028718145456483653,
+          "relative_error": 0.24027794182512127
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.0031450769077513863,
+          "relative_error": 0.26314115840847524
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.0038823707744415547,
+          "relative_error": 0.3248287952640797
+        },
+        "full_56turn": {
+          "absolute_error_A": 3.895190260510833e-07,
+          "relative_error": 3.2590137139287236e-05
+        }
+      },
+      "primary_DM": {
+        "actual_norm_A": 0.42504200854308866,
+        "frozen_six_C": {
+          "absolute_error_A": 0.0019678497022200037,
+          "relative_error": 0.004629776969493388
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.006934662540465263,
+          "relative_error": 0.016315240378792492
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.002191450963406553,
+          "relative_error": 0.005155845585517919
+        },
+        "full_56turn": {
+          "absolute_error_A": 0.001992801490062009,
+          "relative_error": 0.00468848125598858
+        }
+      },
+      "secondary_DM": {
+        "actual_norm_A": 0.4245700924187067,
+        "frozen_six_C": {
+          "absolute_error_A": 0.00204290791831633,
+          "relative_error": 0.004811709432188726
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.007730000657351415,
+          "relative_error": 0.018206653731342358
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.002101905842453663,
+          "relative_error": 0.004950668641023318
+        },
+        "full_56turn": {
+          "absolute_error_A": 0.0019934168396237594,
+          "relative_error": 0.004695141921720365
+        }
+      }
+    },
+    "h11_20": {
+      "primary_CM": {
+        "actual_norm_A": 0.006095988347508833,
+        "frozen_six_C": {
+          "absolute_error_A": 0.0003837630784657808,
+          "relative_error": 0.06295338123843498
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.000410500989668886,
+          "relative_error": 0.06733952991177224
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.0007877220662491298,
+          "relative_error": 0.12921974605988837
+        },
+        "full_56turn": {
+          "absolute_error_A": 3.4431395056561453e-07,
+          "relative_error": 5.648205523659191e-05
+        }
+      },
+      "secondary_CM": {
+        "actual_norm_A": 0.004097480435959307,
+        "frozen_six_C": {
+          "absolute_error_A": 0.00018903810157604634,
+          "relative_error": 0.04613520540990417
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.0001602865417536476,
+          "relative_error": 0.0391183177708379
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.00035652448959983603,
+          "relative_error": 0.08701066305795943
+        },
+        "full_56turn": {
+          "absolute_error_A": 1.421156590286299e-07,
+          "relative_error": 3.468366994053935e-05
+        }
+      },
+      "primary_DM": {
+        "actual_norm_A": 0.01911568183296883,
+        "frozen_six_C": {
+          "absolute_error_A": 0.00025925856494469487,
+          "relative_error": 0.013562611431288393
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.002049037618305371,
+          "relative_error": 0.10719144816332915
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.0003684125110842051,
+          "relative_error": 0.019272789446035027
+        },
+        "full_56turn": {
+          "absolute_error_A": 0.00033725931635608056,
+          "relative_error": 0.0176430701924746
+        }
+      },
+      "secondary_DM": {
+        "actual_norm_A": 0.020181557876088347,
+        "frozen_six_C": {
+          "absolute_error_A": 0.0002809294576063425,
+          "relative_error": 0.013920107621582339
+        },
+        "three_diagonal_C": {
+          "absolute_error_A": 0.002259562928917479,
+          "relative_error": 0.11196176939316811
+        },
+        "projected_reference": {
+          "absolute_error_A": 0.0003585916526756606,
+          "relative_error": 0.017768284038197548
+        },
+        "full_56turn": {
+          "absolute_error_A": 0.0003373638832199765,
+          "relative_error": 0.01671644405706134
+        }
+      }
+    }
+  },
+  "caveat": "No diagnostic injection. Same 56-turn teacher and oracle R/L/ground, not hardware. Predictions are conditioned on H2 four-terminal voltage."
+}

@@ -1,0 +1,16 @@
+{
+  "experiment": "EXP-053",
+  "matlab_exit_code": 0,
+  "python_exit_code": 0,
+  "repeat_exit_code": 0,
+  "all_summary_fields_except_runtime_exact_match": true,
+  "nominal_passport_exact_match": true,
+  "archived_case_count": 168,
+  "archive_read_encoding": "UTF-8",
+  "implementation_sha256": "f05c0cf998107cd11a64cf128d5f31b13879a557d22b60b3b57cfa7a7e7fa015",
+  "native_fixture_directory": "C:/Users/Administrator/appdata/Local/Temp/tp49a4a0c9_4ce2_4020_be78_76ebf956cc64",
+  "native_fixture_temporary": true,
+  "primary_results_archived": ["summary.json", "nominal_passport.json"],
+  "manual_author_decision_trajectory_replayed": false,
+  "loaded_online_operation_validated": false
+}

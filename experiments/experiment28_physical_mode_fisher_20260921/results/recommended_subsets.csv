@@ -1,0 +1,4 @@
+size,indices,modes,sigma_min,condition_number,logdet_fisher
+3,4;5;6,C_TC_reference;L_mode_1;L_mode_2,5.1717515787063135,434.9051358170154,30.467010158617423
+4,0;4;5;6,C_WW_lower;C_TC_reference;L_mode_1;L_mode_2,2.2107242666187457,1017.4139726555757,32.15464399265903
+5,0;3;4;5;6,C_WW_lower;C_IT_adjacent;C_TC_reference;L_mode_1;L_mode_2,1.0237723508099643,2196.9941256946454,32.300030486349904

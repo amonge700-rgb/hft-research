@@ -1,0 +1,76 @@
+{
+  "experiment": "EXP-030",
+  "scope": "simulation-only cost-constrained active observation and gated inversion",
+  "design_graphs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "heldout_graphs": [
+    10,
+    11
+  ],
+  "candidate_channels": 8,
+  "feasible_designs": 37,
+  "best_design": "tap_P2+tap_P4",
+  "best_design_cost": 2.0,
+  "design_worst_lambda_min": 0.004178859844329299,
+  "design_worst_crlb_std": 15.469315506295866,
+  "heldout_worst_lambda_min": 0.005437909807392627,
+  "heldout_worst_crlb_std": 13.56075906601531,
+  "heldout_practical_rank_min": 0,
+  "acceptance": {
+    "fisher_rank3": false,
+    "physics_ww_rmse_le_0p1": false,
+    "gated_identification_pass": false
+  },
+  "methods": {
+    "nominal": {
+      "ww_rmse": 0.08348951981838298,
+      "all_rmse": 0.07972141069205761,
+      "ww_bias": 0.004261281058314892,
+      "ww_abs_q90_case": 0.10622809624455758,
+      "ww_abs_q95_case": 0.11024396236200966,
+      "response_error": 1.0,
+      "internal_voltage_error": 0.002520454790085031,
+      "displacement_current_error": 0.05231808872501273,
+      "boundary_hit": 0.0,
+      "rejected": 0.0
+    },
+    "physics": {
+      "ww_rmse": 0.2131661220202154,
+      "all_rmse": 0.1785929349838596,
+      "ww_bias": 0.003745262286333939,
+      "ww_abs_q90_case": 0.2654543227669349,
+      "ww_abs_q95_case": 0.27386690635768385,
+      "response_error": 0.02912738730224149,
+      "internal_voltage_error": 3.1722065226405554e-05,
+      "displacement_current_error": 0.09205953493597734,
+      "boundary_hit": 1.0,
+      "rejected": 0.0
+    },
+    "fisher_gated": {
+      "ww_rmse": 0.08348951981838298,
+      "all_rmse": 0.12165955152148984,
+      "ww_bias": 0.004261281058314892,
+      "ww_abs_q90_case": 0.10622809624455758,
+      "ww_abs_q95_case": 0.11024396236200966,
+      "response_error": 0.029196680333438044,
+      "internal_voltage_error": 3.0291268491204257e-05,
+      "displacement_current_error": 0.0523834494676811,
+      "boundary_hit": 0.9444444444444444,
+      "rejected": 1.0
+    }
+  },
+  "cases_per_seed_geometry": 12,
+  "seeds": 3,
+  "runtime_seconds": 146.0802412033081,
+  "interpretation_boundary": "No free edge recovery. GNN is deferred until the physics/gating evidence contract is established."
+}

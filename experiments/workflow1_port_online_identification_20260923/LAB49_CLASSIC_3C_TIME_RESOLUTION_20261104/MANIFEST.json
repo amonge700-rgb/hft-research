@@ -1,0 +1,19 @@
+{
+  "experiment": "LAB49_CLASSIC_3C_TIME_RESOLUTION_20261104",
+  "estimator_reads_truth": false,
+  "command": "run_resolution_convergence.py --noise-trials 100 --noise-bandwidth-hz 20000000 --noise-rms-a 0.00025",
+  "outputs": [
+    "ESTIMATES.json",
+    "EVENT_CATALOG.csv",
+    "TRIAL_ESTIMATES.csv",
+    "SPECTRUM.csv"
+  ],
+  "input_hashes": {
+    "background_2ns.json": "e819317bd27a1d80c8f5ddb831de31d90924ffe0e496a0e422851bb9b01d2674",
+    "background_5ns.json": "7e909d8bc6d3d406205b27b952ba99f57dd9d10971d4dd12e77fb5edc412ea13",
+    "ports_2ns.csv": "196b11929966c4b0e3308922bcaee096f9099c7c78ab4b3243cda93d2d9d60a6",
+    "ports_5ns.csv": "8a8ef0cd776c2af014e0bd428227d3422dbb18fd9819c68e7e413a8cba9ab83d",
+    "run_2ns.log": "aeb61b5b1496534d087355e50f6833602c128e58d72d52d007c1a76546829a07",
+    "run_5ns.log": "0d6762e3c6e443c05f3c6803b8926dafaeb31a6b1dcdb77dfee4ecd632fa5bc5"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "graph": 0,
+      "wave_equivalence_error": 3.8104107999892125e-15,
+      "internal_linearity_error": 0.0
+    },
+    {
+      "graph": 10,
+      "wave_equivalence_error": 7.041888865695775e-15,
+      "internal_linearity_error": 0.0
+    },
+    {
+      "graph": 11,
+      "wave_equivalence_error": 4.098465078245098e-15,
+      "internal_linearity_error": 0.0
+    }
+  ],
+  "paired_state_check": true,
+  "disjoint_sample_check": true,
+  "gnn_permutation_error": 2.9802322387695312e-08,
+  "completed_test_observations": 48,
+  "optimized_target_boundary_hits": 0
+}

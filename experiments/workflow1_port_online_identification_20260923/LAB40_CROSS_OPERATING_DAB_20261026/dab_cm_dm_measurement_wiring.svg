@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="title desc">
+  <title id="title">DAB 变压器共差模四电流四电压测量接线示意图</title>
+  <desc id="desc">实际平台的外串联电感位于副边。四只电流探头各钳住一根变压器引线，方向都指向变压器；四个端电压使用额定值合适的隔离差分探头相对于现场确认的同一参考点测量，八个模拟信号同步采集。此图为测量平面图，不是带电操作接线许可。</desc>
+  <defs>
+    <style>
+      text { font-family: "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #17283f; }
+      .title { font-size: 36px; font-weight: 700; }
+      .subtitle { font-size: 19px; fill: #48617b; }
+      .block { fill: #f4f8fc; stroke: #49627b; stroke-width: 3; }
+      .bridge { fill: #edf3fb; stroke: #486582; stroke-width: 3; }
+      .line { fill: none; stroke: #243c55; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+      .probe { fill: #e2f5eb; stroke: #20865e; stroke-width: 4; }
+      .tap { fill: #fff; stroke: #db7048; stroke-width: 5; }
+      .vp { fill: #a3472a; font-size: 22px; font-weight: 700; }
+      .ip { fill: #126245; font-size: 21px; font-weight: 700; }
+      .body { font-size: 22px; }
+      .small { font-size: 18px; }
+      .tiny { font-size: 16px; }
+      .arrow { stroke: #18845a; stroke-width: 4; fill: none; marker-end: url(#arrowhead); }
+      .signal { stroke: #73879a; stroke-width: 2.5; fill: none; stroke-dasharray: 9 7; }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="9" refX="11" refY="4.5" orient="auto"><path d="M0,0 L12,4.5 L0,9 Z" fill="#18845a"/></marker>
+  </defs>
+  <rect width="1600" height="960" fill="#fff"/>
+  <text class="title" x="800" y="60" text-anchor="middle">共模 / 差模任务：DAB 变压器端口接线与测量平面</text>
+  <text class="subtitle" x="800" y="94" text-anchor="middle">按实验室实际平台：外串联电感在副边；正常 PWM，不增加诊断激励</text>
+
+  <!-- Power circuit. The transformer-facing sensors are inside the external inductor. -->
+  <rect class="bridge" x="95" y="295" width="225" height="310" rx="22"/>
+  <text class="body" x="207" y="375" text-anchor="middle" font-weight="700">原边全桥</text>
+  <text class="small" x="207" y="414" text-anchor="middle">正常 PWM</text>
+  <text class="small" x="207" y="475" text-anchor="middle">直流母线 Vdc,p</text>
+  <text class="tiny" x="207" y="519" text-anchor="middle">原有控制与驱动板</text>
+  <rect class="bridge" x="1320" y="295" width="225" height="310" rx="22"/>
+  <text class="body" x="1432" y="375" text-anchor="middle" font-weight="700">副边全桥</text>
+  <text class="small" x="1432" y="414" text-anchor="middle">正常 PWM</text>
+  <text class="small" x="1432" y="475" text-anchor="middle">直流母线 Vdc,s</text>
+  <text class="tiny" x="1432" y="519" text-anchor="middle">原有负载 / 电源</text>
+
+  <rect class="block" x="730" y="258" width="180" height="385" rx="22"/>
+  <text class="body" x="820" y="340" text-anchor="middle" font-weight="700">高频</text>
+  <text class="body" x="820" y="375" text-anchor="middle" font-weight="700">变压器</text>
+  <path d="M775 413 c-25 0 -25 20 0 20 c-25 0 -25 20 0 20 c-25 0 -25 20 0 20 c-25 0 -25 20 0 20" fill="none" stroke="#42637f" stroke-width="5"/>
+  <path d="M865 413 c25 0 25 20 0 20 c25 0 25 20 0 20 c25 0 25 20 0 20 c25 0 25 20 0 20" fill="none" stroke="#42637f" stroke-width="5"/>
+  <path d="M810 405 V510 M828 405 V510" stroke="#42637f" stroke-width="4"/>
+  <text class="small" x="820" y="586" text-anchor="middle">HFT 四端测量面</text>
+
+  <path class="line" d="M320 355 H730 M320 565 H730 M910 355 H1134 M1248 355 H1320 M910 565 H1320"/>
+  <path d="M1134 355 q14 -28 28 0 q14 -28 28 0 q14 -28 28 0 q14 -28 30 0" fill="none" stroke="#243c55" stroke-width="5"/>
+  <text class="body" x="1190" y="292" text-anchor="middle">Lext</text>
+  <text class="tiny" x="1190" y="385" text-anchor="middle">副边外串联电感</text>
+
+  <!-- Four current probes, each around exactly one transformer lead. -->
+  <circle class="probe" cx="515" cy="355" r="37"/><text class="ip" x="515" y="363" text-anchor="middle">Ip+</text>
+  <circle class="probe" cx="515" cy="565" r="37"/><text class="ip" x="515" y="573" text-anchor="middle">Ip−</text>
+  <circle class="probe" cx="1030" cy="355" r="37"/><text class="ip" x="1030" y="363" text-anchor="middle">Is+</text>
+  <circle class="probe" cx="1030" cy="565" r="37"/><text class="ip" x="1030" y="573" text-anchor="middle">Is−</text>
+  <path class="arrow" d="M552 355 H621 M552 565 H621 M995 355 H935 M995 565 H935"/>
+  <text class="small" x="465" y="247" text-anchor="middle" fill="#126245">四探头各套单根线；箭头定义正方向：流入 HFT</text>
+
+  <!-- Voltage taps at transformer terminals; the reference point is not a power wire. -->
+  <circle class="tap" cx="675" cy="355" r="9"/><text class="vp" x="645" y="324" text-anchor="end">Vp+</text>
+  <circle class="tap" cx="675" cy="565" r="9"/><text class="vp" x="645" y="603" text-anchor="end">Vp−</text>
+  <circle class="tap" cx="950" cy="355" r="9"/><text class="vp" x="953" y="324">Vs+</text>
+  <circle class="tap" cx="950" cy="565" r="9"/><text class="vp" x="953" y="603">Vs−</text>
+  <text class="tiny" x="820" y="676" text-anchor="middle">四个电压测点均在变压器端子侧，不能用桥臂输出电压代替</text>
+
+  <!-- Acquisition chain: dashed lines are instrument signals, not power wiring. -->
+  <rect x="75" y="714" width="330" height="104" rx="14" fill="#e9f6ef" stroke="#20865e" stroke-width="3"/>
+  <text class="body" x="240" y="753" text-anchor="middle" font-weight="700">4 × 电流探头</text>
+  <text class="small" x="240" y="790" text-anchor="middle">零点 / 极性 / 幅相 / 时延校准</text>
+  <rect x="428" y="714" width="365" height="104" rx="14" fill="#fff1e9" stroke="#db7048" stroke-width="3"/>
+  <text class="body" x="610" y="753" text-anchor="middle" font-weight="700">4 × 隔离差分电压探头</text>
+  <text class="small" x="610" y="790" text-anchor="middle">四端各对同一已确认 Gref 测量</text>
+  <rect x="816" y="714" width="315" height="104" rx="14" fill="#eef2fb" stroke="#536d9b" stroke-width="3"/>
+  <text class="body" x="974" y="753" text-anchor="middle" font-weight="700">8 路同步模拟采集</text>
+  <text class="small" x="974" y="790" text-anchor="middle">同一时钟；保存原始波形</text>
+  <rect x="1155" y="714" width="370" height="104" rx="14" fill="#f6f8fa" stroke="#73879a" stroke-width="3"/>
+  <text class="body" x="1340" y="753" text-anchor="middle" font-weight="700">数据处理</text>
+  <text class="small" x="1340" y="790" text-anchor="middle">CM/DM、电压谱、六坐标辨识</text>
+  <path class="signal" d="M405 765 H428 M793 765 H816 M1131 765 H1155"/>
+
+  <rect x="75" y="844" width="1450" height="82" rx="14" fill="#fff8e9" stroke="#d9a740" stroke-width="2"/>
+  <text class="small" x="800" y="875" text-anchor="middle" font-weight="700">Gref 是待现场确认的测量参考，不是新加的功率连接；不可把浮动 AC 端子直接接示波器地夹或 PE。</text>
+  <text class="small" x="800" y="903" text-anchor="middle">图为实验测量规划，不代替设备额定值、隔离、保护、爬电距离与实验室上电安全审查。</text>
+</svg>

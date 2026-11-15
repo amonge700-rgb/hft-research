@@ -1,0 +1,3682 @@
+[
+  {
+    "config_id": 1,
+    "seed": 0,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0050143470677757,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.770600270352082,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.188869589494566
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.995041941343028,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.121556852786167,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.79934268956594
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 0,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.993383074279435,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.381839082006561,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.610049744510803
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 0.999884984058291,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.4333854929958907,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 30.097094084079576
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 0,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9906364231338007,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.408383889549044,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.315022178422936
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0008995405113614,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.2199356414548563,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 23.908485532196714
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 0,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0060316155095694,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.221233485111579,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 21.3190122462372
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0042106017957575,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.410616644598024,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.48785018438652
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 0,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.998354198275185,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.0572890326894155,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.39979171942673
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9920024710391246,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.300709074971052,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.511379876969647
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 0,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0057454490408448,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.178166075381523,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.68703920608287
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0033021513908995,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.763510020209638,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.82924524868315
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 0,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0021432832508277,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6924174488422429,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.083652687673567
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0078857295491526,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.156458492737213,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.5699364810907
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 0,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.994633623278053,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.998902188597946,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.1005199799307
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9990554798372298,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.2092596634298793,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.937192540163363
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 1,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0050829494821407,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.744848792546698,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.2259668606685
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9948412859615793,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.171983394266463,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.24111915578487
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 1,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9929927706063328,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.474046875116182,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.376851152954893
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 0.9999159849006444,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.5272274315262258,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.700471200308144
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 1,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9905936198678235,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.398625512619352,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.341232245561393
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0009394832309275,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.2568705241809655,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.14864044457529
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 1,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0060469731165014,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.288626579022717,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.65392267157177
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0038972763978604,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.436714909751067,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.062368631917117
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 1,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9984287174830443,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.12252656856431,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.155768869192645
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9922680785316891,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.250745191588333,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.659408830111474
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 1,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0058858195161586,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.169071571570564,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.6008880123608
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0033025103260687,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.7758378439133455,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.94086568448016
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 1,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0019667892816089,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.7056661981770855,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 23.838119558182385
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0082957245392374,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.178481676259025,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.521208801237606
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 1,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9951322366926898,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.954834138554237,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.236986824080727
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9990899387514707,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.159584637324019,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.326809155066535
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 2,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0049891718899913,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.745562640011949,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.016783703814404
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9945882689200081,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.08871167057594,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.33853564570762
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 2,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9931988662729665,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.374351346328264,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.132611174238095
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.000302198093401,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.468011602055444,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 28.99679565229116
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 2,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9908412244171407,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.370065022028497,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.49995928044417
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0011391101616383,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.2768494373849117,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.314690517149767
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 2,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0063382391571094,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.22167317343627,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.89155982110002
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.004245631646105,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.4072794587591675,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 25.893490697449035
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 2,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9985614842860305,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.124605040919699,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.119060376281276
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9918635312969672,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.2956403309692486,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.769589171982783
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 2,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0060184611932894,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.146883054316773,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.84942713254403
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0035807974470539,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.7396342612155475,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.897327651819445
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 2,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0019030976846848,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.692053677511008,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 23.43998090757813
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0080161752087062,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.184643450191071,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.818312973624213
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 2,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9947760866219791,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.956136444257516,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.143993627077624
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9990360180947638,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.2018380051172044,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 27.041685099273277
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 3,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0044193924714369,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.75325227711463,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 28.700270780246832
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9951221625507792,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.109599634430762,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.459234731994993
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 3,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9926603238842513,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.397327471580694,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.276887119727748
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.0005050129311515,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.462723204758849,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.600984375118394
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 3,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9906944732559368,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.41230322569458,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.33869174958148
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0011822208500945,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.188713125230514,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.109764196994245
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 3,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0061246584993193,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.202040812744797,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 21.361359543251517
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0040319622684968,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.395806993486944,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.48009504698164
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 3,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9982818522889695,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.076147256729648,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 21.754544350607848
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9917267727367616,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.3029465601494437,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.71865372044601
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 3,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0060952142395798,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.166497942371744,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.82136711402632
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.003414200136657,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.78900433717624,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 22.179292877094966
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 3,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0015390376110611,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6716259400712111,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.183416830462217
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0080985035343695,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.160957298012502,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 23.082957875451118
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 3,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9948403308517566,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.9577213394842286,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.18233394310651
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.999436446026271,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1782732583992752,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 27.17960013504539
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 4,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0045986267624814,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.776354547707942,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.19359360810274
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9947632853467501,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.0922456630648325,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.23915001611885
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 4,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9930713295092052,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.397693370132567,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.161902985935585
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 0.9997523452358561,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.5003128847075033,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.508791956087435
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 4,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9906621421684566,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.423931326779986,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.4174721549905
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0008919230583118,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.2761841388860202,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 23.895906398095192
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 4,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.006013010885548,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.159968422668001,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.823554324144194
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0042595792661544,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.433352922054665,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.054041737042514
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 4,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9985028730795042,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.086921780348025,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 21.762706822589536
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9922166154179979,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.3089901204291072,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.780985034648243
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 4,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0059397385089246,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.1725501559447435,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.45843927737845
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0034235709580226,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.775860195690718,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.84666024498536
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 4,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0017381217292447,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6800145009143795,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.031689427893177
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0083265003790434,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.145499443831423,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.572700020746282
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 4,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9952862054306307,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.928912953971839,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 27.90634146754744
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9989168333280218,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.2001630514577246,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 27.328810487347692
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 5,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0048499867310294,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.758681911767894,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.136205696961323
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9946559653750714,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.122403697981649,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.549103297294646
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 5,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9934127957875638,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.434787069702263,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.49050691538214
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.0000202872892157,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.529906932899811,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 28.628575178550904
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 5,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.990339572138086,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.383503815571544,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.39282549298514
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.000953786835933,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.2847893215690993,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.633205882037974
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 5,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0060503168690333,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.297908998113858,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.88499689531633
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0038755401857022,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.428025288090235,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.20344284428112
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 5,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9988724257877323,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.117910186829823,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.560715690977037
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9922278317791272,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.2773752001030285,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.66416850483605
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 5,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.005897118810998,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.2001592899805456,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.61218780387519
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0035371629399967,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.784140766104643,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.52754455952017
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 5,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0019095792290116,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.7243254578641037,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 23.805884641460082
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0081780040908506,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.113081435263679,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.49616482021539
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 5,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9950252400949446,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.939033712471935,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.619816665184924
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9993788349194281,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.2100404419463495,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.81262213463024
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 6,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.005062756548108,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.805691310226636,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.62361468844405
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9949338431832353,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.07015974107862,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.38814361114366
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 6,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9932780707371122,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.430445850104529,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.232052834425152
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 0.9999058111256592,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.5148104322056875,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.323110938258925
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 6,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9906465311203704,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.410447024837193,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.39107794245199
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0011905042266698,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.3303310109582505,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 23.83149727467583
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 6,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0055866585017865,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.232505406593269,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.767956605066118
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0038171232234603,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.432766183056667,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 25.96814657061299
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 6,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9982732362232815,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.032448142747145,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.00109947464334
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9922417627929772,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.271941042922082,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.695002507573925
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 6,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.00532484922298,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.190643388298304,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 23.02525044881313
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.003388210826532,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.777755806223755,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.735258068818613
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 6,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.002390105481151,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6452957259036783,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.191354689761614
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0081596802799948,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.155054831350334,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.99533389775991
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 6,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9949040645576739,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.9392700077103004,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 27.8180558091526
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9988987508553834,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1271623643433997,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 27.722666766865007
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 7,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0046703112472224,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.823845384082257,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.831819722734398
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9947249965793292,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.120054293491164,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.485365180284777
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 7,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9932195888886957,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.378298335830108,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.178057777578676
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.0000571870212782,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.464639109956426,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.888819807808233
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 7,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9905235021783514,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.436209042311193,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.401085988906434
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0009967410276082,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.368613621473508,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 23.883166394241268
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 7,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0059719186156078,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.218777565003707,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 21.001571080154076
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0042678584251634,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.4211242166736655,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.82460107575351
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 7,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9983005595133708,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.083005371618546,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.09776817008002
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9918959589952712,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.291038965905703,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.800869584992382
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 7,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0054024853749852,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.169907107176041,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.50756343251378
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0038011771156987,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.746919219771845,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.916880754134645
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 7,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0023213124693793,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6869090100575405,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 23.971525874817896
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0083176471625204,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.1325601063131225,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.706259944119218
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 7,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9946593040667053,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.893579445686856,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.310138455549357
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9991643973307996,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1151547845721137,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.67132171271779
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 8,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0047815351892564,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.784407441399397,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.40539942225498
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9948072328153285,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.155696192490914,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.28957220332033
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 8,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9931247465654381,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.466016184654948,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.30810947838327
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.0000303968465465,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.439610801710268,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.523653144061047
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 8,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9909155299890094,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.406090613536859,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.206517522648564
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0010205948952837,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.2705550269443275,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.63806012456785
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 8,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0060333647478392,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.226781028977818,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 21.016296400695133
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0039556999142407,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.447418674155809,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.331099965185636
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 8,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9983638113101022,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.13278651911749,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.299089638595863
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9920052438594438,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.3174665128116434,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.745778001554505
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 8,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0058242466162697,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.167164071927181,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.65328049422744
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0030429049043428,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.723511230691256,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 22.09640070029144
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 8,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0019241540776094,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6706994627097225,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 23.903779309831975
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0083267003194256,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.1070442554609174,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.945812287737645
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 8,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9951291023561283,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.951246735097981,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.336139761351642
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9992408501632695,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.2057008672764853,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.702266917989196
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 9,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0045319210583048,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.829649161714748,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.000855218309216
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9946900089246847,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.087402399355433,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.786470548750632
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 9,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9928846429809532,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.420875285908557,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.036429657526522
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.0000635504030437,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.4763701087545824,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 30.025533037201132
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 9,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9905928371317694,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.403795017594541,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.406290781338893
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0011780719856795,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.2840782585434063,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.210268164967157
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 9,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0061119736530941,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.22007168761073,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.807458154349217
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0039101937929196,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.349657999382251,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.17756697518877
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 9,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9983531821031686,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.059626610718002,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 21.97046702128554
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9918522009068365,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.2829791493393268,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.7125089570496
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 9,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0059325876554346,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.150409927486167,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.49958857816906
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.003610699420053,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.795429959968546,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 22.128963206831724
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 9,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0017822357945154,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6845807454531381,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 23.846475271196102
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0081962414274424,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.210105150551921,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.63863313587807
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 9,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9947417627687245,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.925648004312818,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 27.79417767353961
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9993141937426598,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1984485006942223,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 27.22463505367613
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 10,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0049778408039072,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.793433149733939,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 28.910023964565138
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9947605788091258,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.130897516876821,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.741765101885946
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 10,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9929797881661685,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.472257311045422,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.029198547045903
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.0001798266287032,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.426286929251513,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.807437670691304
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 10,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9908444042737394,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.432430299306475,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.07042198151887
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0013341832046347,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.2967853078714042,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 23.983441758379357
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 10,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0060312540704806,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.193731757453586,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 21.054599207619297
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.004049358254316,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.43412581234748,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.440605919647272
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 10,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9982762666847667,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.106617410007595,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.065458954706965
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9921706939771902,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.278050676160222,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.71153150337175
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 10,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0058951837353798,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.223787630881746,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.907253561874818
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0032883638673957,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.754606785594795,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 22.09852224962121
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 10,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0020082729182949,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6891966939061483,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.282718182017668
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0078680641380175,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.135390558057853,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 23.028088739256077
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 10,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.994787326970712,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.953521460141039,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.19000877905394
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9994856928151058,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1480793419803046,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.885540017012115
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 11,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.00480603813378,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.786642478139427,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.41901309219346
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9948147195957258,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.067339699768191,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.4028162445278
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 11,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9933300068123314,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.446253663614285,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.370942650623629
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.0003109843760762,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.4769028668971917,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.58501621453493
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 11,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9910212384208982,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.363676863147273,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.35377449372446
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.001241115114694,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.3166664972161604,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.115099822558477
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 11,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0063905155899,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.251907561209609,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 21.244618398382055
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0039786161758972,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.4409408051572825,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.512295121232505
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 11,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9982271213296448,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.044104536559903,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.42380632309244
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9922072759165803,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.2682607911632684,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.802347806266079
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 11,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0059144051380418,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.189628065110066,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.993660615935916
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.002814827518252,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.8299004064189,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.94274776759983
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 11,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.002144483919124,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6698876392426522,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 23.5782486114819
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0080995180964647,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.189367165278711,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.482598872157066
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 11,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9946743984430643,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.9584352310270665,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.10230069586135
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9992810601350801,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1560651250637313,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.943340466463006
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 12,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.004806946167548,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.807583278519431,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.511602962697086
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9948762264001807,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.0944859048564455,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.10613508016642
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 12,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.992888441203803,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.4664879214336235,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.41420941303189
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.0002332786854917,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.4718533462624137,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.353532247350216
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 12,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.990799151429339,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.411554169218516,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.403618420198097
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0009969695996321,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.309387577392039,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.018388988335772
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 12,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0060119456110403,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.210471428396517,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.964379887650807
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0040300383836795,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.373686804893754,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.406318763357365
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 12,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9982137063728644,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.0542786135584254,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.35502995182745
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9923498740219565,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.2880888013221803,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.773237435971398
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 12,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0058760208719464,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.154908331298504,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.618358258602246
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0031744322277365,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.722994265547295,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 22.310202835871745
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 12,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.001755385008753,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.63243651078235,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 23.861328166715115
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0080027716102409,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.131373540201204,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 23.208373152306226
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 12,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9947219443436799,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.937687190831358,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.440121877764586
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9991469126534976,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.2690273337956104,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.982772799329265
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 13,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0047588705674837,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.775498319296789,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.412716944191523
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9946534730068245,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.110356826661713,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.691104247718435
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 13,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9933343188733671,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.4177306326666335,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.272821713084639
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 0.9999415712618437,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.4329224273002157,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.762010362204062
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 13,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9904518216972925,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.369498518796228,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.435750979001554
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0011226253163117,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.343626356013302,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 23.85736903439991
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 13,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.006211455456533,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.197138431826257,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.99698070799936
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0042461706381771,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.4144878176382205,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 25.788925440213387
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 13,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9985521790639755,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.093233488910525,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.28350705384331
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9920631396531872,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.2281744171899023,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.671594852067505
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 13,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0060153791130346,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.216840898248961,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.688194857416246
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0032983214605238,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.746692031316096,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.824517899899643
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 13,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.001907454545919,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6852986903766208,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.186029444942957
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0079496101674055,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.128193545858028,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.557054687524165
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 13,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9948196031079607,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.909281620924584,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.877453251755707
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9992903929709791,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1331231530171983,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 27.25903317126488
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 14,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0044120082897936,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.775732642956062,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.38053642023357
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.994595313286958,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.110271241482159,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.5340639611141
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 14,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9933145947861184,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.478533358888128,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.269908696710567
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.000136218465754,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.4988525123281957,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.289386760053112
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 14,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9908447669663709,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.397116148906424,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.17353307199676
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0012499719848964,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.308888902819302,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.19619474146655
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 14,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0059889993905364,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.211315387362282,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.77669853996754
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0042473716348115,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.4593753324154815,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 25.838576548822182
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 14,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.998554519651001,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.067674853127186,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.484075911005352
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9919814909553615,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.2507982035710588,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.561115907228077
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 14,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0059451139830022,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.113049630555034,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.757806844930816
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0037279365450371,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.71142020769776,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.79203640922261
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 14,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0017508364419503,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.649675028433786,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.195621782713292
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.007699366942504,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.1432829157004525,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.708371513048327
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 14,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9947809512371166,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.949239929347255,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.377145986725886
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9989164679715278,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1612810130785107,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 27.06483632690828
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 15,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.004554521505105,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.815118005353424,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.687369804462417
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9945941858783678,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.054193559184584,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.854600149065245
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 15,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9931238833077665,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.5031928415557205,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.114587599226205
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.000039402955613,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.468090124778022,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.431521583963796
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 15,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9903934609291379,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.414154275132245,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.371359206394857
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.001005316094572,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.3148109761424465,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.162804838657276
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 15,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0061977105358253,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.228825801879108,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.891266956404678
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.00410779605631,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.440751272335261,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 25.709333660135822
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 15,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9984167072286875,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.069826803482595,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.53123671671487
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9922274478219145,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.2564100174200505,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.731782643763704
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 15,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0059894620308725,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.1690546509941395,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 23.034339699465495
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0030963803519481,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.720615273267861,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 22.142871482276277
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 15,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.002052047607749,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6705799576743822,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.202261363899
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0081292269485502,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.084066611861751,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 23.04786529570206
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 15,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9948380354564724,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.912256517070359,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.633070334325318
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9991342777195037,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1817494107502675,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 27.48874289443739
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 16,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.004839170896411,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.774411716141429,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.47439112977622
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9948590601415385,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.09946308817771,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 20.848849700275935
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 16,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9934907720712288,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.408789368949908,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.211611484410621
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.00026746659678,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.4986532781094892,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.469261697742176
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 16,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9908508787257853,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.389500652389778,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.568639687201358
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.001024899362308,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.310522237591444,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.204308725188298
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 16,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0061370647137633,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.21039682603051,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.89596386265812
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0038348784223612,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.429553062703599,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 25.67918106640416
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 16,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9984447983788762,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.081141490289541,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.44342807672797
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9923331189942944,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.2899303732072456,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.612424965016372
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 16,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0057980666845021,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.209598777208503,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.686812903031797
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0037360924874426,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.783602663114593,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 22.171956641307048
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 16,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0019104290678928,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6810768159323527,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.03285017503328
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0082173005491362,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.153296824437922,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.953874484188393
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 16,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9947665170286949,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.92272067631435,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.266238631515456
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9990492179802749,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1270405021711931,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.73039962987723
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 17,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0046184072104447,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.803105941986728,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.574703114205782
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9952586318368164,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.133850371353889,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.732118209526124
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 17,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9929484926148177,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.47055286629411,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.459373658185816
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.0001384301804017,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.4929270193138215,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.814193188959628
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 17,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9904127810796801,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.397433408542277,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.187917802592583
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0009372275977875,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.3240894344347804,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.220343070137467
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 17,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0061727907645095,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.213326376850065,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.87694753491899
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.003688509098469,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.393537440929948,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 25.965732526023643
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 17,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9983290520900634,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.127004190637311,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.288310805983414
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.9925386318852555,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.274313782527463,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.697292069681424
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 17,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0060801305075653,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.163564357968962,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 23.08930035548497
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0034186603621689,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.764467123487637,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 22.118685667267627
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 17,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0021667863800812,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6706487065465426,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.239537285711858
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.007956204595457,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.167871105913365,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.68947781622462
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 17,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9947980899931306,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.947613080427602,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.475576911852674
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9991722113605607,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.188561354931873,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.516714134215757
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 18,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0051155857076057,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.838901298263516,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 29.132945472542634
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9946172091817477,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.055166493310575,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.27952486610249
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 18,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9931610837174852,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.449946466353093,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.516159463463179
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 0.9999709407651257,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.473245567745933,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 29.49750836922118
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 18,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9905097006679767,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.400114493576292,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.351915146763062
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0009977473643379,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.2878138384440203,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 24.10040584444544
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 18,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0061288082955828,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.156110663852668,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.71599911253073
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.0044667185556033,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.424043591487411,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.36060736182309
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 18,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9982730807555413,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.056793189815076,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 22.2215673785735
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.992386497550428,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.2768292481293284,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.778590089906952
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 18,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.005875880429829,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.188972644151316,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 23.13417450689845
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0033507809968585,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.740947588055901,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 22.203669266961633
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 18,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.001966390507912,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6229574740124417,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 23.95999576429076
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.008368267459458,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.142928716323002,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.61998726895113
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 18,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9946973754660045,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 5.951263940676794,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.343209774691417
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9991770040277169,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1232905053813578,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 26.71772562171541
+      }
+    ]
+  },
+  {
+    "config_id": 1,
+    "seed": 19,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0047754905874111,
+        "gain_est": 1.0049314097562572,
+        "delay_true_ns": 7.790957509040951,
+        "delay_est_ns": 7.764625693110767,
+        "bandwidth_true_MHz": 29.197716069745578,
+        "bandwidth_est_MHz": 28.755362780405378
+      },
+      {
+        "gain_true": 0.9947938612667789,
+        "gain_est": 0.9947232902579026,
+        "delay_true_ns": -5.104731799642907,
+        "delay_est_ns": -5.046410608355609,
+        "bandwidth_true_MHz": 21.438004020152768,
+        "bandwidth_est_MHz": 21.255557824737807
+      }
+    ]
+  },
+  {
+    "config_id": 2,
+    "seed": 19,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9931597844629001,
+        "gain_est": 0.9929864813027494,
+        "delay_true_ns": -7.449253321554599,
+        "delay_est_ns": -7.436429454722773,
+        "bandwidth_true_MHz": 13.231002427131006,
+        "bandwidth_est_MHz": 13.416171554322062
+      },
+      {
+        "gain_true": 1.0000131953795652,
+        "gain_est": 1.0000595717476273,
+        "delay_true_ns": -2.48024385847325,
+        "delay_est_ns": -2.519501974256915,
+        "bandwidth_true_MHz": 29.44623013244176,
+        "bandwidth_est_MHz": 30.100667519648805
+      }
+    ]
+  },
+  {
+    "config_id": 3,
+    "seed": 19,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9905844685679003,
+        "gain_est": 0.9906254680965079,
+        "delay_true_ns": 4.408699034249053,
+        "delay_est_ns": 4.4049753655719615,
+        "bandwidth_true_MHz": 17.344110158661746,
+        "bandwidth_est_MHz": 17.45326682382617
+      },
+      {
+        "gain_true": 1.001056941274807,
+        "gain_est": 1.0011584143136203,
+        "delay_true_ns": -2.2860432465766056,
+        "delay_est_ns": -2.284294308793229,
+        "bandwidth_true_MHz": 24.07328762897098,
+        "bandwidth_est_MHz": 23.951431260986602
+      }
+    ]
+  },
+  {
+    "config_id": 4,
+    "seed": 19,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.006082903431529,
+        "gain_est": 1.0061685489607062,
+        "delay_true_ns": 7.221707498693772,
+        "delay_est_ns": 7.21504749119301,
+        "bandwidth_true_MHz": 20.96016122347128,
+        "bandwidth_est_MHz": 20.76374993749412
+      },
+      {
+        "gain_true": 1.004045397535355,
+        "gain_est": 1.004078654708046,
+        "delay_true_ns": 5.427155200333279,
+        "delay_est_ns": 5.446328331900775,
+        "bandwidth_true_MHz": 26.168952259949773,
+        "bandwidth_est_MHz": 26.039750289548454
+      }
+    ]
+  },
+  {
+    "config_id": 5,
+    "seed": 19,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9983698719691778,
+        "gain_est": 0.9983108904391619,
+        "delay_true_ns": -5.0880387296810365,
+        "delay_est_ns": -5.140533460566051,
+        "bandwidth_true_MHz": 22.298788002270147,
+        "bandwidth_est_MHz": 21.61524420663659
+      },
+      {
+        "gain_true": 0.9920782697153404,
+        "gain_est": 0.992227052684799,
+        "delay_true_ns": -3.2857863787873374,
+        "delay_est_ns": -3.3468934684678544,
+        "bandwidth_true_MHz": 10.676728332995362,
+        "bandwidth_est_MHz": 10.776661203001408
+      }
+    ]
+  },
+  {
+    "config_id": 6,
+    "seed": 19,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0058424013491536,
+        "gain_est": 1.0060168741827151,
+        "delay_true_ns": -6.177786791577461,
+        "delay_est_ns": -6.215470151892433,
+        "bandwidth_true_MHz": 22.79850562133715,
+        "bandwidth_est_MHz": 22.81054521117532
+      },
+      {
+        "gain_true": 1.0034460596335393,
+        "gain_est": 1.0038273028025062,
+        "delay_true_ns": -5.7569435705276835,
+        "delay_est_ns": -5.8008823080945415,
+        "bandwidth_true_MHz": 21.968025747598638,
+        "bandwidth_est_MHz": 21.85645892144925
+      }
+    ]
+  },
+  {
+    "config_id": 7,
+    "seed": 19,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 1.0019314562220516,
+        "gain_est": 1.0024626695144896,
+        "delay_true_ns": -0.6929726138792291,
+        "delay_est_ns": -0.6838729612652488,
+        "bandwidth_true_MHz": 24.019796514419614,
+        "bandwidth_est_MHz": 24.13273355642795
+      },
+      {
+        "gain_true": 1.0080662079280693,
+        "gain_est": 1.0077801404932085,
+        "delay_true_ns": 4.160019439546097,
+        "delay_est_ns": 4.166641305654016,
+        "bandwidth_true_MHz": 22.761250198055542,
+        "bandwidth_est_MHz": 22.927521679878268
+      }
+    ]
+  },
+  {
+    "config_id": 8,
+    "seed": 19,
+    "scenario": "calibrated_chain",
+    "channels": [
+      {
+        "gain_true": 0.9947798117008659,
+        "gain_est": 0.9947535905406107,
+        "delay_true_ns": 5.9396958607690395,
+        "delay_est_ns": 6.0123620304764,
+        "bandwidth_true_MHz": 28.369059932787312,
+        "bandwidth_est_MHz": 28.22786835514655
+      },
+      {
+        "gain_true": 0.9992261578591418,
+        "gain_est": 0.9992357541210979,
+        "delay_true_ns": -1.1705629409355272,
+        "delay_est_ns": -1.1792429182836304,
+        "bandwidth_true_MHz": 27.00563941502749,
+        "bandwidth_est_MHz": 27.006268200082356
+      }
+    ]
+  }
+]

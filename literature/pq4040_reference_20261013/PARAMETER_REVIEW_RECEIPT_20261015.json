@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-15",
+  "benchmark_id": "HFT-PQ4040-N87-P8S8-v0",
+  "scope": "parameter provenance, nominal packing and analytical sanity only",
+  "checks": {
+    "passport_json_parsed": true,
+    "vendor_local_file_sha256_matches": true,
+    "bobbin_to_primary_radial_clearance_matches": true,
+    "interwinding_radial_clearance_matches": true,
+    "positive_interturn_nominal_clearance": true,
+    "nominal_cross_section_axial_fit": true,
+    "AL_turns_inductance_arithmetic_matches": true,
+    "volt_second_flux_arithmetic_matches": true,
+    "teacher_and_training_flags_remain_false": true
+  },
+  "nominal_interturn_clearance_mm": 0.06,
+  "nominal_coating_outer_radius_mm": 10.38,
+  "nominal_cross_section_axial_envelope_height_mm": 4.74,
+  "nominal_small_signal_L_uH": 275.2,
+  "ideal_square_wave_average_B_using_min_area_mT": 43.10344827586207,
+  "initial_small_signal_probe_current_mA": 0.5,
+  "complete_three_dimensional_collision_check_done": false,
+  "new_COMSOL_solve_done": false,
+  "new_power_circuit_solve_done": false,
+  "gnn_training_done": false,
+  "models_or_measurements_certified": false
+}

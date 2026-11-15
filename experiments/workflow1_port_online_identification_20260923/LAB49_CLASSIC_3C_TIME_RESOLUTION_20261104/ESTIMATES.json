@@ -1,0 +1,1752 @@
+{
+  "configuration": {
+    "noise_trials": 100,
+    "noise_bandwidth_hz": 20000000.0,
+    "noise_rms_a": 0.00025
+  },
+  "clean_estimates": {
+    "5ns": {
+      "S2_physical": {
+        "caps_pF": [
+          5.309999961621455,
+          215.5906997536896,
+          28.359999988316687
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.11946740522232852,
+            0.04647096241205082,
+            9.508825300250027e-06
+          ],
+          "column_norm_A_per_pF": [
+            0.10537158086566234,
+            1.1069088831193163e-05,
+            0.07299891212766463
+          ],
+          "normalized_singular": [
+            1.3425473970358701,
+            0.9899055452332297,
+            0.46653349100435565
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.877708509512634,
+          "parameter_correlation": [
+            [
+              1.0,
+              -0.36508371455372285,
+              -0.7404371819114818
+            ],
+            [
+              -0.3650837145513681,
+              1.0,
+              0.5115001049762444
+            ],
+            [
+              -0.7404371819108203,
+              0.5115001049777316,
+              1.0
+            ]
+          ],
+          "estimate_pF": [
+            5.309999961621455,
+            215.5906997536896,
+            28.359999988316687
+          ],
+          "nuisance_A": [
+            -3.6991886959857716
+          ],
+          "row_count": 50,
+          "fit_abs_error_A": 8.455066217455658e-09,
+          "fit_relative_error": 3.309324053787232e-10,
+          "method": "S2_physical",
+          "time_sample_count": 25
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05524028354618,
+          "state_from_pre_A": -3.7230298568183176,
+          "cap_increment_relative_error": 4.185775348885798e-06,
+          "absolute_error_A": 1.0852723732721106e-05
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.8446704479210965,
+          "total_current_relative_error": 4.2243926309338463e-07,
+          "cap_increment_relative_error": 3.0442505520529917e-06,
+          "absolute_error_A": 9.279740415369676e-05
+        }
+      },
+      "S2_fixed26": {
+        "caps_pF": [
+          5.309999961827128,
+          215.59069557340035,
+          28.3599999882518
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.11960708269789061,
+            0.04649400232302673,
+            9.532879250753402e-06
+          ],
+          "column_norm_A_per_pF": [
+            0.10545586624847586,
+            1.1095810538186924e-05,
+            0.07312049456244127
+          ],
+          "normalized_singular": [
+            1.3430527539750314,
+            0.9893237544742585,
+            0.46631299453590247
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.880152965309713,
+          "parameter_correlation": [
+            [
+              1.0000000000000002,
+              -0.36428364948423686,
+              -0.7406994907751597
+            ],
+            [
+              -0.3642836494826838,
+              1.0,
+              0.5112862103346155
+            ],
+            [
+              -0.7406994907741367,
+              0.511286210333986,
+              0.9999999999999999
+            ]
+          ],
+          "estimate_pF": [
+            5.309999961827128,
+            215.59069557340035,
+            28.3599999882518
+          ],
+          "nuisance_A": [
+            -3.699188695998965
+          ],
+          "row_count": 52,
+          "fit_abs_error_A": 8.481831590796043e-09,
+          "fit_relative_error": 3.2523481919522946e-10,
+          "method": "S2_fixed26",
+          "time_sample_count": 26
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05524028354618,
+          "state_from_pre_A": -3.723029861360292,
+          "cap_increment_relative_error": 4.161009898540338e-06,
+          "absolute_error_A": 1.078851282501265e-05
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.844670447918805,
+          "total_current_relative_error": 4.199383878279069e-07,
+          "cap_increment_relative_error": 3.0262283378018917e-06,
+          "absolute_error_A": 9.224803587043371e-05
+        },
+        "fisher": {
+          "normalized_fisher_eigenvalues": [
+            0.014017027300990064,
+            1.058455030067755,
+            1.9275279426312544
+          ],
+          "normalized_fisher_condition": 137.513318711672,
+          "crlb_std_pF": [
+            3.8127370131637758e-06,
+            0.020810019955311364,
+            7.526527532794619e-06
+          ],
+          "crlb_parameter_correlation": [
+            [
+              1.0000000000000002,
+              -0.9501839537393492,
+              -0.973897047859957
+            ],
+            [
+              -0.9501840324332359,
+              1.0000000000000002,
+              0.9724753263737678
+            ],
+            [
+              -0.9738970367084361,
+              0.9724752344353866,
+              1.0
+            ]
+          ],
+          "noise_covariance_model": "sigma^2*sinc(2*B*Delta_t), independent current channels"
+        }
+      },
+      "S4_pre_edge": {
+        "caps_pF": [
+          5.309999991189612,
+          215.58999382277023,
+          28.35999991652955
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.13263011742264103,
+            0.09714098796289321,
+            0.054176627715553614
+          ],
+          "column_norm_A_per_pF": [
+            0.10686854030416153,
+            0.09194727791933262,
+            0.10043425589440594
+          ],
+          "normalized_singular": [
+            1.310219214523626,
+            0.9942614740803168,
+            0.542927003429307
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.4132511484008843,
+          "parameter_correlation": [
+            [
+              0.9999999999999998,
+              0.319834591331776,
+              -0.6002382652344685
+            ],
+            [
+              0.31983459133177644,
+              1.0,
+              -0.5457470627265583
+            ],
+            [
+              -0.600238265234469,
+              -0.5457470627265582,
+              1.0
+            ]
+          ],
+          "estimate_pF": [
+            5.309999991189612,
+            215.58999382277023,
+            28.35999991652955
+          ],
+          "nuisance_A": [
+            -3.699188695502677
+          ],
+          "row_count": 160,
+          "fit_abs_error_A": 1.1277476859341862e-07,
+          "fit_relative_error": 2.12126997876764e-09,
+          "method": "S4_pre_edge",
+          "time_sample_count": 80
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05524028354618,
+          "state_from_pre_A": -3.723030623893203,
+          "cap_increment_relative_error": 5.1591653761657715e-09,
+          "absolute_error_A": 1.3376501254771034e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.8446704475339315,
+          "total_current_relative_error": 5.293097181938254e-09,
+          "cap_increment_relative_error": 3.8143978143017126e-08,
+          "absolute_error_A": 1.1627368034408672e-06
+        }
+      },
+      "S4_edge_post": {
+        "caps_pF": [
+          5.309999962060782,
+          215.5906908058157,
+          28.359999986943148
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.12212457098575008,
+            0.04689004935012324,
+            9.877334527050912e-06
+          ],
+          "column_norm_A_per_pF": [
+            0.10697511471486901,
+            1.1207394774744146e-05,
+            0.0752955003317407
+          ],
+          "normalized_singular": [
+            1.3337605855555756,
+            1.0002532914858566,
+            0.4696552494012567
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.839871559523565,
+          "parameter_correlation": [
+            [
+              1.0,
+              -0.35323024105973855,
+              -0.7467463946534721
+            ],
+            [
+              -0.3532302410583398,
+              1.0,
+              0.4725139899505989
+            ],
+            [
+              -0.746746394652877,
+              0.47251398995078453,
+              1.0000000000000002
+            ]
+          ],
+          "estimate_pF": [
+            5.309999962060782,
+            215.5906908058157,
+            28.359999986943148
+          ],
+          "nuisance_A": [
+            -3.6991886959668627
+          ],
+          "row_count": 190,
+          "fit_abs_error_A": 8.476699100218062e-09,
+          "fit_relative_error": 1.6730136523955509e-10,
+          "method": "S4_edge_post",
+          "time_sample_count": 95
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05524028354618,
+          "state_from_pre_A": -3.723029866541712,
+          "cap_increment_relative_error": 4.132752700106876e-06,
+          "absolute_error_A": 1.0715248646529378e-05
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.844670447916188,
+          "total_current_relative_error": 4.1708579308824656e-07,
+          "cap_increment_relative_error": 3.0056715054482792e-06,
+          "absolute_error_A": 9.162140522771229e-05
+        }
+      },
+      "S4_physical": {
+        "caps_pF": [
+          5.309999993956073,
+          215.5899938190122,
+          28.359999917315843
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.1327030973586751,
+            0.09761351644231858,
+            0.0541833856264566
+          ],
+          "column_norm_A_per_pF": [
+            0.10718335280847943,
+            0.09217339862778494,
+            0.10044970574821291
+          ],
+          "normalized_singular": [
+            1.3084833314446158,
+            0.9969612520647473,
+            0.5421619990492638
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.4134545278702206,
+          "parameter_correlation": [
+            [
+              0.9999999999999998,
+              0.3246001271073201,
+              -0.6018592813177779
+            ],
+            [
+              0.3246001271073205,
+              1.0,
+              -0.5461432166481605
+            ],
+            [
+              -0.601859281317778,
+              -0.5461432166481603,
+              0.9999999999999999
+            ]
+          ],
+          "estimate_pF": [
+            5.309999993956073,
+            215.5899938190122,
+            28.359999917315843
+          ],
+          "nuisance_A": [
+            -3.6991886957440703
+          ],
+          "row_count": 300,
+          "fit_abs_error_A": 1.1285953427697522e-07,
+          "fit_relative_error": 1.639127029222945e-09,
+          "method": "S4_physical",
+          "time_sample_count": 150
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05524028354618,
+          "state_from_pre_A": -3.7230306238964337,
+          "cap_increment_relative_error": 5.1530074203330364e-09,
+          "absolute_error_A": 1.3360535125029498e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.844670447533932,
+          "total_current_relative_error": 5.293085275109221e-09,
+          "cap_increment_relative_error": 3.814389233808841e-08,
+          "absolute_error_A": 1.1627341878629073e-06
+        }
+      },
+      "S4_fixed153": {
+        "caps_pF": [
+          5.309999994017401,
+          215.58999381892886,
+          28.35999991733331
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.13270474573342358,
+            0.09762406613160096,
+            0.05418353413305149
+          ],
+          "column_norm_A_per_pF": [
+            0.1071903950754684,
+            0.0921784684720106,
+            0.10045004904482091
+          ],
+          "normalized_singular": [
+            1.3084446417885847,
+            0.9970213422946276,
+            0.5421448721363702
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.413459407321408,
+          "parameter_correlation": [
+            [
+              0.9999999999999998,
+              0.3247062016947011,
+              -0.6018952177405067
+            ],
+            [
+              0.3247062016947011,
+              1.0000000000000002,
+              -0.5461521280014635
+            ],
+            [
+              -0.6018952177405064,
+              -0.5461521280014636,
+              1.0
+            ]
+          ],
+          "estimate_pF": [
+            5.309999994017401,
+            215.58999381892886,
+            28.35999991733331
+          ],
+          "nuisance_A": [
+            -3.6991886957493505
+          ],
+          "row_count": 306,
+          "fit_abs_error_A": 1.128613977987673e-07,
+          "fit_relative_error": 1.625146187602962e-09,
+          "method": "S4_fixed153",
+          "time_sample_count": 153
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05524028354618,
+          "state_from_pre_A": -3.7230306238965043,
+          "cap_increment_relative_error": 5.152911950890552e-09,
+          "absolute_error_A": 1.3360287595241176e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.844670447533932,
+          "total_current_relative_error": 5.2930850312944044e-09,
+          "cap_increment_relative_error": 3.8143890581070404e-08,
+          "absolute_error_A": 1.1627341343040076e-06
+        },
+        "fisher": {
+          "normalized_fisher_eigenvalues": [
+            0.02522235899691418,
+            1.0007749828120605,
+            1.9740026581910255
+          ],
+          "normalized_fisher_condition": 78.26399816260383,
+          "crlb_std_pF": [
+            4.9802571245085e-06,
+            2.193281301874389e-06,
+            3.010813393345377e-06
+          ],
+          "crlb_parameter_correlation": [
+            [
+              0.9999999999999999,
+              0.9051056162215616,
+              -0.9496827311690548
+            ],
+            [
+              0.905105486122747,
+              1.0,
+              -0.9529834944939397
+            ],
+            [
+              -0.9496826418565253,
+              -0.9529835418628629,
+              1.0
+            ]
+          ],
+          "noise_covariance_model": "sigma^2*sinc(2*B*Delta_t), independent current channels"
+        }
+      },
+      "M1_full": {
+        "caps_pF": [
+          5.309999997823016,
+          215.58999377498483,
+          28.35999991683747
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.18797275474929098,
+            0.13929852040519392,
+            0.0767939746215533
+          ],
+          "column_norm_A_per_pF": [
+            0.15200679706482534,
+            0.13142925402198208,
+            0.14232158545564155
+          ],
+          "normalized_singular": [
+            1.306526986977119,
+            1.0000000009251266,
+            0.5412829486047325
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.4137597357259444,
+          "parameter_correlation": [
+            [
+              1.0,
+              0.33021716985446775,
+              -0.6027422665632718
+            ],
+            [
+              0.33021716985446825,
+              0.9999999999999998,
+              -0.5478579932507454
+            ],
+            [
+              -0.6027422665632722,
+              -0.5478579932507449,
+              1.0
+            ]
+          ],
+          "estimate_pF": [
+            5.309999997823016,
+            215.58999377498483,
+            28.35999991683747
+          ],
+          "nuisance_A": [
+            -4.820881746863354
+          ],
+          "row_count": 4002,
+          "fit_abs_error_A": 1.1627364164920684e-06,
+          "fit_relative_error": 3.8044086456188214e-09,
+          "method": "M1_full",
+          "time_sample_count": 2001,
+          "holdout_state_from_first_50ns_A": -4.844670447533908,
+          "holdout_total_current_relative_error": 5.293018830473812e-09,
+          "holdout_cap_increment_relative_error": 3.814341351394563e-08,
+          "holdout_absolute_error_A": 1.1627195919429145e-06
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05524028354618,
+          "state_from_pre_A": -3.723030623944789,
+          "cap_increment_relative_error": 5.012550672087916e-09,
+          "absolute_error_A": 1.2996363843496505e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.844670447533908,
+          "total_current_relative_error": 5.293018830473812e-09,
+          "cap_increment_relative_error": 3.814341351394563e-08,
+          "absolute_error_A": 1.1627195919429145e-06
+        }
+      },
+      "M1_fixed160": {
+        "caps_pF": [
+          5.309997830662215,
+          215.58990357359554,
+          28.360103167409964
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.00013871559033770984,
+            5.731567532017701e-05,
+            2.0330591277243865e-06
+          ],
+          "column_norm_A_per_pF": [
+            0.00011313404904792428,
+            8.4053886219101e-06,
+            9.829176647970398e-05
+          ],
+          "normalized_singular": [
+            1.4077971060192283,
+            1.001530675148795,
+            0.12265241546697864
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 11.47794032966473,
+          "parameter_correlation": [
+            [
+              0.9999999999999998,
+              0.9422199035289129,
+              -0.971441635020451
+            ],
+            [
+              0.9422199035289134,
+              1.0,
+              -0.9697364198923143
+            ],
+            [
+              -0.971441635020452,
+              -0.9697364198923148,
+              1.0
+            ]
+          ],
+          "estimate_pF": [
+            5.309997830662215,
+            215.58990357359554,
+            28.360103167409964
+          ],
+          "nuisance_A": [
+            -4.820881746863535
+          ],
+          "row_count": 320,
+          "fit_abs_error_A": 2.416663986126772e-10,
+          "fit_relative_error": 2.8103228543427436e-12,
+          "method": "M1_fixed160",
+          "time_sample_count": 160,
+          "holdout_state_from_first_50ns_A": -4.844670447602343,
+          "holdout_total_current_relative_error": 6.29797082108571e-08,
+          "holdout_cap_increment_relative_error": 4.5385462062663776e-07,
+          "holdout_absolute_error_A": 1.3834778030641637e-05
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05524028354618,
+          "state_from_pre_A": -3.7230306098671444,
+          "cap_increment_relative_error": 2.9798559356419425e-06,
+          "absolute_error_A": 7.726064843896874e-06
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.844670447602343,
+          "total_current_relative_error": 6.29797082108571e-08,
+          "cap_increment_relative_error": 4.5385462062663776e-07,
+          "absolute_error_A": 1.3834778030641637e-05
+        },
+        "fisher": {
+          "normalized_fisher_eigenvalues": [
+            0.013613264902424784,
+            1.0023635115670677,
+            1.9840232235305082
+          ],
+          "normalized_fisher_condition": 145.74190965586186,
+          "crlb_std_pF": [
+            9.602712415026634,
+            127.15797539903885,
+            15.210120557067292
+          ],
+          "crlb_parameter_correlation": [
+            [
+              1.0,
+              0.9474866975324387,
+              -0.9740298871245506
+            ],
+            [
+              0.947486697532439,
+              1.0000000000000002,
+              -0.9726213715660099
+            ],
+            [
+              -0.9740298871245514,
+              -0.9726213715660105,
+              1.0
+            ]
+          ],
+          "noise_covariance_model": "sigma^2*sinc(2*B*Delta_t), independent current channels"
+        }
+      },
+      "E5_full": {
+        "caps_pF": [
+          5.310000022483101,
+          215.58999375459646,
+          28.359999925463033
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.2970025006114344,
+            0.219053612392616,
+            0.12136638305442916
+          ],
+          "column_norm_A_per_pF": [
+            0.23966196141493737,
+            0.20710272395270282,
+            0.2249341578985496
+          ],
+          "normalized_singular": [
+            1.3082526053644559,
+            0.9973239256113837,
+            0.5420517576396309
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.413519718229959,
+          "parameter_correlation": [
+            [
+              1.0000000000000002,
+              0.32544723917627033,
+              -0.6013132566046632
+            ],
+            [
+              0.3254472391762702,
+              0.9999999999999998,
+              -0.5472296187510227
+            ],
+            [
+              -0.6013132566046628,
+              -0.547229618751023,
+              1.0
+            ]
+          ],
+          "estimate_pF": [
+            5.310000022483101,
+            215.58999375459646,
+            28.359999925463033
+          ],
+          "nuisance_A": [
+            -3.7601900098084036,
+            4.643501974883567,
+            -3.517439252972719,
+            4.619125117228907,
+            -3.5412884907208744
+          ],
+          "row_count": 1706,
+          "fit_abs_error_A": 1.833421023160254e-06,
+          "fit_relative_error": 1.0341390637746449e-08,
+          "raw_event_count": 8,
+          "nonoverlapping_window_components": 5,
+          "component_event_types": [
+            [
+              "primary_rise"
+            ],
+            [
+              "secondary_fall",
+              "primary_fall"
+            ],
+            [
+              "secondary_rise",
+              "primary_rise"
+            ],
+            [
+              "secondary_fall",
+              "primary_fall"
+            ],
+            [
+              "secondary_rise"
+            ]
+          ],
+          "unique_available_time_samples": 853,
+          "method": "E5_full",
+          "holdout_state_from_first_50ns_A": -4.84467044753392,
+          "holdout_total_current_relative_error": 5.293067148635939e-09,
+          "holdout_cap_increment_relative_error": 3.814376171214732e-08,
+          "holdout_absolute_error_A": 1.162730206013174e-06
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05524028354618,
+          "state_from_pre_A": -3.723030623957581,
+          "cap_increment_relative_error": 5.200415987036362e-09,
+          "absolute_error_A": 1.3483454378240986e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.84467044753392,
+          "total_current_relative_error": 5.293067148635939e-09,
+          "cap_increment_relative_error": 3.814376171214732e-08,
+          "absolute_error_A": 1.162730206013174e-06
+        }
+      },
+      "E5_fixed160": {
+        "caps_pF": [
+          5.310000118380141,
+          215.58999361315452,
+          28.359999907621106
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.2635382383000638,
+            0.19255999028605553,
+            0.10842606757222954
+          ],
+          "column_norm_A_per_pF": [
+            0.21163076652358737,
+            0.1834656882279666,
+            0.19960141517063984
+          ],
+          "normalized_singular": [
+            1.3122454197921294,
+            0.9894488615080813,
+            0.5468115842728095
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.399812764642231,
+          "parameter_correlation": [
+            [
+              1.0,
+              0.30819338312485095,
+              -0.5930345171766458
+            ],
+            [
+              0.308193383124851,
+              1.0,
+              -0.5437874074746399
+            ],
+            [
+              -0.5930345171766458,
+              -0.5437874074746398,
+              0.9999999999999999
+            ]
+          ],
+          "estimate_pF": [
+            5.310000118380141,
+            215.58999361315452,
+            28.359999907621106
+          ],
+          "nuisance_A": [
+            -3.7601900075420884,
+            4.64350198425694,
+            -3.517439262694524,
+            4.619125126950736,
+            -3.5412885011270507
+          ],
+          "row_count": 320,
+          "fit_abs_error_A": 1.6335275625421398e-06,
+          "fit_relative_error": 1.833948969355032e-08,
+          "raw_event_count": 8,
+          "nonoverlapping_window_components": 5,
+          "component_event_types": [
+            [
+              "primary_rise"
+            ],
+            [
+              "secondary_fall",
+              "primary_fall"
+            ],
+            [
+              "secondary_rise",
+              "primary_rise"
+            ],
+            [
+              "secondary_fall",
+              "primary_fall"
+            ],
+            [
+              "secondary_rise"
+            ]
+          ],
+          "unique_available_time_samples": 853,
+          "method": "E5_fixed160",
+          "holdout_state_from_first_50ns_A": -4.844670447533871,
+          "holdout_total_current_relative_error": 5.294566785353008e-09,
+          "holdout_cap_increment_relative_error": 3.815456863826112e-08,
+          "holdout_absolute_error_A": 1.16305963181867e-06
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05524028354618,
+          "state_from_pre_A": -3.7230306241306383,
+          "cap_increment_relative_error": 6.765732935103063e-09,
+          "absolute_error_A": 1.7541952721714486e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.844670447533871,
+          "total_current_relative_error": 5.294566785353008e-09,
+          "cap_increment_relative_error": 3.815456863826112e-08,
+          "absolute_error_A": 1.16305963181867e-06
+        }
+      }
+    },
+    "2ns": {
+      "S2_physical": {
+        "caps_pF": [
+          5.309999851427262,
+          215.59075261851802,
+          28.359999988385077
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.34036519522866904,
+            0.13099609005294632,
+            7.196987038151057e-05
+          ],
+          "column_norm_A_per_pF": [
+            0.29805136386881204,
+            9.032638698280104e-05,
+            0.21017569614243375
+          ],
+          "normalized_singular": [
+            1.3512223723451964,
+            0.9988151622576046,
+            0.4201980153667233
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 3.2156800435288386,
+          "parameter_correlation": [
+            [
+              1.0,
+              -0.4685327281269996,
+              -0.7775683572369598
+            ],
+            [
+              -0.46853272812676433,
+              1.0,
+              0.6042713834919634
+            ],
+            [
+              -0.7775683572368607,
+              0.6042713834920547,
+              1.0000000000000002
+            ]
+          ],
+          "estimate_pF": [
+            5.309999851427262,
+            215.59075261851802,
+            28.359999988385077
+          ],
+          "nuisance_A": [
+            -3.7308049531639833
+          ],
+          "row_count": 124,
+          "fit_abs_error_A": 6.190956955945638e-08,
+          "fit_relative_error": 1.509433535341644e-09,
+          "method": "S2_physical",
+          "time_sample_count": 62
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05468735018708,
+          "state_from_pre_A": -3.754516108279413,
+          "cap_increment_relative_error": 8.571372213730158e-09,
+          "absolute_error_A": 6.210026250574576e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.7018586787813295,
+          "total_current_relative_error": 7.485659920523552e-07,
+          "cap_increment_relative_error": 3.323580919522836e-06,
+          "absolute_error_A": 0.00026399469221602444
+        }
+      },
+      "S2_fixed26": {
+        "caps_pF": [
+          5.309999937312789,
+          215.59018037590943,
+          28.359999697855848
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.10265942813500122,
+            0.03910722644842832,
+            3.5326232807492337e-06
+          ],
+          "column_norm_A_per_pF": [
+            0.09068605715874554,
+            2.200883261392363e-05,
+            0.062002999206373775
+          ],
+          "normalized_singular": [
+            1.4083491316191576,
+            1.004985732804886,
+            0.08097160197372236
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 17.393124222442925,
+          "parameter_correlation": [
+            [
+              1.0,
+              -0.9745759310868628,
+              -0.9871191794425093
+            ],
+            [
+              -0.9745759310865768,
+              1.0,
+              0.9870330127099594
+            ],
+            [
+              -0.9871191794417307,
+              0.98703301270945,
+              1.0000000000000002
+            ]
+          ],
+          "estimate_pF": [
+            5.309999937312789,
+            215.59018037590943,
+            28.359999697855848
+          ],
+          "nuisance_A": [
+            -3.730804953494892
+          ],
+          "row_count": 52,
+          "fit_abs_error_A": 2.167262456912499e-09,
+          "fit_relative_error": 8.158781647885911e-11,
+          "method": "S2_fixed26",
+          "time_sample_count": 26
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05468735018708,
+          "state_from_pre_A": -3.754516108239144,
+          "cap_increment_relative_error": 1.0798089112592755e-08,
+          "absolute_error_A": 7.823300070573459e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.701858678485049,
+          "total_current_relative_error": 1.9345132245341958e-07,
+          "cap_increment_relative_error": 8.589104113584736e-07,
+          "absolute_error_A": 6.82239413386302e-05
+        },
+        "fisher": {
+          "normalized_fisher_eigenvalues": [
+            1.095793362176304e-06,
+            1.0597861898719616,
+            1.9402127143346777
+          ],
+          "normalized_fisher_condition": 1770600.900959385,
+          "crlb_std_pF": [
+            0.0003289212432041018,
+            1.3800897895924962,
+            0.0006736324084014351
+          ],
+          "crlb_parameter_correlation": [
+            [
+              1.0,
+              -0.9999959868356759,
+              -0.9999978653198471
+            ],
+            [
+              -0.9999959850331311,
+              0.9999999999999999,
+              0.9999978643457296
+            ],
+            [
+              -0.9999978654369776,
+              0.9999978662654085,
+              1.0
+            ]
+          ],
+          "noise_covariance_model": "sigma^2*sinc(2*B*Delta_t), independent current channels"
+        }
+      },
+      "S4_pre_edge": {
+        "caps_pF": [
+          5.3099998506744965,
+          215.5907568482199,
+          28.35999999224396
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.34258823563935203,
+            0.13132207704992283,
+            7.225170392005901e-05
+          ],
+          "column_norm_A_per_pF": [
+            0.29939346323394644,
+            9.034043149433022e-05,
+            0.2120748413906957
+          ],
+          "normalized_singular": [
+            1.3509793172331597,
+            0.9993344674729603,
+            0.41974457295927053
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 3.218574829231325,
+          "parameter_correlation": [
+            [
+              1.0000000000000002,
+              -0.46713485586666137,
+              -0.7794193588510622
+            ],
+            [
+              -0.4671348558663957,
+              1.0,
+              0.600303233359321
+            ],
+            [
+              -0.7794193588507158,
+              0.6003032333589209,
+              0.9999999999999998
+            ]
+          ],
+          "estimate_pF": [
+            5.3099998506744965,
+            215.5907568482199,
+            28.35999999224396
+          ],
+          "nuisance_A": [
+            -3.7308049534445256
+          ],
+          "row_count": 398,
+          "fit_abs_error_A": 6.202457750389507e-08,
+          "fit_relative_error": 8.366908094235921e-10,
+          "method": "S4_pre_edge",
+          "time_sample_count": 199
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05468735018708,
+          "state_from_pre_A": -3.754516108279711,
+          "cap_increment_relative_error": 8.570698118080859e-09,
+          "absolute_error_A": 6.209537863001466e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.701858678783522,
+          "total_current_relative_error": 7.526750554660602e-07,
+          "cap_increment_relative_error": 3.3418248751712295e-06,
+          "absolute_error_A": 0.00026544382421335585
+        }
+      },
+      "S4_edge_post": {
+        "caps_pF": [
+          5.309999850726781,
+          215.59075654726834,
+          28.359999991634172
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.342749020201371,
+            0.13134537157567844,
+            7.240736267085892e-05
+          ],
+          "column_norm_A_per_pF": [
+            0.29949049746898704,
+            9.037051852438164e-05,
+            0.21221200834337145
+          ],
+          "normalized_singular": [
+            1.3502983784795286,
+            1.0000232489942384,
+            0.42029488522531644
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 3.2127404494957044,
+          "parameter_correlation": [
+            [
+              0.9999999999999999,
+              -0.4663576284242528,
+              -0.7793495299883576
+            ],
+            [
+              -0.46635762842482475,
+              0.9999999999999999,
+              0.5983594803425937
+            ],
+            [
+              -0.7793495299886591,
+              0.5983594803425062,
+              1.0
+            ]
+          ],
+          "estimate_pF": [
+            5.309999850726781,
+            215.59075654726834,
+            28.359999991634172
+          ],
+          "nuisance_A": [
+            -3.730804953384404
+          ],
+          "row_count": 474,
+          "fit_abs_error_A": 6.198052956991919e-08,
+          "fit_relative_error": 7.658092382371743e-10,
+          "method": "S4_edge_post",
+          "time_sample_count": 237
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05468735018708,
+          "state_from_pre_A": -3.7545161082796903,
+          "cap_increment_relative_error": 8.570768873199504e-09,
+          "absolute_error_A": 6.209589125638641e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.701858678783366,
+          "total_current_relative_error": 7.523825273473176e-07,
+          "cap_increment_relative_error": 3.340526070678106e-06,
+          "absolute_error_A": 0.00026534065913306646
+        }
+      },
+      "S4_physical": {
+        "caps_pF": [
+          5.309999850688041,
+          215.59075677377572,
+          28.359999992275874
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.34305754550068485,
+            0.1313897760128141,
+            7.242259284059785e-05
+          ],
+          "column_norm_A_per_pF": [
+            0.2996768166213863,
+            9.038328316390615e-05,
+            0.21247483479513068
+          ],
+          "normalized_singular": [
+            1.3504918217616888,
+            0.9998552461264053,
+            0.4200730009751851
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 3.2148979311371315,
+          "parameter_correlation": [
+            [
+              0.9999999999999999,
+              -0.4662825399869776,
+              -0.7796400401273423
+            ],
+            [
+              -0.4662825399870314,
+              1.0000000000000002,
+              0.5982853000153212
+            ],
+            [
+              -0.7796400401274987,
+              0.5982853000155882,
+              1.0000000000000002
+            ]
+          ],
+          "estimate_pF": [
+            5.309999850688041,
+            215.59075677377572,
+            28.359999992275874
+          ],
+          "nuisance_A": [
+            -3.730804953451524
+          ],
+          "row_count": 748,
+          "fit_abs_error_A": 6.203322005196197e-08,
+          "fit_relative_error": 6.093541442716158e-10,
+          "method": "S4_physical",
+          "time_sample_count": 374
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05468735018708,
+          "state_from_pre_A": -3.7545161082797063,
+          "cap_increment_relative_error": 8.570692678582933e-09,
+          "absolute_error_A": 6.209533922042641e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.701858678783483,
+          "total_current_relative_error": 7.526027819013575e-07,
+          "cap_increment_relative_error": 3.3415039855727417e-06,
+          "absolute_error_A": 0.000265418335695748
+        }
+      },
+      "S4_fixed153": {
+        "caps_pF": [
+          5.30999994152427,
+          215.59016263090194,
+          28.359999689540942
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.1038553546773173,
+            0.03929379073185676,
+            4.123228463743103e-06
+          ],
+          "column_norm_A_per_pF": [
+            0.09142124465772061,
+            2.2109203590750264e-05,
+            0.06302453679835841
+          ],
+          "normalized_singular": [
+            1.4104002219419178,
+            1.0010085640211364,
+            0.0935578361364427
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 15.075169330391748,
+          "parameter_correlation": [
+            [
+              0.9999999999999999,
+              -0.9658312884434355,
+              -0.9830080165801848
+            ],
+            [
+              -0.9658312884436662,
+              1.0,
+              0.9824560684045053
+            ],
+            [
+              -0.9830080165795737,
+              0.9824560684036379,
+              1.0
+            ]
+          ],
+          "estimate_pF": [
+            5.30999994152427,
+            215.59016263090194,
+            28.359999689540942
+          ],
+          "nuisance_A": [
+            -3.7308049535088266
+          ],
+          "row_count": 306,
+          "fit_abs_error_A": 2.1877119241422723e-09,
+          "fit_relative_error": 3.360000898843146e-11,
+          "method": "S4_fixed153",
+          "time_sample_count": 153
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05468735018708,
+          "state_from_pre_A": -3.7545161082378957,
+          "cap_increment_relative_error": 1.0900339370251502e-08,
+          "absolute_error_A": 7.897381182480472e-08
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.701858678475863,
+          "total_current_relative_error": 1.7633213126678549e-07,
+          "cap_increment_relative_error": 7.829023936424063e-07,
+          "absolute_error_A": 6.218656366413566e-05
+        },
+        "fisher": {
+          "normalized_fisher_eigenvalues": [
+            1.02473355200524e-05,
+            1.0004667608741544,
+            1.999522991790325
+          ],
+          "normalized_fisher_condition": 195126.1367286723,
+          "crlb_std_pF": [
+            0.0002306735486477431,
+            1.0278249823848558,
+            0.00047240247365126
+          ],
+          "crlb_parameter_correlation": [
+            [
+              1.0000000000000002,
+              -0.9999591317761996,
+              -0.9999796025509763
+            ],
+            [
+              -0.9999593142765292,
+              1.0000000000000002,
+              0.9999796924277363
+            ],
+            [
+              -0.9999796023925829,
+              0.9999795097652906,
+              0.9999999999999999
+            ]
+          ],
+          "noise_covariance_model": "sigma^2*sinc(2*B*Delta_t), independent current channels"
+        }
+      },
+      "M1_full": {
+        "caps_pF": [
+          5.30999974680449,
+          215.58998229637257,
+          28.36000020245498
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.5134416522444603,
+            0.36873183588111286,
+            0.20702030402542773
+          ],
+          "column_norm_A_per_pF": [
+            0.42260693221887197,
+            0.3425629130758762,
+            0.3827491799548211
+          ],
+          "normalized_singular": [
+            1.3064766594394976,
+            1.0000000003128833,
+            0.5414044123517994
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.413125252829601,
+          "parameter_correlation": [
+            [
+              1.0,
+              0.3251461125269495,
+              -0.6166960692741833
+            ],
+            [
+              0.32514611252694936,
+              1.0000000000000002,
+              -0.5272388268659051
+            ],
+            [
+              -0.6166960692741834,
+              -0.5272388268659051,
+              1.0
+            ]
+          ],
+          "estimate_pF": [
+            5.30999974680449,
+            215.58998229637257,
+            28.36000020245498
+          ],
+          "nuisance_A": [
+            -4.678188914218061
+          ],
+          "row_count": 10002,
+          "fit_abs_error_A": 7.775504254544302e-06,
+          "fit_relative_error": 1.6430301727548897e-08,
+          "method": "M1_full",
+          "time_sample_count": 5001,
+          "holdout_state_from_first_50ns_A": -4.7018586783830605,
+          "holdout_total_current_relative_error": 2.2051175418695446e-08,
+          "holdout_cap_increment_relative_error": 9.790568453916943e-08,
+          "holdout_absolute_error_A": 7.776726874406173e-06
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05468735018708,
+          "state_from_pre_A": -3.754516108225264,
+          "cap_increment_relative_error": 1.5362930649702568e-08,
+          "absolute_error_A": 1.1130563489743967e-07
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.7018586783830605,
+          "total_current_relative_error": 2.2051175418695446e-08,
+          "cap_increment_relative_error": 9.790568453916943e-08,
+          "absolute_error_A": 7.776726874406173e-06
+        }
+      },
+      "M1_fixed160": {
+        "caps_pF": [
+          5.31000307164326,
+          215.59000887954622,
+          28.35999326275744
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            1.3695922123858252e-05,
+            5.487897964911114e-06,
+            2.021221764493635e-06
+          ],
+          "column_norm_A_per_pF": [
+            1.1842881047687643e-05,
+            2.166747395186242e-06,
+            8.765387528974566e-06
+          ],
+          "normalized_singular": [
+            1.3176629691204111,
+            1.000688305682242,
+            0.5122374592701966
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.572367454339895,
+          "parameter_correlation": [
+            [
+              1.0000000000000002,
+              0.24261083954798712,
+              -0.718430303435301
+            ],
+            [
+              0.2426108395479871,
+              1.0000000000000002,
+              -0.3356495373743233
+            ],
+            [
+              -0.7184303034353008,
+              -0.33564953737432274,
+              1.0
+            ]
+          ],
+          "estimate_pF": [
+            5.31000307164326,
+            215.59000887954622,
+            28.35999326275744
+          ],
+          "nuisance_A": [
+            -4.67818891421976
+          ],
+          "row_count": 320,
+          "fit_abs_error_A": 2.092517541771651e-11,
+          "fit_relative_error": 2.507585528041483e-13,
+          "method": "M1_fixed160",
+          "time_sample_count": 160,
+          "holdout_state_from_first_50ns_A": -4.701858678390709,
+          "holdout_total_current_relative_error": 3.1967370061486244e-08,
+          "holdout_cap_increment_relative_error": 1.4193289878476325e-07,
+          "holdout_absolute_error_A": 1.127384373580729e-05
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05468735018708,
+          "state_from_pre_A": -3.7545161082265106,
+          "cap_increment_relative_error": 1.349103695633127e-07,
+          "absolute_error_A": 9.774361859003785e-07
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.701858678390709,
+          "total_current_relative_error": 3.1967370061486244e-08,
+          "cap_increment_relative_error": 1.4193289878476325e-07,
+          "absolute_error_A": 1.127384373580729e-05
+        },
+        "fisher": {
+          "normalized_fisher_eigenvalues": [
+            0.2691384352889596,
+            1.001030898738323,
+            1.7298306659727172
+          ],
+          "normalized_fisher_condition": 6.427289599553071,
+          "crlb_std_pF": [
+            29.426449878635943,
+            126.99893484635143,
+            40.94674843235211
+          ],
+          "crlb_parameter_correlation": [
+            [
+              1.0,
+              0.21539592592063803,
+              -0.7154225916705321
+            ],
+            [
+              0.21539592592063894,
+              0.9999999999999999,
+              -0.299352524015397
+            ],
+            [
+              -0.7154225916705321,
+              -0.299352524015396,
+              1.0
+            ]
+          ],
+          "noise_covariance_model": "sigma^2*sinc(2*B*Delta_t), independent current channels"
+        }
+      },
+      "E5_full": {
+        "caps_pF": [
+          5.309999766391508,
+          215.58998223752155,
+          28.36000021577236
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.81215984547147,
+            0.5824890807880971,
+            0.3275343638714501
+          ],
+          "column_norm_A_per_pF": [
+            0.6680277214885643,
+            0.5415197007691189,
+            0.6055338804327965
+          ],
+          "normalized_singular": [
+            1.3070610190583192,
+            0.9990894658222002,
+            0.5416749318007456
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.4129989082439574,
+          "parameter_correlation": [
+            [
+              1.0000000000000002,
+              0.32351362612336887,
+              -0.6162113838209662
+            ],
+            [
+              0.32351362612336926,
+              1.0000000000000002,
+              -0.5270346529307158
+            ],
+            [
+              -0.6162113838209665,
+              -0.5270346529307157,
+              0.9999999999999999
+            ]
+          ],
+          "estimate_pF": [
+            5.309999766391508,
+            215.58998223752155,
+            28.36000021577236
+          ],
+          "nuisance_A": [
+            -3.7505195784928547,
+            4.741285984378397,
+            -3.5717848083513535,
+            4.760612558236197,
+            -3.595502323838602
+          ],
+          "row_count": 4222,
+          "fit_abs_error_A": 1.2298749796209626e-05,
+          "fit_relative_error": 4.090386551969293e-08,
+          "raw_event_count": 8,
+          "nonoverlapping_window_components": 5,
+          "component_event_types": [
+            [
+              "primary_rise"
+            ],
+            [
+              "secondary_fall",
+              "primary_fall"
+            ],
+            [
+              "secondary_rise",
+              "primary_rise"
+            ],
+            [
+              "secondary_fall",
+              "primary_fall"
+            ],
+            [
+              "secondary_rise"
+            ]
+          ],
+          "unique_available_time_samples": 2111,
+          "method": "E5_full",
+          "holdout_state_from_first_50ns_A": -4.701858678383054,
+          "holdout_total_current_relative_error": 2.2051250862731598e-08,
+          "holdout_cap_increment_relative_error": 9.790601950544057e-08,
+          "holdout_absolute_error_A": 7.776753481045154e-06
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05468735018708,
+          "state_from_pre_A": -3.7545161082252623,
+          "cap_increment_relative_error": 1.5589002034999787e-08,
+          "absolute_error_A": 1.1294353977681482e-07
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.701858678383054,
+          "total_current_relative_error": 2.2051250862731598e-08,
+          "cap_increment_relative_error": 9.790601950544057e-08,
+          "absolute_error_A": 7.776753481045154e-06
+        }
+      },
+      "E5_fixed160": {
+        "caps_pF": [
+          5.310000034019076,
+          215.5899818669111,
+          28.36000019062311
+        ],
+        "diagnostics": {
+          "singular_A_per_pF": [
+            0.7276989862084272,
+            0.5129885755434123,
+            0.2942351890013279
+          ],
+          "column_norm_A_per_pF": [
+            0.5970863443557678,
+            0.4786812661936289,
+            0.5418759843290799
+          ],
+          "normalized_singular": [
+            1.3119860056584618,
+            0.9903323580792897,
+            0.5458338039160517
+          ],
+          "numerical_rank": 3,
+          "effective_rank_rtol_1e-3": 3,
+          "normalized_condition": 2.403636411386941,
+          "parameter_correlation": [
+            [
+              1.0,
+              0.30503253986256484,
+              -0.6110281468802541
+            ],
+            [
+              0.30503253986256446,
+              1.0,
+              -0.5210333316829358
+            ],
+            [
+              -0.6110281468802539,
+              -0.5210333316829359,
+              1.0000000000000002
+            ]
+          ],
+          "estimate_pF": [
+            5.310000034019076,
+            215.5899818669111,
+            28.36000019062311
+          ],
+          "nuisance_A": [
+            -3.750519573310145,
+            4.741286061225236,
+            -3.5717848851857994,
+            4.760612635069128,
+            -3.5955024079668196
+          ],
+          "row_count": 320,
+          "fit_abs_error_A": 1.091594393323345e-05,
+          "fit_relative_error": 7.70421007138789e-08,
+          "raw_event_count": 8,
+          "nonoverlapping_window_components": 5,
+          "component_event_types": [
+            [
+              "primary_rise"
+            ],
+            [
+              "secondary_fall",
+              "primary_fall"
+            ],
+            [
+              "secondary_rise",
+              "primary_rise"
+            ],
+            [
+              "secondary_fall",
+              "primary_fall"
+            ],
+            [
+              "secondary_rise"
+            ]
+          ],
+          "unique_available_time_samples": 2111,
+          "method": "E5_fixed160",
+          "holdout_state_from_first_50ns_A": -4.70185867838297,
+          "holdout_total_current_relative_error": 2.2057739771743525e-08,
+          "holdout_cap_increment_relative_error": 9.79348298099555e-08,
+          "holdout_absolute_error_A": 7.779041906588938e-06
+        },
+        "holdout_event": {
+          "event_type": "primary_rise",
+          "center_us": 70.05468735018708,
+          "state_from_pre_A": -3.754516108225249,
+          "cap_increment_relative_error": 1.9185416708782122e-08,
+          "absolute_error_A": 1.3899984555253307e-07
+        },
+        "holdout_cycle": {
+          "state_from_first_50ns_A": -4.70185867838297,
+          "total_current_relative_error": 2.2057739771743525e-08,
+          "cap_increment_relative_error": 9.79348298099555e-08,
+          "absolute_error_A": 7.779041906588938e-06
+        }
+      }
+    }
+  },
+  "events_by_case": {
+    "5ns": 12,
+    "2ns": 12
+  },
+  "input_hashes": {
+    "background_2ns.json": "e819317bd27a1d80c8f5ddb831de31d90924ffe0e496a0e422851bb9b01d2674",
+    "background_5ns.json": "7e909d8bc6d3d406205b27b952ba99f57dd9d10971d4dd12e77fb5edc412ea13",
+    "ports_2ns.csv": "196b11929966c4b0e3308922bcaee096f9099c7c78ab4b3243cda93d2d9d60a6",
+    "ports_5ns.csv": "8a8ef0cd776c2af014e0bd428227d3422dbb18fd9819c68e7e413a8cba9ab83d",
+    "run_2ns.log": "aeb61b5b1496534d087355e50f6833602c128e58d72d52d007c1a76546829a07",
+    "run_5ns.log": "0d6762e3c6e443c05f3c6803b8926dafaeb31a6b1dcdb77dfee4ecd632fa5bc5"
+  },
+  "runtime": {
+    "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.4.4"
+  }
+}

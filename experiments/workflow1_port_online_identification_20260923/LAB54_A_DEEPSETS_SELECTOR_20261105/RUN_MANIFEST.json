@@ -1,0 +1,104 @@
+{
+  "experiment": "LAB54_A_DEEPSETS_SELECTOR_20261105",
+  "command": "python scripts/train_deepsets.py --seeds 5 --epochs 250",
+  "device": "cuda",
+  "runtime_s": 9.783300899998721,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.11.0+cu128",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "truth_used_at_inference": false,
+  "truth_used_for_training_labels": true,
+  "grouped_split": true,
+  "models": [
+    {
+      "seed": 0,
+      "budget": 40,
+      "best_epoch": 64,
+      "best_val_loss": 0.6539536714553833
+    },
+    {
+      "seed": 1,
+      "budget": 40,
+      "best_epoch": 69,
+      "best_val_loss": 0.6544132232666016
+    },
+    {
+      "seed": 2,
+      "budget": 40,
+      "best_epoch": 117,
+      "best_val_loss": 0.6542777419090271
+    },
+    {
+      "seed": 3,
+      "budget": 40,
+      "best_epoch": 52,
+      "best_val_loss": 0.6517004370689392
+    },
+    {
+      "seed": 4,
+      "budget": 40,
+      "best_epoch": 58,
+      "best_val_loss": 0.6538165211677551
+    },
+    {
+      "seed": 0,
+      "budget": 80,
+      "best_epoch": 37,
+      "best_val_loss": 0.6480540633201599
+    },
+    {
+      "seed": 1,
+      "budget": 80,
+      "best_epoch": 36,
+      "best_val_loss": 0.6479657888412476
+    },
+    {
+      "seed": 2,
+      "budget": 80,
+      "best_epoch": 78,
+      "best_val_loss": 0.6500791311264038
+    },
+    {
+      "seed": 3,
+      "budget": 80,
+      "best_epoch": 27,
+      "best_val_loss": 0.6466507315635681
+    },
+    {
+      "seed": 4,
+      "budget": 80,
+      "best_epoch": 26,
+      "best_val_loss": 0.650472104549408
+    },
+    {
+      "seed": 0,
+      "budget": 160,
+      "best_epoch": 67,
+      "best_val_loss": 0.6264604926109314
+    },
+    {
+      "seed": 1,
+      "budget": 160,
+      "best_epoch": 56,
+      "best_val_loss": 0.6305580735206604
+    },
+    {
+      "seed": 2,
+      "budget": 160,
+      "best_epoch": 62,
+      "best_val_loss": 0.6326141953468323
+    },
+    {
+      "seed": 3,
+      "budget": 160,
+      "best_epoch": 51,
+      "best_val_loss": 0.6298974752426147
+    },
+    {
+      "seed": 4,
+      "budget": 160,
+      "best_epoch": 55,
+      "best_val_loss": 0.6257321834564209
+    }
+  ]
+}

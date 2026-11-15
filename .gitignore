@@ -53,3 +53,27 @@ Thumbs.db
 # Local application metadata
 .codex/
 .agents/
+
+# Public sync policy: unpublished manuscripts remain local (2026-11-15)
+.deps/
+.venv*/
+*.tif
+*.slx
+*.slxp
+*.dll
+*.exe
+*.pyd
+*.ttf
+*.otf
+.env
+.env.*
+**/QA_*.png
+**/contact_sheet.png
+experiments/workflow1_port_online_identification_20260923/manuscript*
+experiments/workflow1_port_online_identification_20260923/MANUSCRIPT*
+experiments/workflow1_port_online_identification_20260923/PAPER_STRATEGY*
+experiments/workflow1_port_online_identification_20260923/共模方向初稿*/
+experiments/workflow1_port_online_identification_20260923/WORKFLOW_B_SECTION_III_20261102/
+experiments/workflow1_port_online_identification_20260923/figures/
+experiments/workflow1_port_online_identification_20260923/output/pdf/manuscript*
+**/B_PAPER_STORYTELLING_NOTES.md

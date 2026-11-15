@@ -1,0 +1,30 @@
+{
+  "status": "DIAGNOSTIC_NOT_STEADY_STATE_ACCEPTANCE",
+  "cycles": {
+    "8": {
+      "h11_20_four_relative_pct": 5.9210100129476935,
+      "h11_20_four_absolute_mA": 2.924497639548428,
+      "h11_20_secondary_cm_relative_pct": 118.46810106104239
+    },
+    "13": {
+      "h11_20_four_relative_pct": 6.041485609182468,
+      "h11_20_four_absolute_mA": 2.8272871165612092,
+      "h11_20_secondary_cm_relative_pct": 120.53493131644295
+    },
+    "14": {
+      "h11_20_four_relative_pct": 6.038722334824558,
+      "h11_20_four_absolute_mA": 2.826567000954177,
+      "h11_20_secondary_cm_relative_pct": 120.53450791691435
+    },
+    "15": {
+      "h11_20_four_relative_pct": 6.355023061247793,
+      "h11_20_four_absolute_mA": 2.8369901609788553,
+      "h11_20_secondary_cm_relative_pct": 125.48874707117591
+    },
+    "16": {
+      "h11_20_four_relative_pct": 6.203328178717571,
+      "h11_20_four_absolute_mA": 2.7455315249525283,
+      "h11_20_secondary_cm_relative_pct": 123.04236907280978
+    }
+  }
+}
