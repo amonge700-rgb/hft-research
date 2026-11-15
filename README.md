@@ -13,20 +13,24 @@
 - [LAB69B虚拟离线标定与冻结测试](experiments/latest_workspace_runs_20261115/LAB69B_VIRTUAL_OFFLINE_ANCHOR_20261113/REPORT.md)：锚点准确而高次预测仍失败的结果一并公开，不将虚拟标定写成实物成功。
 - [文件清单及SHA256](shared_data_manifest/sync_20261115/included_files.csv)：不含论文草稿内容；[本地保留的模型与数据清单](shared_data_manifest/sync_20261115/local_only_files.csv)。
 
-## 当前研究主线
+## 按研究主题组织
 
-1. 每匝作为一个导体段，建立包含完整电感矩阵和分布电容矩阵的四端子模型；
-2. 用 MNA/Kron 矩阵法计算端口频响和内部状态，并用 Simscape 独立验证；
-3. 利用 DAB 正常 PWM 运行窗口研究端口、频点和参数子空间的可辨识性；
-4. 以 Fisher/OED 选择在线可辨识坐标，不从少数端口直接自由恢复全部匝间参数；
-5. 用 GNN 学习跨结构的匝级耦合先验或正向代理，再由物理矩阵完成闭环；
-6. 将在线更新结果连接到跨绕组位移电流、内部电压与 EMI 风险等工程量。
+仓库不再使用 `WF1/WF2/WF3` 作为当前分类。历史实验目录和文件名保持不动，以保留复现路径；新导航按研究对象命名：
+
+- [正常 DAB 三电容辨识](research_tracks/normal_dab_three_capacitance_identification/OVERVIEW.md)：周期傅里叶、单边沿傅里叶与多事件时域辨识；已完成实物前冻结，剩余硬件验证。
+- [六系数四端口电流建模](research_tracks/six_coordinate_port_current_modeling/OVERVIEW.md)：区分六系数能量等效、非负六电容支路与真实物理电容，保留 IW 有效结果和 IW+OW 失败压力测试。
+- [逐匝电磁正向建模](research_tracks/turn_level_electromagnetic_forward_modeling/OVERVIEW.md)：COMSOL、逐匝矩阵、Kron、Simscape 与 DAB 回放。
+- [内部状态反演与学习](research_tracks/internal_state_inverse_modeling/OVERVIEW.md)：低维模态、局部变化、GNN 与预训练迁移，作为独立后续方向。
+
+总入口见[研究主题导航](research_tracks/README.md)。
 
 ## 实验导航
 
-- [轻度总控（新对话从这里接管）](docs/LIGHTWEIGHT_CONTROL.md)
+- [当前主题总入口（新对话从这里接管）](research_tracks/README.md)
 - [完整实验索引](EXPERIMENT_INDEX.md)
-- [下一阶段实施路线](docs/NEXT_EXPERIMENT_PLAN.md)
+- [全仓库实验报告审计](docs/EXPERIMENT_REPORT_AUDIT_20261115.md)
+- [历史轻度总控](docs/LIGHTWEIGHT_CONTROL.md)
+- [历史 EXP-018 阶段计划](docs/NEXT_EXPERIMENT_PLAN.md)
 - [PDF 报告合集与阅读顺序](reports/experiment_report_pdf_collection_20260908/README_报告索引.md)
 - [参考文献与来源说明](literature/README.md)
 
@@ -57,6 +61,7 @@
 | 目录 | 内容 |
 |---|---|
 | `experiments/` | 各编号实验的代码、配置、关键结果、图表和报告源文件 |
+| `research_tracks/` | 按研究对象命名的主题导航与当前阶段判断 |
 | `reports/` | 适合直接阅读的 PDF 汇总与校验清单 |
 | `literature/` | 文献索引、阅读说明及经明确授权纳入仓库的原文 |
 | `docs/` | 跨实验路线、下一步计划和项目级说明 |

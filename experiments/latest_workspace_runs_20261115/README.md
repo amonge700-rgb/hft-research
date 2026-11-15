@@ -2,7 +2,7 @@
 
 这些目录原来位于Git工作区之外。本次将代码、研究报告、轻量矩阵、CSV/JSON和报告图表复制到仓库，不修改原目录。它们与经典EXP编号不同，也不能仅按编号判断属于同一研究支线。
 
-## 六系数端口电流方向（工作流B）
+## 六系数四端口电流建模
 
 - [LAB60：Liu式开短路磁性补丁检查](LAB60_LIU_OCSC_MAGNETIC_PATCH_20261110/REPORT.md)
 - [LAB61：近似IW+OW教师与DAB](LAB61_APPROX_PROTOTYPE_DAB_20261112/)
@@ -14,7 +14,7 @@
 - [LAB67B：冻结跨工况预测](LAB67B_FROZEN_CROSS_CONDITION_20261112/REPORT.md)
 - [LAB68B：稳态及逐周期诊断](LAB68B_STEADY_GATE_20261112/REPORT.md)
 - [LAB69B：虚拟离线锚定及电流总和误差下界](LAB69B_VIRTUAL_OFFLINE_ANCHOR_20261113/REPORT.md)
-- [收敛方案及最新执行结果](notes/WF_B_FINAL_CONVERGENCE_PLAN_20261113.md)
+- [收敛方案及最新执行结果](notes/WF_B_FINAL_CONVERGENCE_PLAN_20261113.md)（文件名保留历史身份）
 
 主IW基准仍在[LAB51](../workflow1_port_online_identification_20260923/LAB51_TOTAL_PORT_CURRENT_20261105/REPORT.md)，未以新数据覆盖。
 

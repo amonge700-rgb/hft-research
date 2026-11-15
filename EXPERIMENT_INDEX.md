@@ -1,5 +1,16 @@
 # 高频变压器实验总索引
 
+## 当前命名分类
+
+现在以[研究主题导航](research_tracks/README.md)为主，不再用 `WF1/WF2/WF3` 作为仓库现行分类：
+
+- [正常 DAB 三电容辨识](research_tracks/normal_dab_three_capacitance_identification/OVERVIEW.md)
+- [六系数四端口电流建模](research_tracks/six_coordinate_port_current_modeling/OVERVIEW.md)
+- [逐匝电磁正向建模](research_tracks/turn_level_electromagnetic_forward_modeling/OVERVIEW.md)
+- [内部状态反演与学习](research_tracks/internal_state_inverse_modeling/OVERVIEW.md)
+
+历史段落中的 `WF1/WF3/工作流B` 是原实验身份和当时记录，不代表新的目录结构。全量入口覆盖与缺口核查见[实验报告审计](docs/EXPERIMENT_REPORT_AUDIT_20261115.md)。
+
 ## 2026-11-15公开同步入口
 
 - [同步范围、文件清单和保留本地的材料](docs/PUBLIC_SYNC_20261115.md)。论文草稿保持本地，代码与研究报告公开。
