@@ -1,0 +1,50 @@
+{
+  "experiment": "LAB60_IW_OW_CAP_CORRECTION_20261110",
+  "report_date": "2026-11-11",
+  "comsol_version": "6.4",
+  "status": "iw_ow_corrected_and_validated_full_device_composition_pending",
+  "corrected_models": [
+    {
+      "file": "IW_56turn_charge_sweep_epsr35_corrected.mph",
+      "bytes": 600343642,
+      "sha256": "F3F24A1CA764DA8A2FB72B23B1453829B9A7380E80CA393DA7191EEDDCDCDE2C"
+    },
+    {
+      "file": "OW_56turn_charge_sweep_epsr35_corrected.mph",
+      "bytes": 443504496,
+      "sha256": "8EB84F95C9CD5313022CF26610907D4210F8314B8FE96ABF677581F60B408DCC"
+    }
+  ],
+  "capacitance_matrices": [
+    {
+      "file": "IW_EPSR35_MAXWELL_C_56x56.csv",
+      "shape": [56, 56],
+      "sha256": "95DD293667F0ACB474F2265C6C9963E3925F7286AADB6B56BAEC06D0E2F65DBE",
+      "numerical_checks": "pass"
+    },
+    {
+      "file": "OW_EPSR35_MAXWELL_C_56x56.csv",
+      "shape": [56, 56],
+      "sha256": "0502F38072A112EE32BF422ABA7407AD6105F98638F11426649F7F615CC884D4",
+      "numerical_checks": "pass"
+    }
+  ],
+  "diagnostic_only": [
+    {
+      "file": "IW_PLUS_OW_EPSR35_NAIVE_SUM_CANDIDATE_56x56.csv",
+      "reason": "Ground/reference and spatial partition equivalence are not yet validated."
+    }
+  ],
+  "independent_reload_check": {
+    "model": "IW_56turn_charge_sweep_epsr35_corrected.mph",
+    "date": "2026-11-11",
+    "terminals": 56,
+    "dielectric_feature_name": "Insulation epsr=3.5",
+    "dielectric_feature_type": "ChargeConservationSolid",
+    "blocking_physics_warnings": 0,
+    "nonblocking_warnings": [
+      "Boundary-layer thickness locally reduced to 46% to avoid poor-quality elements.",
+      "One contour plot is empty."
+    ]
+  }
+}

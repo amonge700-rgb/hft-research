@@ -1,0 +1,8 @@
+status=completed
+completed=20261110T112315
+solve_seconds=19.6166117
+V_rows=56
+V_cols=1
+Q_rows=56
+Q_cols=1
+W_rows=56

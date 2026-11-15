@@ -36,6 +36,13 @@ venv/
 *.h5
 *.hdf5
 
+# Large field-model and raw experiment artifacts
+*.mph
+*.tiff
+*.mat
+*.zip
+envs/
+
 # Temporary and OS files
 tmp/
 temp/

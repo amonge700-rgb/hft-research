@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "matrix_size": [
+    56,
+    56
+  ],
+  "source_model": "IW_56turn_charge_sweep_epsr35_corrected.mph",
+  "insulation_relative_permittivity": 3.5,
+  "insulation_domains": 56,
+  "input_voltage_condition_2": 94.650670866462249,
+  "input_charge_offdiagonal_max_abs_C": 0,
+  "charge_reconstruction_relative_frobenius": 1.4150503878621847E-15,
+  "capacitance_symmetry_relative_frobenius": 7.544803433967413E-11,
+  "capacitance_min_diagonal_pF": 93.793267954552647,
+  "capacitance_max_diagonal_pF": 230.02608866691759,
+  "capacitance_min_offdiagonal_pF": -108.26937073248473,
+  "capacitance_max_positive_offdiagonal_pF": 9.7160733154990826E-9,
+  "capacitance_min_eigenvalue_pF": 4.6080302329635225,
+  "capacitance_max_eigenvalue_pF": 436.15315292293661,
+  "row_sum_min_pF": 1.1133355728169232,
+  "row_sum_max_pF": 27.2947898421743,
+  "field_vs_charge_energy_max_relative_error": 6.2634753424425335E-10,
+  "field_vs_charge_energy_mean_relative_error": 2.8916765894962224E-10,
+  "relative_frobenius_change_from_vacuum": 0.38485154792856485,
+  "max_abs_entry_change_pF": 67.652768334996068,
+  "mean_diagonal_ratio_to_vacuum": 1.3835339957040726,
+  "pass_numerical_matrix_checks": true,
+  "iw_plus_ow_epsr35_candidate": {
+    "file": "IW_PLUS_OW_EPSR35_NAIVE_SUM_CANDIDATE_56x56.csv",
+    "min_eigenvalue_pF": 8.390570745959959,
+    "symmetry_relative_frobenius": 1.5932428690401626E-10,
+    "status": "diagnostic_only_not_full_device_truth",
+    "reason": "Terminal order is aligned, but ground boundary sets and geometry partitions differ; additive composition requires a common-potential/reference validation."
+  }
+}

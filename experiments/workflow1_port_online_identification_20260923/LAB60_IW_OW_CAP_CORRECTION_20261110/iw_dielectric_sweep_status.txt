@@ -1,0 +1,9 @@
+status=completed
+completed=20261110T114039
+solve_seconds=25.7675764
+insulation_domains=56
+V_rows=56
+V_cols=56
+Q_rows=56
+Q_cols=56
+W_rows=56

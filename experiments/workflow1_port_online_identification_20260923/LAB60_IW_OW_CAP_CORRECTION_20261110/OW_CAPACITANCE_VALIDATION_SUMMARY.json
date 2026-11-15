@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "matrix_size": [
+    56,
+    56
+  ],
+  "source_model": "OW_56turn_charge_sweep_corrected.mph",
+  "study": "std2 / StationarySourceSweep",
+  "physics": {
+    "mf_active": false,
+    "es_active": true,
+    "term1_type": "Charge"
+  },
+  "method": "C = (V_rows \\\\ Q_rows).T; exported matrix is not symmetrized",
+  "orientation": "row=terminal charge i; column=terminal voltage j; Q=C V",
+  "input_voltage_condition_2": 84.716304679956608,
+  "input_charge_offdiagonal_max_abs_C": 0,
+  "input_charge_diagonal_mean_C": 6.2963088215543489E-12,
+  "input_charge_diagonal_spread_C": 0,
+  "charge_reconstruction_relative_frobenius": 1.2058628078419688E-15,
+  "capacitance_symmetry_relative_frobenius": 7.278343972342491E-12,
+  "capacitance_min_diagonal_pF": 93.135482338357392,
+  "capacitance_max_diagonal_pF": 168.74715847696558,
+  "capacitance_min_offdiagonal_pF": -77.955337212200618,
+  "capacitance_max_positive_offdiagonal_pF": 0,
+  "capacitance_min_eigenvalue_pF": 3.7107568801950626,
+  "capacitance_max_eigenvalue_pF": 314.36161045585169,
+  "row_sum_min_pF": 0.26525115638642732,
+  "row_sum_max_pF": 26.36378908678536,
+  "field_vs_charge_energy_max_relative_error": 3.0302478987968526E-11,
+  "field_vs_charge_energy_mean_relative_error": 1.3231698665951597E-11,
+  "pass_numerical_matrix_checks": true,
+  "naive_iw_plus_ow_candidate": {
+    "file": "IW_PLUS_OW_NAIVE_SUM_CANDIDATE_56x56.csv",
+    "min_eigenvalue_pF": 6.4677385689056637,
+    "symmetry_relative_frobenius": 3.6439168530690435E-12,
+    "status": "diagnostic_only_not_full_device_truth",
+    "reason": "Ground entity sets and geometry domains differ; device-level composition/scaling has not yet been validated."
+  }
+}

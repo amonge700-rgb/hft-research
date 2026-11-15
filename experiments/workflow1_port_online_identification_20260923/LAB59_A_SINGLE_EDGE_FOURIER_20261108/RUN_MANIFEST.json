@@ -1,0 +1,17 @@
+{
+  "experiment": "LAB59_A_SINGLE_EDGE_FOURIER_20261108",
+  "status": "complete_partial_gate",
+  "command": "D:\\高频变压器\\.venv-gnn\\Scripts\\python.exe run_single_edge_fourier.py",
+  "configs": 12,
+  "events": 100,
+  "noise_seeds": 10,
+  "methods": 6,
+  "trial_rows": 6000,
+  "runtime_s": 1.3553801999951247,
+  "gates": {
+    "fft_time_equivalence_le_1e_8pF": false,
+    "wide_rank3_rate_ge_80pct": true,
+    "wide_error_p95_le_5pct": false
+  },
+  "interpretation": "single non-overlap edge identifies local self-capacitance and Cps; remote self-capacitance is noise-sensitive"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "matrix_size": [
+    56,
+    56
+  ],
+  "source_model": "OW_56turn_charge_sweep_epsr35_corrected.mph",
+  "insulation_relative_permittivity": 3.5,
+  "insulation_domains": 56,
+  "input_voltage_condition_2": 115.47461556122953,
+  "input_charge_offdiagonal_max_abs_C": 0,
+  "charge_reconstruction_relative_frobenius": 1.6144474690430941E-15,
+  "capacitance_symmetry_relative_frobenius": 3.151206695226418E-10,
+  "capacitance_min_diagonal_pF": 123.77848916850606,
+  "capacitance_max_diagonal_pF": 230.02637506279669,
+  "capacitance_min_offdiagonal_pF": -108.46564675634465,
+  "capacitance_max_positive_offdiagonal_pF": 1.7235044074685611E-8,
+  "capacitance_min_eigenvalue_pF": 3.7770534446079833,
+  "capacitance_max_eigenvalue_pF": 436.15379447032882,
+  "row_sum_min_pF": 0.26482456014265637,
+  "row_sum_max_pF": 26.948556156277515,
+  "field_vs_charge_energy_max_relative_error": 3.9484053850440867E-9,
+  "field_vs_charge_energy_mean_relative_error": 1.6295967882604512E-9,
+  "relative_frobenius_change_from_vacuum": 0.3790686438671137,
+  "max_abs_entry_change_pF": 61.27976244198134,
+  "mean_diagonal_ratio_to_vacuum": 1.3652828265881953,
+  "pass_numerical_matrix_checks": true
+}
