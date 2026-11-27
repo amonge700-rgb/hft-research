@@ -1,5 +1,9 @@
 # 高频变压器实验总索引
 
+## 2026-11 最新验证
+
+[LAB77–80 正常 DAB 时频交叉验证](experiments/normal_dab_time_frequency_validation_20261123/README.md) · [当前状态与测量计划](docs/NORMAL_DAB_3C_STATUS_20261128.md)
+
 ## 当前命名分类
 
 现在以[研究主题导航](research_tracks/README.md)为主，不再用 `WF1/WF2/WF3` 作为仓库现行分类：

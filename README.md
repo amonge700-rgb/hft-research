@@ -2,11 +2,17 @@
 
 高频变压器宽频建模、分段梯形网络、在线参数辨识与物理引导 AI 实验仓库。
 
-## 最近公开同步：2026-11-15
+## 最近研究更新 2026-11-28
+
+- [正常 DAB 三电容时频辨识与实机计划](docs/NORMAL_DAB_3C_STATUS_20261128.md)汇总多事件时域主方法、单事件频域对照及共同的留出电流预测。
+- [LAB77–80 实验与轻量结果](experiments/normal_dab_time_frequency_validation_20261123/README.md)记录接线定义更正、低频共模验证和正常 DAB 交叉试验。
+- 六系数方向保留 IW 有限频带冻结预测结果，以及 IW+OW 下对背景和分布动态的敏感性。
+
+## 上次批量公开同步：2026-11-15
 
 本次同步代码、研究报告、轻量数值结果和报告图表；按作者选择，**未发表论文的LaTeX/PDF、冻结稿及修订稿不公开上传**。大型COMSOL模型、原始MAT日志、仿真模型二进制、依赖环境及第三方论文原文保留本地，公开清单见[同步范围与说明](docs/PUBLIC_SYNC_20261115.md)。本次上传没有重新运行研究实验，也不代表完成实物验证。
 
-- [正常DAB三电容路线最新状态](docs/NORMAL_DAB_3C_STATUS_20261115.md)：与六系数方向分开阅读。
+- [正常DAB三电容路线历史状态](docs/NORMAL_DAB_3C_STATUS_20261115.md)：与六系数方向分开阅读。
 - [六系数IW端口电流预测](experiments/workflow1_port_online_identification_20260923/LAB51_TOTAL_PORT_CURRENT_20261105/REPORT.md)：同背景下H2/H3高次四端误差由三系数的10.91%/10.08%降至1.56%/2.24%；是教师背景条件下的数值结果。
 - [正常SPS/TPS信息与冻结预测](experiments/workflow1_port_online_identification_20260923/LAB48_TPS_MATCHED_DEADTIME_20261101/REPORT.md)：单个TPS点最弱信息方向增强，两者均为秩6，不能推广为TPS必然提升秩。
 - [近期工作区实验归档](experiments/latest_workspace_runs_20261115/README.md)：收录原工作区根目录的LAB60–LAB69等代码、报告和轻量数据，保留原实验身份。
@@ -17,7 +23,7 @@
 
 仓库不再使用 `WF1/WF2/WF3` 作为当前分类。历史实验目录和文件名保持不动，以保留复现路径；新导航按研究对象命名：
 
-- [正常 DAB 三电容辨识](research_tracks/normal_dab_three_capacitance_identification/OVERVIEW.md)：周期傅里叶、单边沿傅里叶与多事件时域辨识；已完成实物前冻结，剩余硬件验证。
+- [正常 DAB 三电容辨识](research_tracks/normal_dab_three_capacitance_identification/OVERVIEW.md)：多事件时域辨识与单事件直接频域对照，正在准备实机先导采集。
 - [六系数四端口电流建模](research_tracks/six_coordinate_port_current_modeling/OVERVIEW.md)：区分六系数能量等效、非负六电容支路与真实物理电容，保留 IW 有效结果和 IW+OW 失败压力测试。
 - [逐匝电磁正向建模](research_tracks/turn_level_electromagnetic_forward_modeling/OVERVIEW.md)：COMSOL、逐匝矩阵、Kron、Simscape 与 DAB 回放。
 - [内部状态反演与学习](research_tracks/internal_state_inverse_modeling/OVERVIEW.md)：低维模态、局部变化、GNN 与预训练迁移，作为独立后续方向。

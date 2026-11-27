@@ -2,6 +2,8 @@
 
 Date: 2026-11-15
 
+> Historical snapshot. The capacitance-definition correction and updated validation scope are documented in the [2026-11-28 status](NORMAL_DAB_3C_STATUS_20261128.md).
+
 ## Scope
 
 The active paper scope is the recovery of the classic terminal capacitances
