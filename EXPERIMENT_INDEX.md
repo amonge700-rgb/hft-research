@@ -1,5 +1,9 @@
 # 高频变压器实验总索引
 
+## 2026-12 DAB 开关频率与选频
+
+[LAB82B–84 综合报告](experiments/dab_pwm_frequency_comparison_20261203/REPORT.md)：20／50／100 kHz IW 闭环、独立电压回放、六系数 Goal-EIG 与测量门槛；三电容等样点选沿另列。原始波形和论文草稿未公开。
+
 ## 2026-11 最新验证
 
 [LAB77–80 正常 DAB 时频交叉验证](experiments/normal_dab_time_frequency_validation_20261123/README.md) · [当前状态与测量计划](docs/NORMAL_DAB_3C_STATUS_20261128.md)

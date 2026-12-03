@@ -1,0 +1,6214 @@
+{
+  "protocol": "# IW 三电容等预算选沿及 SPS/TPS 冻结预测\n\n## Material Passport\n\n- Origin Skill: academic-research-suite / experiment-agent\n- Origin Mode: run\n- Origin Date: 2026-12-02\n- Version Label: LAB84 v1\n\n## 档案与训练测试隔离\n\n仅使用 IW。用 LAB83 的 20/50/100 kHz SPS 闭环 H0/H2 冻结对照，并用 LAB48 的近等传功 100 kHz SPS、TPS 和独立 TPS +10% 母线运行进行调制对照。复用 5 ns 记录、三支路、固定磁背景、LAB83 事件检测和按周期的窗口划分。H0 的 [3T,5T) 为时域训练、[5T,6T) 为单事件频域对照，测试取各记录 [6T,8T)。训练和评分样点分离。一次训练冻结参数。SPS、TPS 各训练一次，两个基本工况和独立 +10% TPS 记录均评分，分别标记同记录与独立记录。既有 SPS/TPS 在 100 kHz 同 100 ns 指令死区，平均输入功率差约4.54%。\n\n## 等预算选沿\n\n- 全有效组时域用于展示现有主方法。另比较两个完整候选组各取 80 个时间点（每点两电流）。按现有 LAB72 点采样规则，所有方法采样数量相同。单事件时域在可容纳的第一个完整训练组取 160 点。单事件原始 FFT 使用非重叠训练窗的首个完整组，沿用 1–20 MHz；它属方法对照，点数另外报告。\n- 均匀选沿取可容纳 80 点的首、尾候选组。信息选沿穷举所有二组组合，在相同 80+80 时间点上构建设计矩阵，分别投影去除每组磁初态，以同单位 pF 的原尺度最小奇异值最大为准，平局按时间顺序。选择只读训练电压及已知磁递推，不使用训练电流结果、测试电压或测试电流。组覆盖数不足则显示不合格。保存候选表、秩与奇异值。单事件日志明确是单个复合组还是单侧沿。\n- 统一以冻结参数对留出换流窗口的原/副边电流相对 L2 和绝对 RMS 为核心。每事件分别计算误差，再对事件取 P95。零电容模型对照。各组磁初态只由沿前电流确定。若信息选沿提高最弱方向但预测没有改善，保留该发现，不按测试数据重选。六系数不参加本次拟合。\n- 已知 30/50/80 pF 合成正对照用于检查选点、磁初态投影和直接频域实现。另与 LAB72 同组选点的求参结果核对，再重跑核对 JSON SHA256。\n\n项目根目录运行 `.\\.venv-gnn\\Scripts\\python.exe LAB84_IW_EVENT_SELECTION_AND_MODULATION_20261202\\analyze.py`。输出逐实验 JSON、评分摘要 CSV。闭环数据来自存档，本轮进行辨识复算。\n\n## TPS 窗口补充协议\n\n原 LAB83 二阈值识别及安静窗在两份 TPS 记录上没有合格测试组。保留按记录、阶段拆分的筛选计数与拒绝原因。TPS 的差模电压还包含桥内移相造成的中间电平。\n\n对 LAB48 的 SPS、TPS 和 TPS 副边母线 +10% 全部统一使用归档门极记录分组。同侧任一器件门极跨过 10 V 识别为指令变化，量化至最接近的 5 ns 样点。相邻门极变化间隔不超过 1.5 µs 则合为一组，使 TPS 的 1 µs 桥内移相纳入同一暂态。沿前状态段为首门极变化前 400–100 ns，评分窗为首变化前 50 ns 至末变化后 600 ns，遇下一组前 50 ns 时提前结束。仅保留全部样点位于对应训练/测试分割内的组。记录相对电压 RMS 和最大单步变化，用于评估沿前段质量；窗口不依据预测质量调整。其余估计、选点、预算和评分同上。原频率对照继续使用原电压选窗。\n",
+  "rates": {
+    "records": {
+      "20k_H0": {
+        "operating": {
+          "peak_A": 8.95996918297059,
+          "primary_volt_seconds_mVs": 8.889955005807746,
+          "primary_abs_power_W": 253.72612102675387,
+          "diff_max_dvdt_V_per_ns": [
+            40.57674082050814,
+            76.43024860354775
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.45926429016965586
+        },
+        "source": {
+          "path": "LAB82B_DAB_RATE_GOAL_EIG_20261201/H0_20k.csv",
+          "sha256": "f01092423a414df0ca56466cc639d018dbab47710fdb63d6c54f1072f666c678",
+          "gates": {}
+        },
+        "voltage_only_windows": {
+          "train": {
+            "accepted": 3,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "spectral": {
+            "accepted": 2,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 275.055,
+                "reason": "no_quiet_pre_interval"
+              }
+            ]
+          },
+          "test": {
+            "accepted": 4,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 300.055,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 325.06,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 350.05,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 375.055,
+                "reason": "no_quiet_pre_interval"
+              }
+            ]
+          }
+        },
+        "window_source": "voltage_hysteresis_and_quiet",
+        "window_counts": {
+          "train": 3,
+          "spectral": 2,
+          "test": 4
+        },
+        "gate_pre_quality": {}
+      },
+      "20k_H2": {
+        "operating": {
+          "peak_A": 6.08475590789268,
+          "primary_volt_seconds_mVs": 9.092318544531452,
+          "primary_abs_power_W": 292.24214334612844,
+          "diff_max_dvdt_V_per_ns": [
+            42.6462766303958,
+            81.92299416855334
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.9295299012189161
+        },
+        "source": {
+          "path": "LAB82B_DAB_RATE_GOAL_EIG_20261201/H2_20k.csv",
+          "sha256": "069fae87a752091289851ef74076aca34c8d496592313105626491a4a423beb0",
+          "gates": {}
+        },
+        "voltage_only_windows": {
+          "train": {
+            "accepted": 3,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "spectral": {
+            "accepted": 1,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "test": {
+            "accepted": 3,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 399.705,
+                "reason": "acquisition_ends_before_settle_or_2us_cap"
+              }
+            ]
+          }
+        },
+        "window_source": "voltage_hysteresis_and_quiet",
+        "window_counts": {
+          "train": 3,
+          "spectral": 1,
+          "test": 3
+        },
+        "gate_pre_quality": {}
+      },
+      "50k_H0": {
+        "operating": {
+          "peak_A": 3.83927242505885,
+          "primary_volt_seconds_mVs": 3.5565708690703555,
+          "primary_abs_power_W": 116.64010771413521,
+          "diff_max_dvdt_V_per_ns": [
+            44.12668525681569,
+            67.22837121159677
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.9727764251186566
+        },
+        "source": {
+          "path": "LAB83_IW_DAB_20_50_100KHZ_20261202/H0_50k.csv",
+          "sha256": "a8d767fb4c9381d65f188a13ce3b2c0f3515eb9b00eaf17151b7120abefbf801",
+          "gates": {}
+        },
+        "voltage_only_windows": {
+          "train": {
+            "accepted": 3,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "spectral": {
+            "accepted": 1,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "test": {
+            "accepted": 3,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 159.91,
+                "reason": "acquisition_ends_before_settle_or_2us_cap"
+              }
+            ]
+          }
+        },
+        "window_source": "voltage_hysteresis_and_quiet",
+        "window_counts": {
+          "train": 3,
+          "spectral": 1,
+          "test": 3
+        },
+        "gate_pre_quality": {}
+      },
+      "50k_H2": {
+        "operating": {
+          "peak_A": 2.81742783777988,
+          "primary_volt_seconds_mVs": 3.635922743041873,
+          "primary_abs_power_W": 134.0870089213078,
+          "diff_max_dvdt_V_per_ns": [
+            45.31431524193059,
+            76.61667287302637
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 1.7448284217563335
+        },
+        "source": {
+          "path": "LAB83_IW_DAB_20_50_100KHZ_20261202/H2_50k.csv",
+          "sha256": "425c56df92fe51699f5dfff7582b6349f32b003bfb975c36ffcd5b8819bb13b0",
+          "gates": {}
+        },
+        "voltage_only_windows": {
+          "train": {
+            "accepted": 3,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "spectral": {
+            "accepted": 1,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "test": {
+            "accepted": 3,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 159.91,
+                "reason": "acquisition_ends_before_settle_or_2us_cap"
+              }
+            ]
+          }
+        },
+        "window_source": "voltage_hysteresis_and_quiet",
+        "window_counts": {
+          "train": 3,
+          "spectral": 1,
+          "test": 3
+        },
+        "gate_pre_quality": {}
+      },
+      "100k_H0": {
+        "operating": {
+          "peak_A": 2.45278661430835,
+          "primary_volt_seconds_mVs": 1.7809132992034067,
+          "primary_abs_power_W": 65.0899506119131,
+          "diff_max_dvdt_V_per_ns": [
+            47.655827544604264,
+            64.16376885131079
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.9199677893743093
+        },
+        "source": {
+          "path": "hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923/LAB38_FOUR_CURRENT_DAB_20261026/closedloop_80us_5ns_four_current.csv",
+          "sha256": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+          "gates": {}
+        },
+        "voltage_only_windows": {
+          "train": {
+            "accepted": 3,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "spectral": {
+            "accepted": 1,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "test": {
+            "accepted": 3,
+            "boundary_rejected": 1,
+            "detector_rejected": [
+              {
+                "center_us": 79.98,
+                "reason": "transition_confirmation_incomplete_at_record_end"
+              }
+            ]
+          }
+        },
+        "window_source": "voltage_hysteresis_and_quiet",
+        "window_counts": {
+          "train": 3,
+          "spectral": 1,
+          "test": 3
+        },
+        "gate_pre_quality": {}
+      },
+      "100k_H2": {
+        "operating": {
+          "peak_A": 2.03418846699722,
+          "primary_volt_seconds_mVs": 1.82084698028456,
+          "primary_abs_power_W": 73.08865228985367,
+          "diff_max_dvdt_V_per_ns": [
+            48.36906304636358,
+            74.88570455506986
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 1.6888087870044581
+        },
+        "source": {
+          "path": "hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923/LAB42_CM_PAPER_PLAN_AUDIT_20261028/closedloop_80us_5ns_four_current_bus110.csv",
+          "sha256": "220fcb8efe7302bbb8da5b8a56281e6babdba9ed9c5d27ab4e1778623dc9c0ef",
+          "gates": {}
+        },
+        "voltage_only_windows": {
+          "train": {
+            "accepted": 3,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "spectral": {
+            "accepted": 1,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "test": {
+            "accepted": 3,
+            "boundary_rejected": 1,
+            "detector_rejected": [
+              {
+                "center_us": 79.98,
+                "reason": "transition_confirmation_incomplete_at_record_end"
+              }
+            ]
+          }
+        },
+        "window_source": "voltage_hysteresis_and_quiet",
+        "window_counts": {
+          "train": 3,
+          "spectral": 1,
+          "test": 3
+        },
+        "gate_pre_quality": {}
+      }
+    },
+    "trains": {
+      "20k_H0": {
+        "fits": {
+          "TD_all": {
+            "time_samples": 1111,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.07129859664511219,
+            "condition": 1.7359848673901022,
+            "capacitors_pF": [
+              3.8450387757881015,
+              7.799927567354794,
+              9.67504600045162
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0,
+              1,
+              2
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ],
+              [
+                "secondary_rise",
+                "primary_rise"
+              ],
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "TD_uniform_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.048796562665772605,
+            "condition": 1.920165410808955,
+            "capacitors_pF": [
+              2.445834165092011,
+              8.655816432487399,
+              6.805902983060095
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0,
+              2
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ],
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "TD_information_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.048814619972537214,
+            "condition": 1.917898581200747,
+            "capacitors_pF": [
+              2.4409743947600697,
+              8.646611419202133,
+              6.875122838899381
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              1,
+              2
+            ],
+            "event_types": [
+              [
+                "secondary_rise",
+                "primary_rise"
+              ],
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "TD_single_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.037277837658947134,
+            "condition": 1.829553418180841,
+            "capacitors_pF": [
+              3.037410234163146,
+              8.102138162129789,
+              8.693307164630891
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "FD_one_group": {
+            "rank": 3,
+            "condition": 1.7573076300898032,
+            "selected_positive_bins": 25,
+            "time_points": 263,
+            "max_voltage_boundary_V_per_s": 119971689157.84613,
+            "time_samples": 263,
+            "capacitors_pF": [
+              11.534336829993974,
+              9.135074567701087,
+              11.71773473354156
+            ],
+            "nonnegative": true,
+            "event_types": [
+              [
+                "secondary_fall"
+              ]
+            ]
+          },
+          "zeroC": {
+            "capacitors_pF": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "time_samples": 0
+          }
+        },
+        "selection": {
+          "training_group_count": 3,
+          "eligible_pair_count": 3,
+          "pair_scores": [
+            {
+              "groups": [
+                0,
+                1
+              ],
+              "min_singular_A_per_pF": 0.04780249008390075
+            },
+            {
+              "groups": [
+                0,
+                2
+              ],
+              "min_singular_A_per_pF": 0.048796562665772605
+            },
+            {
+              "groups": [
+                1,
+                2
+              ],
+              "min_singular_A_per_pF": 0.048814619972537214
+            }
+          ],
+          "group_first_us": [
+            174.75,
+            199.75,
+            224.705
+          ]
+        },
+        "scores": {
+          "20k_H2": {
+            "TD_all": {
+              "channel_pct_p95": [
+                0.755688851423356,
+                0.5630345543450049
+              ],
+              "rms_mA_p95": [
+                39.228503758691666,
+                29.044025351411335
+              ],
+              "increment_ratio_pct_p95": [
+                69.54364127694294,
+                35.78824385413542
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    0.7052753984048288,
+                    0.526024474315208
+                  ],
+                  "rms_mA": [
+                    39.10491257691193,
+                    29.045387625916227
+                  ],
+                  "peak_normalized_pct": [
+                    2.553694819287833,
+                    2.665944866289445
+                  ],
+                  "increment_ratio_pct": [
+                    69.22857911122226,
+                    35.6173218495025
+                  ],
+                  "center_us": 324.70000000000005,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    0.7611149450604536,
+                    0.5671467854594268
+                  ],
+                  "rms_mA": [
+                    39.24223611222275,
+                    29.031764880867293
+                  ],
+                  "peak_normalized_pct": [
+                    2.716711804732368,
+                    2.8616787077560684
+                  ],
+                  "increment_ratio_pct": [
+                    69.56432923523279,
+                    35.80336264352231
+                  ],
+                  "center_us": 349.7,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    0.7068540086894769,
+                    0.5256854889965525
+                  ],
+                  "rms_mA": [
+                    39.076133462697236,
+                    28.938981648014764
+                  ],
+                  "peak_normalized_pct": [
+                    2.566260256343027,
+                    2.679253572268433
+                  ],
+                  "increment_ratio_pct": [
+                    69.35744965233425,
+                    35.65217474965341
+                  ],
+                  "center_us": 374.7,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "TD_uniform_160": {
+              "channel_pct_p95": [
+                0.8162675374591172,
+                0.55494170407425
+              ],
+              "rms_mA_p95": [
+                42.37462959977602,
+                28.613193826311
+              ],
+              "increment_ratio_pct_p95": [
+                75.11886077508747,
+                35.27571004161893
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    0.7625627347147981,
+                    0.5172125407975904
+                  ],
+                  "rms_mA": [
+                    42.281283514041384,
+                    28.558820864766567
+                  ],
+                  "peak_normalized_pct": [
+                    1.9259982460763478,
+                    2.46138722118663
+                  ],
+                  "increment_ratio_pct": [
+                    74.8518021851816,
+                    35.02066240200818
+                  ],
+                  "center_us": 324.70000000000005,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    0.822069820635593,
+                    0.5590878594635331
+                  ],
+                  "rms_mA": [
+                    42.38500138707987,
+                    28.619235266482605
+                  ],
+                  "peak_normalized_pct": [
+                    2.050485161326199,
+                    2.642664773890166
+                  ],
+                  "increment_ratio_pct": [
+                    75.13547858727297,
+                    35.29461136899194
+                  ],
+                  "center_us": 349.7,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    0.7640469888708356,
+                    0.517626305570702
+                  ],
+                  "rms_mA": [
+                    42.23786205052781,
+                    28.495323669736038
+                  ],
+                  "peak_normalized_pct": [
+                    1.9354838058291093,
+                    2.473673093471564
+                  ],
+                  "increment_ratio_pct": [
+                    74.96930046541799,
+                    35.10559809526185
+                  ],
+                  "center_us": 374.7,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "TD_information_160": {
+              "channel_pct_p95": [
+                0.8151502093192685,
+                0.5548697505926135
+              ],
+              "rms_mA_p95": [
+                42.316631824546405,
+                28.609584614420083
+              ],
+              "increment_ratio_pct_p95": [
+                75.01603546606279,
+                35.271142156892644
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    0.76151902670092,
+                    0.5171754798950671
+                  ],
+                  "rms_mA": [
+                    42.223413764535245,
+                    28.556774480364094
+                  ],
+                  "peak_normalized_pct": [
+                    1.9528091715209581,
+                    2.466292447805
+                  ],
+                  "increment_ratio_pct": [
+                    74.74935366227665,
+                    35.0181529938767
+                  ],
+                  "center_us": 324.70000000000005,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    0.8209446604815558,
+                    0.5590139598383647
+                  ],
+                  "rms_mA": [
+                    42.32698938676987,
+                    28.61545240709297
+                  ],
+                  "peak_normalized_pct": [
+                    2.079022112360876,
+                    2.6479170405902464
+                  ],
+                  "increment_ratio_pct": [
+                    75.03264128010173,
+                    35.28994616564959
+                  ],
+                  "center_us": 349.7,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    0.7630001488586826,
+                    0.5175718673808529
+                  ],
+                  "rms_mA": [
+                    42.17999089251483,
+                    28.49232684785305
+                  ],
+                  "peak_normalized_pct": [
+                    1.9624269392404659,
+                    2.4786028496915145
+                  ],
+                  "increment_ratio_pct": [
+                    74.86658313971228,
+                    35.10190607808013
+                  ],
+                  "center_us": 374.7,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "TD_single_160": {
+              "channel_pct_p95": [
+                0.775541007507649,
+                0.5576612042066074
+              ],
+              "rms_mA_p95": [
+                40.259600599103074,
+                28.75587148744262
+              ],
+              "increment_ratio_pct_p95": [
+                71.370732070536,
+                35.44825547389506
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    0.7241242536112583,
+                    0.5205661631963034
+                  ],
+                  "rms_mA": [
+                    40.15001189086702,
+                    28.74399715841409
+                  ],
+                  "peak_normalized_pct": [
+                    2.43827507520027,
+                    2.5959266892614736
+                  ],
+                  "increment_ratio_pct": [
+                    71.07874922457886,
+                    35.24773747963106
+                  ],
+                  "center_us": 324.70000000000005,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    0.7810832018905738,
+                    0.5617828754299745
+                  ],
+                  "rms_mA": [
+                    40.271777122240415,
+                    28.757190857334678
+                  ],
+                  "peak_normalized_pct": [
+                    2.594890917156773,
+                    2.7867125905674035
+                  ],
+                  "increment_ratio_pct": [
+                    71.3893865428039,
+                    35.46474480966448
+                  ],
+                  "center_us": 349.7,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    0.7256612580613258,
+                    0.5204905395628091
+                  ],
+                  "rms_mA": [
+                    40.11583130339158,
+                    28.65299972636721
+                  ],
+                  "peak_normalized_pct": [
+                    2.4502797812268255,
+                    2.608885290734926
+                  ],
+                  "increment_ratio_pct": [
+                    71.20284182012479,
+                    35.299851451970284
+                  ],
+                  "center_us": 374.7,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "FD_one_group": {
+              "channel_pct_p95": [
+                1.000999403798753,
+                0.6358940352461767
+              ],
+              "rms_mA_p95": [
+                51.98956670976191,
+                32.8943278957836
+              ],
+              "increment_ratio_pct_p95": [
+                92.12317721858217,
+                40.41634157344599
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    0.9376891632128542,
+                    0.5959645533501366
+                  ],
+                  "rms_mA": [
+                    51.99139631793698,
+                    32.90725490652384
+                  ],
+                  "peak_normalized_pct": [
+                    7.2383394955274305,
+                    2.8065072145970267
+                  ],
+                  "increment_ratio_pct": [
+                    92.04190102765455,
+                    40.35299181696865
+                  ],
+                  "center_us": 324.70000000000005,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    1.008033874974964,
+                    0.6403306443457367
+                  ],
+                  "rms_mA": [
+                    51.97310023618628,
+                    32.777984799121455
+                  ],
+                  "peak_normalized_pct": [
+                    7.874788148504135,
+                    3.0122397989295457
+                  ],
+                  "increment_ratio_pct": [
+                    92.13220790646302,
+                    40.423380435276805
+                  ],
+                  "center_us": 349.7,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    0.9373448607640853,
+                    0.5949117379664264
+                  ],
+                  "rms_mA": [
+                    51.81807336383298,
+                    32.74988605841446
+                  ],
+                  "peak_normalized_pct": [
+                    7.286416800318615,
+                    2.8205191676514496
+                  ],
+                  "increment_ratio_pct": [
+                    91.97351672073378,
+                    40.34712330196764
+                  ],
+                  "center_us": 374.7,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "zeroC": {
+              "channel_pct_p95": [
+                1.0866196804206127,
+                1.5733419219673397
+              ],
+              "rms_mA_p95": [
+                56.479138075986,
+                81.5106709314129
+              ],
+              "increment_ratio_pct_p95": [
+                100.0,
+                100.0
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    1.0187633596693315,
+                    1.4768782350842458
+                  ],
+                  "rms_mA": [
+                    56.486660681112895,
+                    81.54848853780939
+                  ],
+                  "peak_normalized_pct": [
+                    2.6105070485610233,
+                    14.51853531492657
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 324.70000000000005,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    1.09411670237879,
+                    1.5840601093987945
+                  ],
+                  "rms_mA": [
+                    56.411434629843924,
+                    81.0866989503843
+                  ],
+                  "peak_normalized_pct": [
+                    2.8200668493685686,
+                    15.534554088252925
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 349.7,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    1.0191464827970176,
+                    1.4744836540487978
+                  ],
+                  "rms_mA": [
+                    56.34021097744055,
+                    81.17031247384448
+                  ],
+                  "peak_normalized_pct": [
+                    2.637452313812067,
+                    14.59068121298528
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 374.7,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      "50k_H0": {
+        "fits": {
+          "TD_all": {
+            "time_samples": 924,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.0647663775280449,
+            "condition": 1.799737945122935,
+            "capacitors_pF": [
+              3.991401010666761,
+              8.20687814128466,
+              8.56848384114007
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0,
+              1,
+              2
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ],
+              [
+                "secondary_rise",
+                "primary_rise"
+              ],
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "TD_uniform_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.0456876306500723,
+            "condition": 1.9636880414173192,
+            "capacitors_pF": [
+              2.4772977200080275,
+              9.294150045642285,
+              4.860697059707867
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0,
+              2
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ],
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "TD_information_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.047839714670663516,
+            "condition": 1.9178020557618412,
+            "capacitors_pF": [
+              2.8941193185706293,
+              9.181999243725414,
+              5.349471081680862
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0,
+              1
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ],
+              [
+                "secondary_rise",
+                "primary_rise"
+              ]
+            ]
+          },
+          "TD_single_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.03697665866223381,
+            "condition": 1.8126714325175985,
+            "capacitors_pF": [
+              4.066944599023514,
+              8.176880011180717,
+              8.637911550219496
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "FD_one_group": {
+            "rank": 3,
+            "condition": 1.7227534093935104,
+            "selected_positive_bins": 30,
+            "time_points": 310,
+            "max_voltage_boundary_V_per_s": 145144351001.77078,
+            "time_samples": 310,
+            "capacitors_pF": [
+              4.632747283871505,
+              9.372919700956883,
+              10.182681271338833
+            ],
+            "nonnegative": true,
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "zeroC": {
+            "capacitors_pF": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "time_samples": 0
+          }
+        },
+        "selection": {
+          "training_group_count": 3,
+          "eligible_pair_count": 3,
+          "pair_scores": [
+            {
+              "groups": [
+                0,
+                1
+              ],
+              "min_singular_A_per_pF": 0.047839714670663516
+            },
+            {
+              "groups": [
+                0,
+                2
+              ],
+              "min_singular_A_per_pF": 0.0456876306500723
+            },
+            {
+              "groups": [
+                1,
+                2
+              ],
+              "min_singular_A_per_pF": 0.04651686319008984
+            }
+          ],
+          "group_first_us": [
+            69.935,
+            79.935,
+            89.925
+          ]
+        },
+        "scores": {
+          "50k_H2": {
+            "TD_all": {
+              "channel_pct_p95": [
+                2.349981609695411,
+                1.7587643132039787
+              ],
+              "rms_mA_p95": [
+                47.192006687451034,
+                34.92443226695825
+              ],
+              "increment_ratio_pct_p95": [
+                84.727557714916,
+                36.3910916142722
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    2.055180744974948,
+                    1.496128242094799
+                  ],
+                  "rms_mA": [
+                    47.19206543064541,
+                    34.885216096124424
+                  ],
+                  "peak_normalized_pct": [
+                    6.280594293772904,
+                    5.86441303621177
+                  ],
+                  "increment_ratio_pct": [
+                    84.68613356323905,
+                    36.30786049706468
+                  ],
+                  "center_us": 129.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.3806573257266153,
+                    1.7864550579355725
+                  ],
+                  "rms_mA": [
+                    47.18099078014018,
+                    34.92878961927312
+                  ],
+                  "peak_normalized_pct": [
+                    7.235945145870527,
+                    6.853638682647817
+                  ],
+                  "increment_ratio_pct": [
+                    84.7320453207763,
+                    36.400108640559004
+                  ],
+                  "center_us": 139.91,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.0739001654145754,
+                    1.5095476106196348
+                  ],
+                  "rms_mA": [
+                    47.191477998701714,
+                    34.884470868201355
+                  ],
+                  "peak_normalized_pct": [
+                    6.336017770338367,
+                    5.910504324423474
+                  ],
+                  "increment_ratio_pct": [
+                    84.68716926217333,
+                    36.309938377690955
+                  ],
+                  "center_us": 149.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "TD_uniform_160": {
+              "channel_pct_p95": [
+                2.4034911308101865,
+                1.6823452284208877
+              ],
+              "rms_mA_p95": [
+                48.27798313386592,
+                33.40693848752558
+              ],
+              "increment_ratio_pct_p95": [
+                86.6570779345889,
+                34.80986293988564
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    2.1024753352348124,
+                    1.4310708347160082
+                  ],
+                  "rms_mA": [
+                    48.27806694341566,
+                    33.368272794603016
+                  ],
+                  "peak_normalized_pct": [
+                    4.181955582914149,
+                    5.2599829729758225
+                  ],
+                  "increment_ratio_pct": [
+                    86.63496263696335,
+                    34.729055148064276
+                  ],
+                  "center_us": 129.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.434810688423285,
+                    1.7088387496030932
+                  ],
+                  "rms_mA": [
+                    48.25422768765073,
+                    33.41123467562809
+                  ],
+                  "peak_normalized_pct": [
+                    4.766849295684582,
+                    6.148972549959709
+                  ],
+                  "increment_ratio_pct": [
+                    86.65946474931005,
+                    34.818629138440315
+                  ],
+                  "center_us": 139.91,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.121615112292298,
+                    1.4439035377810383
+                  ],
+                  "rms_mA": [
+                    48.27722884791829,
+                    33.36748741534548
+                  ],
+                  "peak_normalized_pct": [
+                    4.216186134551069,
+                    5.301273554376089
+                  ],
+                  "increment_ratio_pct": [
+                    86.6355966020986,
+                    34.73096715289354
+                  ],
+                  "center_us": 149.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "TD_information_160": {
+              "channel_pct_p95": [
+                2.3839882241912886,
+                1.6892147558277901
+              ],
+              "rms_mA_p95": [
+                47.88301972683649,
+                33.54335217728631
+              ],
+              "increment_ratio_pct_p95": [
+                85.95383574537574,
+                34.95200368205422
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    2.085274351224616,
+                    1.4369189942365905
+                  ],
+                  "rms_mA": [
+                    47.883089535776236,
+                    33.50463430620342
+                  ],
+                  "peak_normalized_pct": [
+                    4.185175274230702,
+                    5.339489980106358
+                  ],
+                  "increment_ratio_pct": [
+                    85.92617591206418,
+                    34.87097758095718
+                  ],
+                  "center_us": 129.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.4150687611625328,
+                    1.7158160106477902
+                  ],
+                  "rms_mA": [
+                    47.862972853111515,
+                    33.54765416296218
+                  ],
+                  "peak_normalized_pct": [
+                    4.831713189406039,
+                    6.24166741912014
+                  ],
+                  "increment_ratio_pct": [
+                    85.95681264675808,
+                    34.960795077019256
+                  ],
+                  "center_us": 139.91,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.10426339145009,
+                    1.4498034624477905
+                  ],
+                  "rms_mA": [
+                    47.882391446378776,
+                    33.503830084310664
+                  ],
+                  "peak_normalized_pct": [
+                    4.222565999966583,
+                    5.381412184093164
+                  ],
+                  "increment_ratio_pct": [
+                    85.92704363293468,
+                    34.87288112736888
+                  ],
+                  "center_us": 149.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "TD_single_160": {
+              "channel_pct_p95": [
+                2.3523111026364774,
+                1.7607413579368378
+              ],
+              "rms_mA_p95": [
+                47.2381213137861,
+                34.96369060394558
+              ],
+              "increment_ratio_pct_p95": [
+                84.81153188758195,
+                36.43199952810819
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    2.057188866196135,
+                    1.497810540244506
+                  ],
+                  "rms_mA": [
+                    47.238176892274566,
+                    34.924442235194206
+                  ],
+                  "peak_normalized_pct": [
+                    6.416811246369199,
+                    5.875783812925849
+                  ],
+                  "increment_ratio_pct": [
+                    84.76888055391828,
+                    36.34868630652104
+                  ],
+                  "center_us": 129.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.383020336993774,
+                    1.78846313341049
+                  ],
+                  "rms_mA": [
+                    47.227822053000985,
+                    34.96805153380684
+                  ],
+                  "peak_normalized_pct": [
+                    7.392435440040219,
+                    6.866894285397088
+                  ],
+                  "increment_ratio_pct": [
+                    84.81614930987993,
+                    36.441024400023956
+                  ],
+                  "center_us": 139.91,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.075927993420807,
+                    1.51124537867397
+                  ],
+                  "rms_mA": [
+                    47.23762110738993,
+                    34.92370496709017
+                  ],
+                  "peak_normalized_pct": [
+                    6.473417248447182,
+                    5.921965372058766
+                  ],
+                  "increment_ratio_pct": [
+                    84.76997508690017,
+                    36.35077568086631
+                  ],
+                  "center_us": 149.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "FD_one_group": {
+              "channel_pct_p95": [
+                2.385746558664557,
+                1.9394198004384486
+              ],
+              "rms_mA_p95": [
+                47.90602869448747,
+                38.5122788109845
+              ],
+              "increment_ratio_pct_p95": [
+                86.016951711049,
+                40.12944851475856
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    2.0862756582388218,
+                    1.6508500108602846
+                  ],
+                  "rms_mA": [
+                    47.906082037163806,
+                    38.492862945034425
+                  ],
+                  "peak_normalized_pct": [
+                    7.491210634608127,
+                    6.118552943714376
+                  ],
+                  "increment_ratio_pct": [
+                    85.96743594223435,
+                    40.06262979968199
+                  ],
+                  "center_us": 129.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.4169093909940993,
+                    1.9698452187126436
+                  ],
+                  "rms_mA": [
+                    47.89945132406755,
+                    38.514436129423395
+                  ],
+                  "peak_normalized_pct": [
+                    8.625324700454339,
+                    7.150069371898369
+                  ],
+                  "increment_ratio_pct": [
+                    86.0223241038761,
+                    40.13679473643487
+                  ],
+                  "center_us": 139.91,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.105281067698678,
+                    1.6655910359706936
+                  ],
+                  "rms_mA": [
+                    47.90554861040043,
+                    38.49051302781163
+                  ],
+                  "peak_normalized_pct": [
+                    7.557070465855409,
+                    6.1666698676948775
+                  ],
+                  "increment_ratio_pct": [
+                    85.96860017560512,
+                    40.0633325196717
+                  ],
+                  "center_us": 149.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "zeroC": {
+              "channel_pct_p95": [
+                2.7735569200183336,
+                4.832785539150193
+              ],
+              "rms_mA_p95": [
+                55.72570973314571,
+                96.08096281382902
+              ],
+              "increment_ratio_pct_p95": [
+                100.0,
+                100.0
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    2.426820848350869,
+                    4.120673103874446
+                  ],
+                  "rms_mA": [
+                    55.72584724913071,
+                    96.08171789396604
+                  ],
+                  "peak_normalized_pct": [
+                    5.18524389632979,
+                    32.15397847275833
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 129.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.809630425789897,
+                    4.907828917700003
+                  ],
+                  "rms_mA": [
+                    55.68258219369503,
+                    95.95792684078295
+                  ],
+                  "peak_normalized_pct": [
+                    5.91168844048437,
+                    37.44482848238846
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 139.91,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    2.4488953680742647,
+                    4.157395132201904
+                  ],
+                  "rms_mA": [
+                    55.724472089280745,
+                    96.07416709259574
+                  ],
+                  "peak_normalized_pct": [
+                    5.22774485747543,
+                    32.39961642440318
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 149.91,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      "100k_H0": {
+        "fits": {
+          "TD_all": {
+            "time_samples": 955,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.08101360225613058,
+            "condition": 1.6338429884661323,
+            "capacitors_pF": [
+              5.8533158611672675,
+              7.350642002663082,
+              11.672961576515972
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0,
+              1,
+              2
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ],
+              [
+                "secondary_rise",
+                "primary_rise"
+              ],
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "TD_uniform_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.05614099636630938,
+            "condition": 1.7565040368351856,
+            "capacitors_pF": [
+              4.543185619114347,
+              7.60834649780428,
+              10.80761110548806
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0,
+              2
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ],
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "TD_information_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.05614099636630938,
+            "condition": 1.7565040368351856,
+            "capacitors_pF": [
+              4.543185619114347,
+              7.60834649780428,
+              10.80761110548806
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0,
+              2
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ],
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "TD_single_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.04610701526547973,
+            "condition": 1.6392310280240923,
+            "capacitors_pF": [
+              5.834410079914246,
+              7.307296000322709,
+              11.720131789056824
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0
+            ],
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "FD_one_group": {
+            "rank": 3,
+            "condition": 1.6767392907991565,
+            "selected_positive_bins": 30,
+            "time_points": 318,
+            "max_voltage_boundary_V_per_s": 141579328276.88416,
+            "time_samples": 318,
+            "capacitors_pF": [
+              8.8461989514973,
+              8.91309308312051,
+              12.035121841703297
+            ],
+            "nonnegative": true,
+            "event_types": [
+              [
+                "secondary_fall",
+                "primary_fall"
+              ]
+            ]
+          },
+          "zeroC": {
+            "capacitors_pF": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "time_samples": 0
+          }
+        },
+        "selection": {
+          "training_group_count": 3,
+          "eligible_pair_count": 3,
+          "pair_scores": [
+            {
+              "groups": [
+                0,
+                1
+              ],
+              "min_singular_A_per_pF": 0.055451098719006414
+            },
+            {
+              "groups": [
+                0,
+                2
+              ],
+              "min_singular_A_per_pF": 0.05614099636630938
+            },
+            {
+              "groups": [
+                1,
+                2
+              ],
+              "min_singular_A_per_pF": 0.056130515005980174
+            }
+          ],
+          "group_first_us": [
+            34.995,
+            39.995,
+            44.98500000000001
+          ]
+        },
+        "scores": {
+          "100k_H2": {
+            "TD_all": {
+              "channel_pct_p95": [
+                5.184094926287204,
+                3.944260631740976
+              ],
+              "rms_mA_p95": [
+                47.85167873683296,
+                35.43735780686535
+              ],
+              "increment_ratio_pct_p95": [
+                57.445102756679006,
+                36.83746535238875
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    4.017242810018976,
+                    2.85676329700176
+                  ],
+                  "rms_mA": [
+                    47.79336722744787,
+                    35.39785208548703
+                  ],
+                  "peak_normalized_pct": [
+                    12.174186686470756,
+                    9.165234042652086
+                  ],
+                  "increment_ratio_pct": [
+                    57.404965379416005,
+                    36.76323466328872
+                  ],
+                  "center_us": 64.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    5.309416810559933,
+                    4.062419428670631
+                  ],
+                  "rms_mA": [
+                    47.85215795480358,
+                    35.440912617290074
+                  ],
+                  "peak_normalized_pct": [
+                    15.43770930477745,
+                    11.577631027092998
+                  ],
+                  "increment_ratio_pct": [
+                    57.44710017507044,
+                    36.84499124547548
+                  ],
+                  "center_us": 69.98,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    4.056197967832646,
+                    2.8808314593740816
+                  ],
+                  "rms_mA": [
+                    47.8473657750974,
+                    35.40536451304287
+                  ],
+                  "peak_normalized_pct": [
+                    12.253276704317207,
+                    9.2168108282324
+                  ],
+                  "increment_ratio_pct": [
+                    57.42712599115614,
+                    36.769732314608184
+                  ],
+                  "center_us": 74.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "TD_uniform_160": {
+              "channel_pct_p95": [
+                5.353415684423722,
+                3.849868482741095
+              ],
+              "rms_mA_p95": [
+                49.420811298189435,
+                34.58925031073041
+              ],
+              "increment_ratio_pct_p95": [
+                59.3216739952361,
+                35.955849803088924
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    4.149094197719689,
+                    2.788192523035026
+                  ],
+                  "rms_mA": [
+                    49.36201071997279,
+                    34.5481988724227
+                  ],
+                  "peak_normalized_pct": [
+                    10.364455067063801,
+                    8.961925201500641
+                  ],
+                  "increment_ratio_pct": [
+                    59.28907463149073,
+                    35.880808227389004
+                  ],
+                  "center_us": 64.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    5.482723224512205,
+                    3.965211303432867
+                  ],
+                  "rms_mA": [
+                    49.41411592324384,
+                    34.59286018628604
+                  ],
+                  "peak_normalized_pct": [
+                    12.897030062945454,
+                    11.32131889884449
+                  ],
+                  "increment_ratio_pct": [
+                    59.32224979668179,
+                    35.96334113862116
+                  ],
+                  "center_us": 69.98,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    4.189647823627376,
+                    2.8117830965151467
+                  ],
+                  "rms_mA": [
+                    49.421555228738946,
+                    34.55676143072975
+                  ],
+                  "peak_normalized_pct": [
+                    10.439784251619315,
+                    9.01230188046885
+                  ],
+                  "increment_ratio_pct": [
+                    59.31649178222489,
+                    35.888427783298816
+                  ],
+                  "center_us": 74.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "TD_information_160": {
+              "channel_pct_p95": [
+                5.353415684423722,
+                3.849868482741095
+              ],
+              "rms_mA_p95": [
+                49.420811298189435,
+                34.58925031073041
+              ],
+              "increment_ratio_pct_p95": [
+                59.3216739952361,
+                35.955849803088924
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    4.149094197719689,
+                    2.788192523035026
+                  ],
+                  "rms_mA": [
+                    49.36201071997279,
+                    34.5481988724227
+                  ],
+                  "peak_normalized_pct": [
+                    10.364455067063801,
+                    8.961925201500641
+                  ],
+                  "increment_ratio_pct": [
+                    59.28907463149073,
+                    35.880808227389004
+                  ],
+                  "center_us": 64.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    5.482723224512205,
+                    3.965211303432867
+                  ],
+                  "rms_mA": [
+                    49.41411592324384,
+                    34.59286018628604
+                  ],
+                  "peak_normalized_pct": [
+                    12.897030062945454,
+                    11.32131889884449
+                  ],
+                  "increment_ratio_pct": [
+                    59.32224979668179,
+                    35.96334113862116
+                  ],
+                  "center_us": 69.98,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    4.189647823627376,
+                    2.8117830965151467
+                  ],
+                  "rms_mA": [
+                    49.421555228738946,
+                    34.55676143072975
+                  ],
+                  "peak_normalized_pct": [
+                    10.439784251619315,
+                    9.01230188046885
+                  ],
+                  "increment_ratio_pct": [
+                    59.31649178222489,
+                    35.888427783298816
+                  ],
+                  "center_us": 74.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "TD_single_160": {
+              "channel_pct_p95": [
+                5.182234615629396,
+                3.9499767316988983
+              ],
+              "rms_mA_p95": [
+                47.83451253930403,
+                35.48871523902908
+              ],
+              "increment_ratio_pct_p95": [
+                57.42449503041918,
+                36.89085188082381
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    4.0158174495263825,
+                    2.860911242256985
+                  ],
+                  "rms_mA": [
+                    47.776409632232536,
+                    35.44924883675348
+                  ],
+                  "peak_normalized_pct": [
+                    12.120728212290814,
+                    9.1765415787812
+                  ],
+                  "increment_ratio_pct": [
+                    57.384597486908625,
+                    36.81661391418722
+                  ],
+                  "center_us": 64.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    5.307509388247081,
+                    4.068306480828829
+                  ],
+                  "rms_mA": [
+                    47.83496693796356,
+                    35.492271790013504
+                  ],
+                  "peak_normalized_pct": [
+                    15.370008964152625,
+                    11.591882435445013
+                  ],
+                  "increment_ratio_pct": [
+                    57.426462149352695,
+                    36.89838513772097
+                  ],
+                  "center_us": 69.98,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    4.054761662070229,
+                    2.885008989529522
+                  ],
+                  "rms_mA": [
+                    47.8304229513683,
+                    35.456706280169264
+                  ],
+                  "peak_normalized_pct": [
+                    12.199424358038964,
+                    9.228184990042234
+                  ],
+                  "increment_ratio_pct": [
+                    57.40679096001754,
+                    36.823052568749375
+                  ],
+                  "center_us": 74.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "FD_one_group": {
+              "channel_pct_p95": [
+                5.491568613308227,
+                4.276274051769636
+              ],
+              "rms_mA_p95": [
+                50.68900426393742,
+                38.420782567016005
+              ],
+              "increment_ratio_pct_p95": [
+                60.851263377780406,
+                39.93876174907398
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    4.254212683187691,
+                    3.098600376629491
+                  ],
+                  "rms_mA": [
+                    50.61261134730745,
+                    38.39442977970237
+                  ],
+                  "peak_normalized_pct": [
+                    22.33676396088709,
+                    9.23748391846702
+                  ],
+                  "increment_ratio_pct": [
+                    60.791180255770584,
+                    39.875397759884684
+                  ],
+                  "center_us": 64.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    5.624644347474406,
+                    4.40424263378892
+                  ],
+                  "rms_mA": [
+                    50.69320781514489,
+                    38.42300901473755
+                  ],
+                  "peak_normalized_pct": [
+                    28.28531904333313,
+                    11.668947060863111
+                  ],
+                  "increment_ratio_pct": [
+                    60.8578152379846,
+                    39.94523070159808
+                  ],
+                  "center_us": 69.98,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    4.2938870058126275,
+                    3.12455681359608
+                  ],
+                  "rms_mA": [
+                    50.65117230307018,
+                    38.40074453752206
+                  ],
+                  "peak_normalized_pct": [
+                    22.490932345757287,
+                    9.28949415303901
+                  ],
+                  "increment_ratio_pct": [
+                    60.792296635942634,
+                    39.8805411763571
+                  ],
+                  "center_us": 74.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            },
+            "zeroC": {
+              "channel_pct_p95": [
+                9.024365011158205,
+                10.706612042348791
+              ],
+              "rms_mA_p95": [
+                83.31634286434522,
+                96.28908527339507
+              ],
+              "increment_ratio_pct_p95": [
+                100.0,
+                100.0
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    6.998075486096294,
+                    7.770707129464008
+                  ],
+                  "rms_mA": [
+                    83.25650387829583,
+                    96.28601076508335
+                  ],
+                  "peak_normalized_pct": [
+                    17.125415612166773,
+                    45.85321622533621
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 64.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    9.242271227580588,
+                    11.025703335373954
+                  ],
+                  "rms_mA": [
+                    83.29777797134025,
+                    96.18922795006006
+                  ],
+                  "peak_normalized_pct": [
+                    21.51165528826958,
+                    57.73436876068437
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 69.98,
+                  "event_types": [
+                    "secondary_rise",
+                    "primary_rise"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    7.06320906335676,
+                    7.834790405122315
+                  ],
+                  "rms_mA": [
+                    83.31840563023466,
+                    96.2894268854297
+                  ],
+                  "peak_normalized_pct": [
+                    17.259303442633723,
+                    46.10915895956908
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 74.98,
+                  "event_types": [
+                    "secondary_fall",
+                    "primary_fall"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "modulation": {
+    "records": {
+      "SPS": {
+        "operating": {
+          "peak_A": 2.49737524858434,
+          "primary_volt_seconds_mVs": 1.760259714321644,
+          "primary_abs_power_W": 152.74716021354976,
+          "diff_max_dvdt_V_per_ns": [
+            26.15807813251525,
+            121.61865668400328
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 4.25918113143799
+        },
+        "source": {
+          "path": "hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923/LAB48_TPS_MATCHED_DEADTIME_20261101/sps_80us.csv",
+          "sha256": "eccfa1996953995d15985a67c969f32f404f3a6031572d47fb14fd1a0a43fc24",
+          "gates": {
+            "sps_gates_p.csv": "eb7fc215c618993b18d5cada22400126cab889230aded6da28488bfa55e8a042",
+            "sps_gates_s.csv": "671baf9d252b91807f192bb6085e69c43a6c51f1088cc6250d9a33e11e98cc70"
+          }
+        },
+        "voltage_only_windows": {
+          "train": {
+            "accepted": 3,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "spectral": {
+            "accepted": 1,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          },
+          "test": {
+            "accepted": 3,
+            "boundary_rejected": 1,
+            "detector_rejected": []
+          }
+        },
+        "window_source": "archived_gate_commands",
+        "window_counts": {
+          "train": 3,
+          "spectral": 1,
+          "test": 3
+        },
+        "gate_pre_quality": {
+          "train": [
+            {
+              "pre_voltage_std_pct": [
+                0.09244249864717713,
+                0.0005521252435311821
+              ],
+              "pre_max_voltage_step_pct": [
+                0.013672374321800834,
+                3.183107429249964e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.09533897807865906,
+                0.0005508600531344507
+              ],
+              "pre_max_voltage_step_pct": [
+                0.014099357785277059,
+                3.207896777122272e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.09029046181638048,
+                0.0005523415804395622
+              ],
+              "pre_max_voltage_step_pct": [
+                0.013683022321380566,
+                3.183519189112035e-05
+              ]
+            }
+          ],
+          "spectral": [
+            {
+              "pre_voltage_std_pct": [
+                0.09057342731399613,
+                0.0005523138423948288
+              ],
+              "pre_max_voltage_step_pct": [
+                0.01372805115021915,
+                3.183490056209386e-05
+              ]
+            }
+          ],
+          "test": [
+            {
+              "pre_voltage_std_pct": [
+                0.09306547606849924,
+                0.0005522912352651867
+              ],
+              "pre_max_voltage_step_pct": [
+                0.013954638092555099,
+                3.1843085515496356e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.09041484702992217,
+                0.0005509154981200538
+              ],
+              "pre_max_voltage_step_pct": [
+                0.013689099403783768,
+                3.204234919007332e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.09053476086532847,
+                0.0005522782112285072
+              ],
+              "pre_max_voltage_step_pct": [
+                0.01371809530220478,
+                3.183263767619288e-05
+              ]
+            }
+          ]
+        }
+      },
+      "TPS": {
+        "operating": {
+          "peak_A": 2.52936026815182,
+          "primary_volt_seconds_mVs": 1.435522968737241,
+          "primary_abs_power_W": 146.0606554066378,
+          "diff_max_dvdt_V_per_ns": [
+            23.640346039123514,
+            60.84468120499969
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.04008279397367856
+        },
+        "source": {
+          "path": "hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923/LAB48_TPS_MATCHED_DEADTIME_20261101/tps_80us.csv",
+          "sha256": "8ed37d1c1988c5e0871ac36acfd831a15085328ff99447f3658ed2b0cc310289",
+          "gates": {
+            "tps_gates_p.csv": "c6b158e70fb98f405b9e8f877ec19ba66bc07a6f8586b1c2790343504e2c7865",
+            "tps_gates_s.csv": "13beabd78b63445c864d3906bc02ecd32e09af424a22562ff50bb7d5ad91368c"
+          }
+        },
+        "voltage_only_windows": {
+          "train": {
+            "accepted": 0,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 31.182499999999997,
+                "reason": "pre_interval_shorter_than_100ns"
+              },
+              {
+                "center_us": 36.18,
+                "reason": "pre_interval_shorter_than_100ns"
+              },
+              {
+                "center_us": 41.1775,
+                "reason": "pre_interval_shorter_than_100ns"
+              },
+              {
+                "center_us": 46.2275,
+                "reason": "no_quiet_pre_interval"
+              }
+            ]
+          },
+          "spectral": {
+            "accepted": 0,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 51.2275,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 56.2275,
+                "reason": "no_quiet_pre_interval"
+              }
+            ]
+          },
+          "test": {
+            "accepted": 0,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 61.18,
+                "reason": "pre_interval_shorter_than_100ns"
+              },
+              {
+                "center_us": 66.18,
+                "reason": "pre_interval_shorter_than_100ns"
+              },
+              {
+                "center_us": 71.18,
+                "reason": "pre_interval_shorter_than_100ns"
+              },
+              {
+                "center_us": 76.18,
+                "reason": "pre_interval_shorter_than_100ns"
+              }
+            ]
+          }
+        },
+        "window_source": "archived_gate_commands",
+        "window_counts": {
+          "train": 3,
+          "spectral": 1,
+          "test": 3
+        },
+        "gate_pre_quality": {
+          "train": [
+            {
+              "pre_voltage_std_pct": [
+                0.574293603305609,
+                0.0005563083769930547
+              ],
+              "pre_max_voltage_step_pct": [
+                0.071133100132664,
+                3.3021477710341595e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.5647005214812447,
+                0.0005607483302059681
+              ],
+              "pre_max_voltage_step_pct": [
+                0.07022731741954368,
+                3.3541787383752745e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.5655947599053681,
+                0.0005575320381144246
+              ],
+              "pre_max_voltage_step_pct": [
+                0.0711374752240754,
+                3.3027301213139874e-05
+              ]
+            }
+          ],
+          "spectral": [
+            {
+              "pre_voltage_std_pct": [
+                0.556588803671213,
+                0.0005558944307313846
+              ],
+              "pre_max_voltage_step_pct": [
+                0.06966435040386082,
+                3.298886710054098e-05
+              ]
+            }
+          ],
+          "test": [
+            {
+              "pre_voltage_std_pct": [
+                0.5597401166761528,
+                0.0005564271755182837
+              ],
+              "pre_max_voltage_step_pct": [
+                0.07023270296363864,
+                3.299422708870889e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.5603812205968902,
+                0.0005609658826169722
+              ],
+              "pre_max_voltage_step_pct": [
+                0.07029341780362346,
+                3.350389258593109e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.5606091111538701,
+                0.0005564360162428225
+              ],
+              "pre_max_voltage_step_pct": [
+                0.07032971455501862,
+                3.299639835611685e-05
+              ]
+            }
+          ]
+        }
+      },
+      "TPS_bus110": {
+        "operating": {
+          "peak_A": 2.16729933389264,
+          "primary_volt_seconds_mVs": 1.467152744555015,
+          "primary_abs_power_W": 147.76171138956036,
+          "diff_max_dvdt_V_per_ns": [
+            32.07990417315849,
+            66.79221144257492
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.7412369345295583
+        },
+        "source": {
+          "path": "hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923/LAB48_TPS_MATCHED_DEADTIME_20261101/tps_bus110_80us.csv",
+          "sha256": "1c12829a52b309e2e5446f4b0fb1716ab4361f27e989ff42332dba188b99525c",
+          "gates": {
+            "tps_bus110_gates_p.csv": "b8dfde588fad12ce1e878795c4aa12ecdb16af27fdda7ba837cdb93557485a71",
+            "tps_bus110_gates_s.csv": "494acfbea9f8d96078a1d9a67cc6d26bae6cf4a4554fc092b8f69068d8016535"
+          }
+        },
+        "voltage_only_windows": {
+          "train": {
+            "accepted": 0,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 31.23,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 36.230000000000004,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 41.22500000000001,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 46.2275,
+                "reason": "no_quiet_pre_interval"
+              }
+            ]
+          },
+          "spectral": {
+            "accepted": 0,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 51.2275,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 56.2275,
+                "reason": "no_quiet_pre_interval"
+              }
+            ]
+          },
+          "test": {
+            "accepted": 0,
+            "boundary_rejected": 0,
+            "detector_rejected": [
+              {
+                "center_us": 61.227500000000006,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 66.22749999999999,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 71.22749999999999,
+                "reason": "no_quiet_pre_interval"
+              },
+              {
+                "center_us": 76.22749999999999,
+                "reason": "no_quiet_pre_interval"
+              }
+            ]
+          }
+        },
+        "window_source": "archived_gate_commands",
+        "window_counts": {
+          "train": 3,
+          "spectral": 1,
+          "test": 3
+        },
+        "gate_pre_quality": {
+          "train": [
+            {
+              "pre_voltage_std_pct": [
+                0.5652721148504255,
+                0.00031082950832691934
+              ],
+              "pre_max_voltage_step_pct": [
+                0.07043577318822825,
+                1.9129462917906074e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.5562313114939443,
+                0.0003155866400869395
+              ],
+              "pre_max_voltage_step_pct": [
+                0.06961944848131685,
+                1.9559202551521034e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.5596906358630164,
+                0.0003122373844033098
+              ],
+              "pre_max_voltage_step_pct": [
+                0.0703716870372055,
+                1.9135913480480232e-05
+              ]
+            }
+          ],
+          "spectral": [
+            {
+              "pre_voltage_std_pct": [
+                0.548952452436783,
+                0.0003112694764320252
+              ],
+              "pre_max_voltage_step_pct": [
+                0.06887658195763142,
+                1.912348926232716e-05
+              ]
+            }
+          ],
+          "test": [
+            {
+              "pre_voltage_std_pct": [
+                0.5500908738210756,
+                0.0003116690158583182
+              ],
+              "pre_max_voltage_step_pct": [
+                0.0691114841618915,
+                1.911872915650057e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.5505902784858164,
+                0.00031545049307242815
+              ],
+              "pre_max_voltage_step_pct": [
+                0.06922272156957093,
+                1.949927722381362e-05
+              ]
+            },
+            {
+              "pre_voltage_std_pct": [
+                0.550592976704495,
+                0.0003117471222132804
+              ],
+              "pre_max_voltage_step_pct": [
+                0.06918537479298073,
+                1.9120917040427726e-05
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "trains": {
+      "SPS": {
+        "fits": {
+          "TD_all": {
+            "time_samples": 727,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.07576031695795339,
+            "condition": 1.976957759198905,
+            "capacitors_pF": [
+              8.921020822747256,
+              8.10012981361761,
+              7.0221536630625945
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0,
+              1,
+              2
+            ],
+            "event_types": [
+              [
+                "primary_gates",
+                "secondary_gates"
+              ],
+              [
+                "primary_gates",
+                "secondary_gates"
+              ],
+              [
+                "primary_gates",
+                "secondary_gates"
+              ]
+            ]
+          },
+          "TD_uniform_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.0005968192478172985,
+            "condition": 2.1093157772172777,
+            "capacitors_pF": [
+              6.563615796972064,
+              21.25635370374191,
+              11.563541807723757
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0,
+              2
+            ],
+            "event_types": [
+              [
+                "primary_gates",
+                "secondary_gates"
+              ],
+              [
+                "primary_gates",
+                "secondary_gates"
+              ]
+            ]
+          },
+          "TD_information_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.0009993499832985822,
+            "condition": 2.0928225623281413,
+            "capacitors_pF": [
+              6.525776409480407,
+              11.380728805045944,
+              11.738442059111998
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              1,
+              2
+            ],
+            "event_types": [
+              [
+                "primary_gates",
+                "secondary_gates"
+              ],
+              [
+                "primary_gates",
+                "secondary_gates"
+              ]
+            ]
+          },
+          "TD_single_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.04212087869472137,
+            "condition": 2.0110914593521563,
+            "capacitors_pF": [
+              8.040429871672751,
+              8.582092550421446,
+              5.443314865416502
+            ],
+            "nonnegative": true,
+            "group_indices": [
+              0
+            ],
+            "event_types": [
+              [
+                "primary_gates",
+                "secondary_gates"
+              ]
+            ]
+          },
+          "FD_one_group": {
+            "rank": 3,
+            "condition": 1.6831544148610242,
+            "selected_positive_bins": 23,
+            "time_points": 241,
+            "max_voltage_boundary_V_per_s": 142571875200.816,
+            "time_samples": 241,
+            "capacitors_pF": [
+              7.16265814775605,
+              10.272608752329504,
+              12.024634957239826
+            ],
+            "nonnegative": true,
+            "event_types": [
+              [
+                "primary_gates",
+                "secondary_gates"
+              ]
+            ]
+          },
+          "zeroC": {
+            "capacitors_pF": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "time_samples": 0
+          }
+        },
+        "selection": {
+          "training_group_count": 3,
+          "eligible_pair_count": 3,
+          "pair_scores": [
+            {
+              "groups": [
+                0,
+                1
+              ],
+              "min_singular_A_per_pF": 0.000996509198314176
+            },
+            {
+              "groups": [
+                0,
+                2
+              ],
+              "min_singular_A_per_pF": 0.0005968192478172985
+            },
+            {
+              "groups": [
+                1,
+                2
+              ],
+              "min_singular_A_per_pF": 0.0009993499832985822
+            }
+          ],
+          "group_first_us": [
+            35.00000000000001,
+            40.0,
+            45.0
+          ]
+        },
+        "scores": {
+          "SPS": {
+            "TD_all": {
+              "channel_pct_p95": [
+                3.1797917234979485,
+                2.5688959543272545
+              ],
+              "rms_mA_p95": [
+                38.57075711296672,
+                31.064467900271104
+              ],
+              "increment_ratio_pct_p95": [
+                71.09993226207921,
+                31.474579632410077
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    3.178100238873645,
+                    2.4647668088845758
+                  ],
+                  "rms_mA": [
+                    38.504380284143856,
+                    31.02380324929411
+                  ],
+                  "peak_normalized_pct": [
+                    4.740983649783071,
+                    8.814482756172836
+                  ],
+                  "increment_ratio_pct": [
+                    71.0345054216219,
+                    31.416815711682965
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    3.135249895474787,
+                    2.580465859376441
+                  ],
+                  "rms_mA": [
+                    38.57127015107907,
+                    31.066894218803736
+                  ],
+                  "peak_normalized_pct": [
+                    4.690082797869686,
+                    9.069093987044997
+                  ],
+                  "increment_ratio_pct": [
+                    71.0813994508167,
+                    31.479393636631443
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    3.179979666233982,
+                    2.4638744185783397
+                  ],
+                  "rms_mA": [
+                    38.566139769955555,
+                    31.042631033477424
+                  ],
+                  "peak_normalized_pct": [
+                    4.744078613666423,
+                    8.807549402216951
+                  ],
+                  "increment_ratio_pct": [
+                    71.10199146333059,
+                    31.4312535944178
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_uniform_160": {
+              "channel_pct_p95": [
+                3.4126596254492756,
+                11.42723339109906
+              ],
+              "rms_mA_p95": [
+                41.38889257101108,
+                138.1772335272839
+              ],
+              "increment_ratio_pct_p95": [
+                76.3028270643414,
+                140.0027680261351
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    3.4120561144629358,
+                    10.97595362686665
+                  ],
+                  "rms_mA": [
+                    41.33888055987857,
+                    138.15336386625017
+                  ],
+                  "peak_normalized_pct": [
+                    12.734231937466278,
+                    77.00025702383572
+                  ],
+                  "increment_ratio_pct": [
+                    76.26371113064565,
+                    139.90350369546707
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    3.3642795846764697,
+                    11.477375587124884
+                  ],
+                  "rms_mA": [
+                    41.38889755218867,
+                    138.17908575657424
+                  ],
+                  "peak_normalized_pct": [
+                    12.616045328655568,
+                    79.07174394563525
+                  ],
+                  "increment_ratio_pct": [
+                    76.27388852409227,
+                    140.01379739620933
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    3.4127266822255358,
+                    10.965896466939215
+                  ],
+                  "rms_mA": [
+                    41.38884774041271,
+                    138.16056346367083
+                  ],
+                  "peak_normalized_pct": [
+                    12.732472976665393,
+                    76.95854216612575
+                  ],
+                  "increment_ratio_pct": [
+                    76.30604245770242,
+                    139.8901949480741
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_information_160": {
+              "channel_pct_p95": [
+                3.4294615926012804,
+                4.496802506397423
+              ],
+              "rms_mA_p95": [
+                41.592641549365986,
+                54.37531770027195
+              ],
+              "increment_ratio_pct_p95": [
+                76.67837543240859,
+                55.09319622343083
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    3.4289082713359385,
+                    4.316039734026488
+                  ],
+                  "rms_mA": [
+                    41.543053433002335,
+                    54.32561289040142
+                  ],
+                  "peak_normalized_pct": [
+                    13.098981681415426,
+                    24.716859351919133
+                  ],
+                  "increment_ratio_pct": [
+                    76.64037786195857,
+                    55.0138148726431
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    3.380841650634075,
+                    4.516887258883083
+                  ],
+                  "rms_mA": [
+                    41.59265162016036,
+                    54.37997102736024
+                  ],
+                  "peak_normalized_pct": [
+                    12.976362073844108,
+                    25.387533106863724
+                  ],
+                  "increment_ratio_pct": [
+                    76.64937847395639,
+                    55.10201637351835
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    3.429523072741874,
+                    4.312481349188225
+                  ],
+                  "rms_mA": [
+                    41.59255091221665,
+                    54.33343775647733
+                  ],
+                  "peak_normalized_pct": [
+                    13.096963294125652,
+                    24.704394760485275
+                  ],
+                  "increment_ratio_pct": [
+                    76.68159731668105,
+                    55.013637824018176
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_single_160": {
+              "channel_pct_p95": [
+                3.2384822621643012,
+                2.5464301205068764
+              ],
+              "rms_mA_p95": [
+                39.27717815903106,
+                30.79327586332233
+              ],
+              "increment_ratio_pct_p95": [
+                72.40982919480825,
+                31.19980652841644
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    3.236748868834672,
+                    2.4437327580064427
+                  ],
+                  "rms_mA": [
+                    39.21493973206226,
+                    30.759049499111086
+                  ],
+                  "peak_normalized_pct": [
+                    4.81535014913757,
+                    8.35692633928888
+                  ],
+                  "increment_ratio_pct": [
+                    72.34537547284904,
+                    31.148708036049538
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    3.1920405242273855,
+                    2.5578409385624803
+                  ],
+                  "rms_mA": [
+                    39.26993429482969,
+                    30.79450696009148
+                  ],
+                  "peak_normalized_pct": [
+                    4.762087573366097,
+                    8.59859924999497
+                  ],
+                  "increment_ratio_pct": [
+                    72.36893872264727,
+                    31.20338967955046
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    3.238674861423149,
+                    2.4432035149194298
+                  ],
+                  "rms_mA": [
+                    39.277983032831216,
+                    30.782195992399988
+                  ],
+                  "peak_normalized_pct": [
+                    4.81890584090788,
+                    8.350410469177154
+                  ],
+                  "increment_ratio_pct": [
+                    72.41437258060392,
+                    31.16755816821022
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "FD_one_group": {
+              "channel_pct_p95": [
+                3.415165555508697,
+                3.9147627165728824
+              ],
+              "rms_mA_p95": [
+                41.424480143716444,
+                47.33729275092534
+              ],
+              "increment_ratio_pct_p95": [
+                76.35982557249913,
+                47.96223874441606
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    3.4146045396458775,
+                    3.756407328865402
+                  ],
+                  "rms_mA": [
+                    41.36975609085441,
+                    47.28156898042038
+                  ],
+                  "peak_normalized_pct": [
+                    12.751832344671035,
+                    19.254921635105273
+                  ],
+                  "increment_ratio_pct": [
+                    76.32067161296776,
+                    47.88053635077418
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    3.367219752951077,
+                    3.9323577596514916
+                  ],
+                  "rms_mA": [
+                    41.425068839515156,
+                    47.34266958257913
+                  ],
+                  "peak_normalized_pct": [
+                    12.63154962435904,
+                    19.778593616751078
+                  ],
+                  "increment_ratio_pct": [
+                    76.34054709439687,
+                    47.97127518131334
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    3.4152278906045654,
+                    3.7533517692628395
+                  ],
+                  "rms_mA": [
+                    41.419181881528054,
+                    47.2889012660413
+                  ],
+                  "peak_normalized_pct": [
+                    12.750099195062514,
+                    19.245521047275414
+                  ],
+                  "increment_ratio_pct": [
+                    76.3619676256216,
+                    47.88091081234061
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "zeroC": {
+              "channel_pct_p95": [
+                4.473862859783662,
+                8.162123232850655
+              ],
+              "rms_mA_p95": [
+                54.261227955624726,
+                98.76212505759347
+              ],
+              "increment_ratio_pct_p95": [
+                100.0,
+                100.0
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    4.47402318072067,
+                    7.845374373724334
+                  ],
+                  "rms_mA": [
+                    54.20517825189738,
+                    98.74903788469337
+                  ],
+                  "peak_normalized_pct": [
+                    6.40679492549157,
+                    53.66004320969781
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    4.41078808197095,
+                    8.197317550531357
+                  ],
+                  "rms_mA": [
+                    54.263521046413366,
+                    98.68962082755081
+                  ],
+                  "peak_normalized_pct": [
+                    6.347642723972273,
+                    55.059657317499926
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    4.472419971350581,
+                    7.83893143548027
+                  ],
+                  "rms_mA": [
+                    54.24059013852695,
+                    98.7635791879157
+                  ],
+                  "peak_normalized_pct": [
+                    6.400827902082673,
+                    53.629030283035746
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            }
+          },
+          "TPS": {
+            "TD_all": {
+              "channel_pct_p95": [
+                11.46442310023627,
+                11.166715247709657
+              ],
+              "rms_mA_p95": [
+                126.17018585094684,
+                120.33898979149797
+              ],
+              "increment_ratio_pct_p95": [
+                82.97826901879237,
+                84.86039740417618
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    11.465407253062063,
+                    10.5834632476471
+                  ],
+                  "rms_mA": [
+                    126.18419053373864,
+                    120.35275956301015
+                  ],
+                  "peak_normalized_pct": [
+                    18.971712612355827,
+                    24.778952350993027
+                  ],
+                  "increment_ratio_pct": [
+                    82.97863812570723,
+                    84.85350401703641
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.417839695736708,
+                    11.231521025494386
+                  ],
+                  "rms_mA": [
+                    126.04414370582056,
+                    120.21506184788831
+                  ],
+                  "peak_normalized_pct": [
+                    18.899231942172577,
+                    25.51574812363036
+                  ],
+                  "increment_ratio_pct": [
+                    82.97444033427512,
+                    84.86116333608061
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.455565724804146,
+                    10.575543272523216
+                  ],
+                  "rms_mA": [
+                    125.94996190998874,
+                    120.14332814408888
+                  ],
+                  "peak_normalized_pct": [
+                    18.951331193508878,
+                    24.768723160458844
+                  ],
+                  "increment_ratio_pct": [
+                    82.97494705655862,
+                    84.84695499840228
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_uniform_160": {
+              "channel_pct_p95": [
+                11.073081535070598,
+                11.956397975037591
+              ],
+              "rms_mA_p95": [
+                121.86338086632597,
+                128.8459543764456
+              ],
+              "increment_ratio_pct_p95": [
+                80.14578062229951,
+                90.8615024559998
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    11.074027677051525,
+                    11.331592007461564
+                  ],
+                  "rms_mA": [
+                    121.8768062515852,
+                    128.8603112637392
+                  ],
+                  "peak_normalized_pct": [
+                    18.634912797398368,
+                    55.99737771485055
+                  ],
+                  "increment_ratio_pct": [
+                    80.14610514272944,
+                    90.85166787330438
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.028175578595624,
+                    12.025820860323817
+                  ],
+                  "rms_mA": [
+                    121.7425523989929,
+                    128.7167423908034
+                  ],
+                  "peak_normalized_pct": [
+                    18.564991273064347,
+                    57.635850313102345
+                  ],
+                  "increment_ratio_pct": [
+                    80.1427170924255,
+                    90.8625951874104
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.064566257242245,
+                    11.323811258363273
+                  ],
+                  "rms_mA": [
+                    121.65105871923525,
+                    128.6440173139843
+                  ],
+                  "peak_normalized_pct": [
+                    18.616025335269043,
+                    55.98415926949355
+                  ],
+                  "increment_ratio_pct": [
+                    80.1428599384302,
+                    90.85026456702444
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_information_160": {
+              "channel_pct_p95": [
+                11.052894879495943,
+                10.474124809021118
+              ],
+              "rms_mA_p95": [
+                121.64121566828324,
+                112.87279949433851
+              ],
+              "increment_ratio_pct_p95": [
+                79.99967176797462,
+                79.597110688969
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    11.053839088139819,
+                    9.926807021271157
+                  ],
+                  "rms_mA": [
+                    121.65461782917554,
+                    112.88541290348005
+                  ],
+                  "peak_normalized_pct": [
+                    18.61377615434051,
+                    32.24470123178057
+                  ],
+                  "increment_ratio_pct": [
+                    79.99999418682548,
+                    79.58872627474204
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.00806944757021,
+                    10.534937896548891
+                  ],
+                  "rms_mA": [
+                    121.52059622025257,
+                    112.75927881206462
+                  ],
+                  "peak_normalized_pct": [
+                    18.544015222069923,
+                    33.1940357962818
+                  ],
+                  "increment_ratio_pct": [
+                    79.99660407861744,
+                    79.59804229054977
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.044397001701057,
+                    9.919291447678976
+                  ],
+                  "rms_mA": [
+                    121.429304767646,
+                    112.68798742960593
+                  ],
+                  "peak_normalized_pct": [
+                    18.59498244707594,
+                    32.232925111662105
+                  ],
+                  "increment_ratio_pct": [
+                    79.99676999831694,
+                    79.58188561942806
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_single_160": {
+              "channel_pct_p95": [
+                11.8333087474888,
+                11.471210288301487
+              ],
+              "rms_mA_p95": [
+                130.22990990368336,
+                123.62030832718303
+              ],
+              "increment_ratio_pct_p95": [
+                85.64822393935127,
+                87.17437825406353
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    11.834318106949091,
+                    10.872044593575755
+                  ],
+                  "rms_mA": [
+                    130.24429205908243,
+                    123.63444161058024
+                  ],
+                  "peak_normalized_pct": [
+                    19.350993130941333,
+                    26.077831857371216
+                  ],
+                  "increment_ratio_pct": [
+                    85.64855813549684,
+                    87.16722097556064
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.785286272673241,
+                    11.537784254382125
+                  ],
+                  "rms_mA": [
+                    130.10047050509183,
+                    123.49310877660808
+                  ],
+                  "peak_normalized_pct": [
+                    19.275630954586365,
+                    26.853649252133362
+                  ],
+                  "increment_ratio_pct": [
+                    85.64470676702581,
+                    87.17517350723051
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.824224512346177,
+                    10.863942928193843
+                  ],
+                  "rms_mA": [
+                    130.00323709203965,
+                    123.41968885436108
+                  ],
+                  "peak_normalized_pct": [
+                    19.328929393637633,
+                    26.06788346531266
+                  ],
+                  "increment_ratio_pct": [
+                    85.6452161740411,
+                    87.16076829155163
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "FD_one_group": {
+              "channel_pct_p95": [
+                10.925872351089255,
+                10.34795542102556
+              ],
+              "rms_mA_p95": [
+                120.24327436187184,
+                111.5135517220035
+              ],
+              "increment_ratio_pct_p95": [
+                79.08029627186686,
+                78.63830029451417
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    10.926807986606887,
+                    9.807269797325148
+                  ],
+                  "rms_mA": [
+                    120.25655874887022,
+                    111.5260625248975
+                  ],
+                  "peak_normalized_pct": [
+                    18.47142409221018,
+                    29.555763484468127
+                  ],
+                  "increment_ratio_pct": [
+                    79.08063148368242,
+                    78.63032994691022
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    10.881531500143554,
+                    10.408031601436717
+                  ],
+                  "rms_mA": [
+                    120.1237148788864,
+                    111.40095449595758
+                  ],
+                  "peak_normalized_pct": [
+                    18.40274461370501,
+                    30.426856727461306
+                  ],
+                  "increment_ratio_pct": [
+                    79.07704174033248,
+                    78.63918588869238
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    10.917451631430568,
+                    9.799820154565095
+                  ],
+                  "rms_mA": [
+                    120.03358456191249,
+                    111.33073528638295
+                  ],
+                  "peak_normalized_pct": [
+                    18.45326178869091,
+                    29.544089591664587
+                  ],
+                  "increment_ratio_pct": [
+                    79.0772793655268,
+                    78.62337453690326
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "zeroC": {
+              "channel_pct_p95": [
+                13.816175244967397,
+                13.158917861324163
+              ],
+              "rms_mA_p95": [
+                152.0521743614567,
+                141.81842713477292
+              ],
+              "increment_ratio_pct_p95": [
+                100.00000000000001,
+                100.00000000000001
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    13.817299864204466,
+                    12.472629587014122
+                  ],
+                  "rms_mA": [
+                    152.06828333646283,
+                    141.8359335388747
+                  ],
+                  "peak_normalized_pct": [
+                    21.48527546616193,
+                    52.936105031033655
+                  ],
+                  "increment_ratio_pct": [
+                    99.99999999999999,
+                    100.00000000000001
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    13.760670936421155,
+                    13.235172114025278
+                  ],
+                  "rms_mA": [
+                    151.90719358640155,
+                    141.66086949785685
+                  ],
+                  "peak_normalized_pct": [
+                    21.399819803072177,
+                    54.45652661918656
+                  ],
+                  "increment_ratio_pct": [
+                    100.00000000000001,
+                    100.0
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    13.806053671833778,
+                    12.464257877872411
+                  ],
+                  "rms_mA": [
+                    151.79275959541962,
+                    141.6000469861897
+                  ],
+                  "peak_normalized_pct": [
+                    21.45547876903331,
+                    52.92259438018975
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            }
+          },
+          "TPS_bus110": {
+            "TD_all": {
+              "channel_pct_p95": [
+                19.413758777042336,
+                19.646601581931257
+              ],
+              "rms_mA_p95": [
+                134.28511352453344,
+                131.33681314028317
+              ],
+              "increment_ratio_pct_p95": [
+                82.80743649735841,
+                84.7369400199088
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    18.98380916139463,
+                    17.705940585762797
+                  ],
+                  "rms_mA": [
+                    134.04416325143072,
+                    131.0782552251786
+                  ],
+                  "peak_normalized_pct": [
+                    39.0353877501595,
+                    30.191891916810388
+                  ],
+                  "increment_ratio_pct": [
+                    82.80270957346407,
+                    84.71339713807178
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    19.449370483939774,
+                    19.851193967156576
+                  ],
+                  "rms_mA": [
+                    134.3118857771004,
+                    131.365541797517
+                  ],
+                  "peak_normalized_pct": [
+                    40.27357468587433,
+                    31.54792868325804
+                  ],
+                  "increment_ratio_pct": [
+                    82.80758931682168,
+                    84.73955589566847
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    19.093253414965414,
+                    17.80527011490339
+                  ],
+                  "rms_mA": [
+                    134.022231216575,
+                    131.06261846167965
+                  ],
+                  "peak_normalized_pct": [
+                    39.35760229002874,
+                    30.245800650779984
+                  ],
+                  "increment_ratio_pct": [
+                    82.80606112218895,
+                    84.71146127215678
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_uniform_160": {
+              "channel_pct_p95": [
+                18.700250589817664,
+                21.038007892012796
+              ],
+              "rms_mA_p95": [
+                129.3502379193253,
+                140.63880523886675
+              ],
+              "increment_ratio_pct_p95": [
+                79.7718287712036,
+                90.75324782846721
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    18.28882920187591,
+                    18.96835157530627
+                  ],
+                  "rms_mA": [
+                    129.13692854641454,
+                    140.423967704272
+                  ],
+                  "peak_normalized_pct": [
+                    32.29640662873863,
+                    70.36887093827976
+                  ],
+                  "increment_ratio_pct": [
+                    79.77137780763323,
+                    90.7533543485153
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    18.734318673704728,
+                    21.256122637006786
+                  ],
+                  "rms_mA": [
+                    129.37393896075983,
+                    140.66267607604394
+                  ],
+                  "peak_normalized_pct": [
+                    33.217858364934145,
+                    73.565632771774
+                  ],
+                  "increment_ratio_pct": [
+                    79.76318658455394,
+                    90.73682899396019
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    18.393637834834085,
+                    19.074975187066883
+                  ],
+                  "rms_mA": [
+                    129.11138448944854,
+                    140.4087766697786
+                  ],
+                  "peak_normalized_pct": [
+                    32.535664466142705,
+                    70.52087306804357
+                  ],
+                  "increment_ratio_pct": [
+                    79.77187887826697,
+                    90.75228914803438
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_information_160": {
+              "channel_pct_p95": [
+                18.66474383221358,
+                18.420989482703728
+              ],
+              "rms_mA_p95": [
+                129.10464289904354,
+                123.14372340634594
+              ],
+              "increment_ratio_pct_p95": [
+                79.620663025169,
+                79.45085698563581
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    18.254179417512116,
+                    16.60185805535822
+                  ],
+                  "rms_mA": [
+                    128.89226735579672,
+                    122.90465885456834
+                  ],
+                  "peak_normalized_pct": [
+                    32.16703553650905,
+                    40.02604146617781
+                  ],
+                  "increment_ratio_pct": [
+                    79.62024396473235,
+                    79.43095639913825
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    18.69873964393259,
+                    18.61277476258848
+                  ],
+                  "rms_mA": [
+                    129.12824018162652,
+                    123.17028613432123
+                  ],
+                  "peak_normalized_pct": [
+                    33.08304766587774,
+                    41.838120530335964
+                  ],
+                  "increment_ratio_pct": [
+                    79.61170539969528,
+                    79.45306816191332
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    18.358781526742504,
+                    16.694921963740974
+                  ],
+                  "rms_mA": [
+                    128.86671585802793,
+                    122.88946887415256
+                  ],
+                  "peak_normalized_pct": [
+                    32.40487195337128,
+                    40.10497405410011
+                  ],
+                  "increment_ratio_pct": [
+                    79.62070958743973,
+                    79.4287998017713
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_single_160": {
+              "channel_pct_p95": [
+                20.0413283269212,
+                20.181581218320655
+              ],
+              "rms_mA_p95": [
+                138.6262210823531,
+                134.91314166005358
+              ],
+              "increment_ratio_pct_p95": [
+                85.48433692996126,
+                87.0443445291272
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    19.59810627375044,
+                    18.188242976163075
+                  ],
+                  "rms_mA": [
+                    138.38169855393244,
+                    134.6487718841713
+                  ],
+                  "peak_normalized_pct": [
+                    37.19884829914183,
+                    31.753449909761525
+                  ],
+                  "increment_ratio_pct": [
+                    85.48212259082919,
+                    87.020954522031
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    20.078052960586653,
+                    20.391725443809182
+                  ],
+                  "rms_mA": [
+                    138.65339025217764,
+                    134.94251607959606
+                  ],
+                  "peak_normalized_pct": [
+                    38.330138928142446,
+                    33.17835827729687
+                  ],
+                  "increment_ratio_pct": [
+                    85.48426619846394,
+                    87.04694341880456
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    19.71080662393213,
+                    18.290283188923905
+                  ],
+                  "rms_mA": [
+                    138.3570534263825,
+                    134.6327459047938
+                  ],
+                  "peak_normalized_pct": [
+                    37.49296020747219,
+                    31.81067770258524
+                  ],
+                  "increment_ratio_pct": [
+                    85.48434478901652,
+                    87.01898965960811
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "FD_one_group": {
+              "channel_pct_p95": [
+                18.450542623108998,
+                18.199181077403196
+              ],
+              "rms_mA_p95": [
+                127.62290217153992,
+                121.66091555468162
+              ],
+              "increment_ratio_pct_p95": [
+                78.70600323496406,
+                78.49416677047175
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    18.044350896083873,
+                    16.40158294722461
+                  ],
+                  "rms_mA": [
+                    127.41067383881541,
+                    121.42200891501659
+                  ],
+                  "peak_normalized_pct": [
+                    33.67315587369727,
+                    36.607644615813626
+                  ],
+                  "increment_ratio_pct": [
+                    78.70502352755136,
+                    78.47274778604515
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    18.484170081964063,
+                    18.38869884297123
+                  ],
+                  "rms_mA": [
+                    127.6464830973982,
+                    121.68746073686663
+                  ],
+                  "peak_normalized_pct": [
+                    34.669463080090814,
+                    38.26413215934537
+                  ],
+                  "increment_ratio_pct": [
+                    78.69815458929492,
+                    78.49654665763026
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    18.14789549341343,
+                    16.493521187290874
+                  ],
+                  "rms_mA": [
+                    127.38643294841012,
+                    121.40698009687355
+                  ],
+                  "peak_normalized_pct": [
+                    33.9320711335571,
+                    36.67842018463725
+                  ],
+                  "increment_ratio_pct": [
+                    78.70611209134324,
+                    78.47060293284795
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "zeroC": {
+              "channel_pct_p95": [
+                23.444462245563873,
+                23.185384779831207
+              ],
+              "rms_mA_p95": [
+                162.16617895021375,
+                154.99356744811968
+              ],
+              "increment_ratio_pct_p95": [
+                100.0,
+                100.0
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    22.92655549460232,
+                    20.900992267969638
+                  ],
+                  "rms_mA": [
+                    161.88378851600774,
+                    154.73143523159405
+                  ],
+                  "peak_normalized_pct": [
+                    33.85092985750813,
+                    66.55835181348482
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    23.48742505898405,
+                    23.426124620711263
+                  ],
+                  "rms_mA": [
+                    162.19755566512552,
+                    155.02269324995586
+                  ],
+                  "peak_normalized_pct": [
+                    34.59261295199773,
+                    69.53338453097244
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    99.99999999999999
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    23.05779692478227,
+                    21.018726211910693
+                  ],
+                  "rms_mA": [
+                    161.85075029569546,
+                    154.7165123744096
+                  ],
+                  "peak_normalized_pct": [
+                    34.01423414793782,
+                    66.69562835515765
+                  ],
+                  "increment_ratio_pct": [
+                    99.99999999999999,
+                    100.0
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      "TPS": {
+        "fits": {
+          "TD_all": {
+            "time_samples": 1353,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.07740529697382008,
+            "condition": 1.4522831814583377,
+            "capacitors_pF": [
+              32.99342485107531,
+              -2.0964666800765555,
+              41.09098298842707
+            ],
+            "nonnegative": false,
+            "group_indices": [
+              0,
+              1,
+              2
+            ],
+            "event_types": [
+              [
+                "primary_gates",
+                "secondary_gates"
+              ],
+              [
+                "primary_gates",
+                "secondary_gates"
+              ],
+              [
+                "primary_gates",
+                "secondary_gates"
+              ]
+            ]
+          },
+          "TD_uniform_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 2.0193681606792043e-05,
+            "condition": 1.86406499807822,
+            "capacitors_pF": [
+              -2.9066495212444474,
+              8280.062734593095,
+              62.8874596259319
+            ],
+            "nonnegative": false,
+            "group_indices": [
+              0,
+              2
+            ],
+            "event_types": [
+              [
+                "primary_gates",
+                "secondary_gates"
+              ],
+              [
+                "primary_gates",
+                "secondary_gates"
+              ]
+            ]
+          },
+          "TD_information_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 2.0193681606792043e-05,
+            "condition": 1.86406499807822,
+            "capacitors_pF": [
+              -2.9066495212444474,
+              8280.062734593095,
+              62.8874596259319
+            ],
+            "nonnegative": false,
+            "group_indices": [
+              0,
+              2
+            ],
+            "event_types": [
+              [
+                "primary_gates",
+                "secondary_gates"
+              ],
+              [
+                "primary_gates",
+                "secondary_gates"
+              ]
+            ]
+          },
+          "TD_single_160": {
+            "time_samples": 160,
+            "rank": 3,
+            "min_singular_A_per_pF": 0.030312465428646723,
+            "condition": 2.1245357416985184,
+            "capacitors_pF": [
+              36.58055382551667,
+              -0.7882431665393418,
+              36.842330497453126
+            ],
+            "nonnegative": false,
+            "group_indices": [
+              0
+            ],
+            "event_types": [
+              [
+                "primary_gates",
+                "secondary_gates"
+              ]
+            ]
+          },
+          "FD_one_group": {
+            "rank": 3,
+            "condition": 1.7686183941206415,
+            "selected_positive_bins": 43,
+            "time_points": 450,
+            "max_voltage_boundary_V_per_s": 132967251168.87054,
+            "time_samples": 450,
+            "capacitors_pF": [
+              14.825520381915082,
+              -0.11666778222311348,
+              57.456247570295055
+            ],
+            "nonnegative": false,
+            "event_types": [
+              [
+                "primary_gates",
+                "secondary_gates"
+              ]
+            ]
+          },
+          "zeroC": {
+            "capacitors_pF": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "time_samples": 0
+          }
+        },
+        "selection": {
+          "training_group_count": 3,
+          "eligible_pair_count": 3,
+          "pair_scores": [
+            {
+              "groups": [
+                0,
+                1
+              ],
+              "min_singular_A_per_pF": 2.0125092474442533e-05
+            },
+            {
+              "groups": [
+                0,
+                2
+              ],
+              "min_singular_A_per_pF": 2.0193681606792043e-05
+            },
+            {
+              "groups": [
+                1,
+                2
+              ],
+              "min_singular_A_per_pF": 2.0176483891183983e-05
+            }
+          ],
+          "group_first_us": [
+            35.00000000000001,
+            40.0,
+            45.0
+          ]
+        },
+        "scores": {
+          "SPS": {
+            "TD_all": {
+              "channel_pct_p95": [
+                11.096376165365951,
+                5.859203506838424
+              ],
+              "rms_mA_p95": [
+                134.83840012957165,
+                70.84761220800928
+              ],
+              "increment_ratio_pct_p95": [
+                248.51478430765198,
+                71.78400731460427
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    11.097988176332379,
+                    5.608458747355678
+                  ],
+                  "rms_mA": [
+                    134.4580488379692,
+                    70.5931774488989
+                  ],
+                  "peak_normalized_pct": [
+                    29.97955043106242,
+                    18.68396172074133
+                  ],
+                  "increment_ratio_pct": [
+                    248.05388188768237,
+                    71.48745847157383
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    10.96371931362323,
+                    5.88706403566984
+                  ],
+                  "rms_mA": [
+                    134.88066138419416,
+                    70.87588273679933
+                  ],
+                  "peak_normalized_pct": [
+                    29.563377414169825,
+                    19.217668913981296
+                  ],
+                  "increment_ratio_pct": [
+                    248.5659956876486,
+                    71.8169571860521
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.081868066668097,
+                    5.598577059593852
+                  ],
+                  "rms_mA": [
+                    134.3986181136424,
+                    70.53710232266737
+                  ],
+                  "peak_normalized_pct": [
+                    29.967325901951142,
+                    18.668021614594192
+                  ],
+                  "increment_ratio_pct": [
+                    247.78236698825933,
+                    71.42015599541779
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_uniform_160": {
+              "channel_pct_p95": [
+                15.411393933845483,
+                6356.03343224021
+              ],
+              "rms_mA_p95": [
+                186.75384498072003,
+                76859.99379501259
+              ],
+              "increment_ratio_pct_p95": [
+                344.4762200184802,
+                77872.13775690121
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    15.41276965386824,
+                    6106.332545698811
+                  ],
+                  "rms_mA": [
+                    186.73392888160876,
+                    76859.87120146776
+                  ],
+                  "peak_normalized_pct": [
+                    117.56206491136042,
+                    44100.60567349979
+                  ],
+                  "increment_ratio_pct": [
+                    344.49463114729707,
+                    77833.53929100046
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    15.173246967163323,
+                    6383.777975189254
+                  ],
+                  "rms_mA": [
+                    186.66818510518442,
+                    76855.95000255413
+                  ],
+                  "peak_normalized_pct": [
+                    116.16544953429911,
+                    45281.6977140133
+                  ],
+                  "increment_ratio_pct": [
+                    344.0030825598675,
+                    77876.42647533462
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    15.399012453640665,
+                    6100.430272198011
+                  ],
+                  "rms_mA": [
+                    186.75605788062128,
+                    76860.00741651758
+                  ],
+                  "peak_normalized_pct": [
+                    117.48583726338119,
+                    44075.94081933943
+                  ],
+                  "increment_ratio_pct": [
+                    344.3105198591284,
+                    77822.21751023969
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_information_160": {
+              "channel_pct_p95": [
+                15.411393933845483,
+                6356.03343224021
+              ],
+              "rms_mA_p95": [
+                186.75384498072003,
+                76859.99379501259
+              ],
+              "increment_ratio_pct_p95": [
+                344.4762200184802,
+                77872.13775690121
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    15.41276965386824,
+                    6106.332545698811
+                  ],
+                  "rms_mA": [
+                    186.73392888160876,
+                    76859.87120146776
+                  ],
+                  "peak_normalized_pct": [
+                    117.56206491136042,
+                    44100.60567349979
+                  ],
+                  "increment_ratio_pct": [
+                    344.49463114729707,
+                    77833.53929100046
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    15.173246967163323,
+                    6383.777975189254
+                  ],
+                  "rms_mA": [
+                    186.66818510518442,
+                    76855.95000255413
+                  ],
+                  "peak_normalized_pct": [
+                    116.16544953429911,
+                    45281.6977140133
+                  ],
+                  "increment_ratio_pct": [
+                    344.0030825598675,
+                    77876.42647533462
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    15.399012453640665,
+                    6100.430272198011
+                  ],
+                  "rms_mA": [
+                    186.75605788062128,
+                    76860.00741651758
+                  ],
+                  "peak_normalized_pct": [
+                    117.48583726338119,
+                    44075.94081933943
+                  ],
+                  "increment_ratio_pct": [
+                    344.3105198591284,
+                    77822.21751023969
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_single_160": {
+              "channel_pct_p95": [
+                10.99203121507005,
+                5.3123729250592415
+              ],
+              "rms_mA_p95": [
+                133.63373674217067,
+                64.23552320243573
+              ],
+              "increment_ratio_pct_p95": [
+                246.29450932757186,
+                65.08452596487464
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    10.993701265685585,
+                    5.085235204131393
+                  ],
+                  "rms_mA": [
+                    133.19455726615337,
+                    64.00740868494238
+                  ],
+                  "peak_normalized_pct": [
+                    24.409635740401587,
+                    17.45246481641392
+                  ],
+                  "increment_ratio_pct": [
+                    245.72293932358963,
+                    64.81826056845449
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    10.866330057482232,
+                    5.33761044960678
+                  ],
+                  "rms_mA": [
+                    133.68253446172815,
+                    64.26086925993499
+                  ],
+                  "peak_normalized_pct": [
+                    24.350810786493085,
+                    17.95134981809856
+                  ],
+                  "increment_ratio_pct": [
+                    246.3580171057921,
+                    65.11411100892133
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    10.97700075953023,
+                    5.0763465887619
+                  ],
+                  "rms_mA": [
+                    133.12680896740108,
+                    63.95746185956719
+                  ],
+                  "peak_normalized_pct": [
+                    24.406333063281956,
+                    17.43764816817443
+                  ],
+                  "increment_ratio_pct": [
+                    245.43761162517563,
+                    64.75814504239104
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "FD_one_group": {
+              "channel_pct_p95": [
+                13.284363669949764,
+                9.310679723527976
+              ],
+              "rms_mA_p95": [
+                161.0544977692805,
+                112.58260116001331
+              ],
+              "increment_ratio_pct_p95": [
+                296.9403416758963,
+                114.07059714583787
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    13.285782242059115,
+                    8.927639867318646
+                  ],
+                  "rms_mA": [
+                    160.96434138964497,
+                    112.37141855605793
+                  ],
+                  "peak_normalized_pct": [
+                    83.868664534136,
+                    32.93912657851283
+                  ],
+                  "increment_ratio_pct": [
+                    296.9538088070223,
+                    113.79495027310651
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    13.092063141672044,
+                    9.353239707551234
+                  ],
+                  "rms_mA": [
+                    161.06451514479554,
+                    112.60606589378614
+                  ],
+                  "peak_normalized_pct": [
+                    82.83694670113077,
+                    33.717109364507245
+                  ],
+                  "increment_ratio_pct": [
+                    296.81913749576216,
+                    114.10122457614135
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    13.271596520965597,
+                    8.91575493752748
+                  ],
+                  "rms_mA": [
+                    160.9551947243032,
+                    112.33059965380302
+                  ],
+                  "peak_normalized_pct": [
+                    83.81730932018446,
+                    32.92347562868991
+                  ],
+                  "increment_ratio_pct": [
+                    296.74307435305195,
+                    113.73686593523873
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "zeroC": {
+              "channel_pct_p95": [
+                4.473862859783662,
+                8.162123232850655
+              ],
+              "rms_mA_p95": [
+                54.261227955624726,
+                98.76212505759347
+              ],
+              "increment_ratio_pct_p95": [
+                100.0,
+                100.0
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    4.47402318072067,
+                    7.845374373724334
+                  ],
+                  "rms_mA": [
+                    54.20517825189738,
+                    98.74903788469337
+                  ],
+                  "peak_normalized_pct": [
+                    6.40679492549157,
+                    53.66004320969781
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    4.41078808197095,
+                    8.197317550531357
+                  ],
+                  "rms_mA": [
+                    54.263521046413366,
+                    98.68962082755081
+                  ],
+                  "peak_normalized_pct": [
+                    6.347642723972273,
+                    55.059657317499926
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    4.472419971350581,
+                    7.83893143548027
+                  ],
+                  "rms_mA": [
+                    54.24059013852695,
+                    98.7635791879157
+                  ],
+                  "peak_normalized_pct": [
+                    6.400827902082673,
+                    53.629030283035746
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            }
+          },
+          "TPS": {
+            "TD_all": {
+              "channel_pct_p95": [
+                6.963147486170319,
+                5.957213378434647
+              ],
+              "rms_mA_p95": [
+                76.62813436100117,
+                64.18267467306744
+              ],
+              "increment_ratio_pct_p95": [
+                50.42769929655498,
+                45.27237484542277
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    6.963227181491767,
+                    5.6445077358714535
+                  ],
+                  "rms_mA": [
+                    76.63479944547147,
+                    64.18807024609038
+                  ],
+                  "peak_normalized_pct": [
+                    32.85450994713758,
+                    16.583608528881467
+                  ],
+                  "increment_ratio_pct": [
+                    50.394992146989026,
+                    45.25515406749698
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    6.936005282112525,
+                    5.991958449830557
+                  ],
+                  "rms_mA": [
+                    76.56814860076848,
+                    64.134114515861
+                  ],
+                  "peak_normalized_pct": [
+                    32.74415695916904,
+                    17.05256342319297
+                  ],
+                  "increment_ratio_pct": [
+                    50.404557409730685,
+                    45.27299228304628
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    6.9624302282772845,
+                    5.64217291701187
+                  ],
+                  "rms_mA": [
+                    76.54949944145783,
+                    64.09783542519756
+                  ],
+                  "peak_normalized_pct": [
+                    32.86361929400679,
+                    16.574629585629193
+                  ],
+                  "increment_ratio_pct": [
+                    50.430270617313234,
+                    45.26681790681116
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_uniform_160": {
+              "channel_pct_p95": [
+                11.804640493238267,
+                3392.597928985123
+              ],
+              "rms_mA_p95": [
+                129.90469885097843,
+                36566.87029456031
+              ],
+              "increment_ratio_pct_p95": [
+                85.47670825363915,
+                25792.61910893508
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    11.80498042355315,
+                    3216.004069972575
+                  ],
+                  "rms_mA": [
+                    129.92141195986366,
+                    36571.673707386944
+                  ],
+                  "peak_normalized_pct": [
+                    130.09590354108215,
+                    19958.76882966568
+                  ],
+                  "increment_ratio_pct": [
+                    85.43623240120527,
+                    25784.491133456875
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.752126952903605,
+                    3412.219468875406
+                  ],
+                  "rms_mA": [
+                    129.73441719048873,
+                    36522.2282501465
+                  ],
+                  "peak_normalized_pct": [
+                    129.63781033077618,
+                    20536.69999677511
+                  ],
+                  "increment_ratio_pct": [
+                    85.40373508822582,
+                    25781.451419581357
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.801581120404322,
+                    3214.971124953272
+                  ],
+                  "rms_mA": [
+                    129.75428087101128,
+                    36523.6395791206
+                  ],
+                  "peak_normalized_pct": [
+                    130.0973980830525,
+                    19957.528574784472
+                  ],
+                  "increment_ratio_pct": [
+                    85.48120557057625,
+                    25793.522217321548
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_information_160": {
+              "channel_pct_p95": [
+                11.804640493238267,
+                3392.597928985123
+              ],
+              "rms_mA_p95": [
+                129.90469885097843,
+                36566.87029456031
+              ],
+              "increment_ratio_pct_p95": [
+                85.47670825363915,
+                25792.61910893508
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    11.80498042355315,
+                    3216.004069972575
+                  ],
+                  "rms_mA": [
+                    129.92141195986366,
+                    36571.673707386944
+                  ],
+                  "peak_normalized_pct": [
+                    130.09590354108215,
+                    19958.76882966568
+                  ],
+                  "increment_ratio_pct": [
+                    85.43623240120527,
+                    25784.491133456875
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.752126952903605,
+                    3412.219468875406
+                  ],
+                  "rms_mA": [
+                    129.73441719048873,
+                    36522.2282501465
+                  ],
+                  "peak_normalized_pct": [
+                    129.63781033077618,
+                    20536.69999677511
+                  ],
+                  "increment_ratio_pct": [
+                    85.40373508822582,
+                    25781.451419581357
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    11.801581120404322,
+                    3214.971124953272
+                  ],
+                  "rms_mA": [
+                    129.75428087101128,
+                    36523.6395791206
+                  ],
+                  "peak_normalized_pct": [
+                    130.0973980830525,
+                    19957.528574784472
+                  ],
+                  "increment_ratio_pct": [
+                    85.48120557057625,
+                    25793.522217321548
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_single_160": {
+              "channel_pct_p95": [
+                6.805037192996167,
+                6.356481293613796
+              ],
+              "rms_mA_p95": [
+                74.88826288685652,
+                68.49014577048216
+              ],
+              "increment_ratio_pct_p95": [
+                49.28087917490204,
+                48.306036613603915
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    6.80514329906347,
+                    6.023388847413706
+                  ],
+                  "rms_mA": [
+                    74.8949845134447,
+                    68.49662088338279
+                  ],
+                  "peak_normalized_pct": [
+                    22.187518646359127,
+                    16.182065496241446
+                  ],
+                  "increment_ratio_pct": [
+                    49.25089102750884,
+                    48.292854408864656
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    6.778351119862124,
+                    6.3934915654138065
+                  ],
+                  "rms_mA": [
+                    74.82776824756296,
+                    68.4318697543765
+                  ],
+                  "peak_normalized_pct": [
+                    22.099734910874,
+                    16.64162176192176
+                  ],
+                  "increment_ratio_pct": [
+                    49.258870815095754,
+                    48.306826011266146
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    6.804082238390436,
+                    6.020103441056333
+                  ],
+                  "rms_mA": [
+                    74.80851835210069,
+                    68.3913104548835
+                  ],
+                  "peak_normalized_pct": [
+                    22.174012162136563,
+                    16.17289883557529
+                  ],
+                  "increment_ratio_pct": [
+                    49.28332454821385,
+                    48.29893203464381
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "FD_one_group": {
+              "channel_pct_p95": [
+                9.365673484160956,
+                6.350788590893464
+              ],
+              "rms_mA_p95": [
+                103.06497514260029,
+                68.4176123542229
+              ],
+              "increment_ratio_pct_p95": [
+                67.82348328034853,
+                48.273304942510954
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    9.365819068731124,
+                    6.016889404433719
+                  ],
+                  "rms_mA": [
+                    103.0768704319389,
+                    68.42271068216037
+                  ],
+                  "peak_normalized_pct": [
+                    93.68609929164529,
+                    31.2539216399227
+                  ],
+                  "increment_ratio_pct": [
+                    67.78328009652964,
+                    48.24074476402478
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    9.32625085181374,
+                    6.387872551656024
+                  ],
+                  "rms_mA": [
+                    102.95461610320802,
+                    68.3717274027856
+                  ],
+                  "peak_normalized_pct": [
+                    93.35984748473405,
+                    32.153464686169464
+                  ],
+                  "increment_ratio_pct": [
+                    67.77468115402294,
+                    48.26437084929792
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    9.364363223029441,
+                    6.0170329440304196
+                  ],
+                  "rms_mA": [
+                    102.95791753855282,
+                    68.3564281115141
+                  ],
+                  "peak_normalized_pct": [
+                    93.6899529519866,
+                    31.259452152692916
+                  ],
+                  "increment_ratio_pct": [
+                    67.82795030077286,
+                    48.27429761953463
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "zeroC": {
+              "channel_pct_p95": [
+                13.816175244967397,
+                13.158917861324163
+              ],
+              "rms_mA_p95": [
+                152.0521743614567,
+                141.81842713477292
+              ],
+              "increment_ratio_pct_p95": [
+                100.00000000000001,
+                100.00000000000001
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    13.817299864204466,
+                    12.472629587014122
+                  ],
+                  "rms_mA": [
+                    152.06828333646283,
+                    141.8359335388747
+                  ],
+                  "peak_normalized_pct": [
+                    21.48527546616193,
+                    52.936105031033655
+                  ],
+                  "increment_ratio_pct": [
+                    99.99999999999999,
+                    100.00000000000001
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    13.760670936421155,
+                    13.235172114025278
+                  ],
+                  "rms_mA": [
+                    151.90719358640155,
+                    141.66086949785685
+                  ],
+                  "peak_normalized_pct": [
+                    21.399819803072177,
+                    54.45652661918656
+                  ],
+                  "increment_ratio_pct": [
+                    100.00000000000001,
+                    100.0
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    13.806053671833778,
+                    12.464257877872411
+                  ],
+                  "rms_mA": [
+                    151.79275959541962,
+                    141.6000469861897
+                  ],
+                  "peak_normalized_pct": [
+                    21.45547876903331,
+                    52.92259438018975
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            }
+          },
+          "TPS_bus110": {
+            "TD_all": {
+              "channel_pct_p95": [
+                13.123766188495866,
+                10.143192162305562
+              ],
+              "rms_mA_p95": [
+                90.77503870025642,
+                67.80797160317881
+              ],
+              "increment_ratio_pct_p95": [
+                55.97763989265344,
+                43.78404066636863
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    12.740719665255888,
+                    9.151371912838886
+                  ],
+                  "rms_mA": [
+                    89.96187710437405,
+                    67.74821464250091
+                  ],
+                  "peak_normalized_pct": [
+                    91.1298450396403,
+                    21.22902073946938
+                  ],
+                  "increment_ratio_pct": [
+                    55.57188766648999,
+                    43.784389733798356
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    13.154359941016075,
+                    10.247748257402899
+                  ],
+                  "rms_mA": [
+                    90.84031235496963,
+                    67.81461126547636
+                  ],
+                  "peak_normalized_pct": [
+                    95.321911686802,
+                    22.193413039210583
+                  ],
+                  "increment_ratio_pct": [
+                    56.005968759800126,
+                    43.74495749221263
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    12.84842241581398,
+                    9.20218730642953
+                  ],
+                  "rms_mA": [
+                    90.18757580783753,
+                    67.73628011102087
+                  ],
+                  "peak_normalized_pct": [
+                    92.22830002627703,
+                    21.272536452107744
+                  ],
+                  "increment_ratio_pct": [
+                    55.7226800883333,
+                    43.780899059501145
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_uniform_160": {
+              "channel_pct_p95": [
+                20.163691768226364,
+                5997.104076346298
+              ],
+              "rms_mA_p95": [
+                139.5279984318393,
+                40093.95654896243
+              ],
+              "increment_ratio_pct_p95": [
+                86.20337908857317,
+                25914.100390990672
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    19.760526064966072,
+                    5415.860961847484
+                  ],
+                  "rms_mA": [
+                    139.52854030860226,
+                    40093.97874021739
+                  ],
+                  "peak_normalized_pct": [
+                    193.5656229668097,
+                    25506.416386801553
+                  ],
+                  "increment_ratio_pct": [
+                    86.19055779930991,
+                    25911.98012233699
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    20.19555434568692,
+                    6058.2419372166105
+                  ],
+                  "rms_mA": [
+                    139.464821790657,
+                    40090.497112647645
+                  ],
+                  "peak_normalized_pct": [
+                    196.72250185720733,
+                    26670.30529105408
+                  ],
+                  "increment_ratio_pct": [
+                    85.98453979084447,
+                    25861.05058051497
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    19.876928571081372,
+                    5446.863328513483
+                  ],
+                  "rms_mA": [
+                    139.5231215409728,
+                    40093.756827667785
+                  ],
+                  "peak_normalized_pct": [
+                    194.45500339267966,
+                    25567.930350109786
+                  ],
+                  "increment_ratio_pct": [
+                    86.2048036762691,
+                    25914.335976396636
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_information_160": {
+              "channel_pct_p95": [
+                20.163691768226364,
+                5997.104076346298
+              ],
+              "rms_mA_p95": [
+                139.5279984318393,
+                40093.95654896243
+              ],
+              "increment_ratio_pct_p95": [
+                86.20337908857317,
+                25914.100390990672
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    19.760526064966072,
+                    5415.860961847484
+                  ],
+                  "rms_mA": [
+                    139.52854030860226,
+                    40093.97874021739
+                  ],
+                  "peak_normalized_pct": [
+                    193.5656229668097,
+                    25506.416386801553
+                  ],
+                  "increment_ratio_pct": [
+                    86.19055779930991,
+                    25911.98012233699
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    20.19555434568692,
+                    6058.2419372166105
+                  ],
+                  "rms_mA": [
+                    139.464821790657,
+                    40090.497112647645
+                  ],
+                  "peak_normalized_pct": [
+                    196.72250185720733,
+                    26670.30529105408
+                  ],
+                  "increment_ratio_pct": [
+                    85.98453979084447,
+                    25861.05058051497
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    19.876928571081372,
+                    5446.863328513483
+                  ],
+                  "rms_mA": [
+                    139.5231215409728,
+                    40093.756827667785
+                  ],
+                  "peak_normalized_pct": [
+                    194.45500339267966,
+                    25567.930350109786
+                  ],
+                  "increment_ratio_pct": [
+                    86.2048036762691,
+                    25914.335976396636
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "TD_single_160": {
+              "channel_pct_p95": [
+                13.320541359133541,
+                10.943898350355797
+              ],
+              "rms_mA_p95": [
+                92.13586582241399,
+                73.16031106692988
+              ],
+              "increment_ratio_pct_p95": [
+                56.81679288563993,
+                47.21946440612616
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    12.903627039503272,
+                    9.86939863164371
+                  ],
+                  "rms_mA": [
+                    91.11216166964904,
+                    73.0638141753309
+                  ],
+                  "peak_normalized_pct": [
+                    100.8309325054351,
+                    20.619948375778268
+                  ],
+                  "increment_ratio_pct": [
+                    56.28244959231325,
+                    47.21976117262323
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    13.353901150633064,
+                    11.057179438904585
+                  ],
+                  "rms_mA": [
+                    92.21828786199349,
+                    73.17103294377421
+                  ],
+                  "peak_normalized_pct": [
+                    105.49567810316314,
+                    21.55490913903894
+                  ],
+                  "increment_ratio_pct": [
+                    56.85553489621517,
+                    47.20020753722459
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    13.020303235637842,
+                    9.924368553416699
+                  ],
+                  "rms_mA": [
+                    91.39406746619854,
+                    73.05217617006657
+                  ],
+                  "peak_normalized_pct": [
+                    102.05327322294386,
+                    20.66072198882914
+                  ],
+                  "increment_ratio_pct": [
+                    56.46811479046274,
+                    47.216793507652476
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "FD_one_group": {
+              "channel_pct_p95": [
+                15.906551758004875,
+                10.554812739246355
+              ],
+              "rms_mA_p95": [
+                110.02426454608815,
+                70.62915480739669
+              ],
+              "increment_ratio_pct_p95": [
+                67.96808255299237,
+                45.64672706087856
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    15.57732420917005,
+                    9.540726957432314
+                  ],
+                  "rms_mA": [
+                    109.99106509986942,
+                    70.63063592146227
+                  ],
+                  "peak_normalized_pct": [
+                    139.0139156267885,
+                    39.715181199353154
+                  ],
+                  "increment_ratio_pct": [
+                    67.94445948427567,
+                    45.64724408827849
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    15.932552212624575,
+                    10.661638317778003
+                  ],
+                  "rms_mA": [
+                    110.02572729470901,
+                    70.55353428016949
+                  ],
+                  "peak_normalized_pct": [
+                    141.26997795120718,
+                    41.505227897680165
+                  ],
+                  "increment_ratio_pct": [
+                    67.8343929682079,
+                    45.5117459263917
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    15.672547666427585,
+                    9.593382532461522
+                  ],
+                  "rms_mA": [
+                    110.01109980850038,
+                    70.6158247808064
+                  ],
+                  "peak_normalized_pct": [
+                    139.6528634276122,
+                    39.81680511485313
+                  ],
+                  "increment_ratio_pct": [
+                    67.97070733840533,
+                    45.642073814279165
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            },
+            "zeroC": {
+              "channel_pct_p95": [
+                23.444462245563873,
+                23.185384779831207
+              ],
+              "rms_mA_p95": [
+                162.16617895021375,
+                154.99356744811968
+              ],
+              "increment_ratio_pct_p95": [
+                100.0,
+                100.0
+              ],
+              "events": [
+                {
+                  "channel_pct": [
+                    22.92655549460232,
+                    20.900992267969638
+                  ],
+                  "rms_mA": [
+                    161.88378851600774,
+                    154.73143523159405
+                  ],
+                  "peak_normalized_pct": [
+                    33.85092985750813,
+                    66.55835181348482
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    100.0
+                  ],
+                  "center_us": 65.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    23.48742505898405,
+                    23.426124620711263
+                  ],
+                  "rms_mA": [
+                    162.19755566512552,
+                    155.02269324995586
+                  ],
+                  "peak_normalized_pct": [
+                    34.59261295199773,
+                    69.53338453097244
+                  ],
+                  "increment_ratio_pct": [
+                    100.0,
+                    99.99999999999999
+                  ],
+                  "center_us": 70.00000000000001,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                },
+                {
+                  "channel_pct": [
+                    23.05779692478227,
+                    21.018726211910693
+                  ],
+                  "rms_mA": [
+                    161.85075029569546,
+                    154.7165123744096
+                  ],
+                  "peak_normalized_pct": [
+                    34.01423414793782,
+                    66.69562835515765
+                  ],
+                  "increment_ratio_pct": [
+                    99.99999999999999,
+                    100.0
+                  ],
+                  "center_us": 75.0,
+                  "event_types": [
+                    "primary_gates",
+                    "secondary_gates"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

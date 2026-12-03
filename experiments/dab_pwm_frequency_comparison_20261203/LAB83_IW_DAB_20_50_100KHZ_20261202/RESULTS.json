@@ -1,0 +1,6460 @@
+{
+  "protocol": "# IW 56 匝 DAB 的 20、50、100 kHz 对照\n\n## Material Passport\n\n- Origin Skill: academic-research-suite / experiment-agent\n- Origin Mode: run\n- Origin Date: 2026-12-02\n- Version Label: LAB83 v1\n\n## 数据和控制\n\n1. 三档受控对照。采用同一套档案 IW 56 匝 R/L/C，取归档 100 kHz H0/H2 四端电压末周期。按 LAB82B 的时轴变换保留正负换流沿 ±400 ns 和组内相对时差，将组间间隔扩到对应周期，重新用完整 56 匝网络求各档稳态电流。100 kHz 也使用完整网络回放电流。用于隔离边沿形状及组内时差与周期变化的影响，桥输出为给定端口电压。H2 为归档副边母线 +10% 的另一激励。\n2. 闭环对照。复用 LAB82B 的 20 kHz H0/H2、LAB38/LAB42 的 100 kHz H0/H2。补算同样八周期、5 ns 的 50 kHz H0/H2 闭环，使用 LAB82B 的冻结电流指令。以实导出的记录为准，缺失档明确标记。100 kHz 的归档命令缓变；因此运行点不等功率、不等峰值电流，记录实际伏秒、电流和周期重复性。现有模型为线性 100 kHz 提取 R/L，电容为档案 IW，不替换为后续绝缘修正版。\n3. 本次只用 IW，无 OW。所有组均不换 C、端子方向、采样步长或评分频段。\n\n## 分析\n\n- 沿检测沿用 LAB76 的滞回与安静窗规则，时间阈值维持 ns/µs 尺度。按各档周期编号切分，剔除跨分界窗口。第 4–5 周期 H0（零起点 [3T,5T)）用于原始多事件时域，随后第 6 周期 H0 用其首个完整事件直接做原始端口频域 1–20 MHz。两路不互相送参数。末两周期 H0 及独立 H2 用冻结电容评分。单组可含两侧邻近沿；记录两侧最近沿间隔、组数及孤立组数、设计秩、条件数和参数。\n- 输出事件电流相对误差 P95、绝对 RMS 和相对于零电容预测残差的误差。各事件磁初态只由沿前信息确定。正对照用已知三电容合成信号。另用 100 kHz 冻结电容去预测同源 20/50 kHz H2。\n- 周期六系数采用 LAB51 固定背景与基。H0 末周期按各自本机频点在相同 0.1–2 MHz 拟合，H2 末周期全部本机 1.1–2 MHz 评分，另列共有 100 kHz 网格评分，逐端给出误差和绝对复谱范数。背景、三对角系数、六系数均比较。另报四路最弱单端复谱模均达到 3 mA 的奇次线数，此为情景阈值。按开关频率交换冻结系数，保留测试数据用于评分。\n- 记录端电压正半波伏秒代理、差模功率、四端最大峰值电流、最高 dV/dt。端电压伏秒用去均值积分的峰峰值，供工况比较。原 100 kHz 磁矩阵适用性与磁芯饱和需要实机独立校核。\n\n## 运行\n\n从实验目录执行 Python analyze.py。50 kHz 闭环在 MATLAB 批模式运行 run_50k_pair.m。\n",
+  "replay_controls": {
+    "archived_20k_H0_max_sample_difference": 5.684341886080802e-14,
+    "new_50k_H2_independent_time_step": {
+      "periodic_state_closure_relative": 5.3484656017454596e-15,
+      "time_step_vs_spectral_current_relative": 1.312987500973858e-09
+    }
+  },
+  "source_sha256": {
+    "LAB83_IW_DAB_20_50_100KHZ_20261202/PLAN.md": "ee2cebc304d337487dff53903671f8e4c16ff59b762b069c5562b498f48f929d",
+    "LAB83_IW_DAB_20_50_100KHZ_20261202/analyze.py": "194ca986ca04826cce596a1d3b96762423a54faed5f83e9d56b9beae1f106ac5",
+    "LAB80_RAW_SPECTRAL_DISJOINT_CROSSCHECK_20261123/spectral_port_fit.py": "25fc1421cf9edc906ebc4787d5d98781535addb435820468f7bfaeb8351aa2dd",
+    "LAB82B_DAB_RATE_GOAL_EIG_20261201/replay_control_20k_H0.csv": "1ad19df8d637fecac3d7e6c21580a695f0872dc56777af3af1f57b692d8f4211",
+    "hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923/LAB33_CLOSEDLOOP_4T_20261020/LAB30_L56_100KHZ_20261020.csv": "39e80b2c6b367575ff3d3d50cee544587f799459f93b3dce9e73d7dbf1324d28",
+    "hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923/LAB33_CLOSEDLOOP_4T_20261020/LAB30_R56_100KHZ_20261020.csv": "51619d0b29bcce7b565fb9f692b4823efa4e65684990f4ac2cae3b8ed6309a61",
+    "hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923/LAB33_CLOSEDLOOP_4T_20261020/LAB29_CNODE_IW56_20261020.csv": "27f1120abd9642d346ad68c7944cf2f459c963dced7b22f35c06418da7334f79",
+    "LAB82B_DAB_RATE_GOAL_EIG_20261201/H0_20k.csv": "f01092423a414df0ca56466cc639d018dbab47710fdb63d6c54f1072f666c678",
+    "LAB82B_DAB_RATE_GOAL_EIG_20261201/H2_20k.csv": "069fae87a752091289851ef74076aca34c8d496592313105626491a4a423beb0",
+    "LAB83_IW_DAB_20_50_100KHZ_20261202/H0_50k.csv": "a8d767fb4c9381d65f188a13ce3b2c0f3515eb9b00eaf17151b7120abefbf801",
+    "LAB83_IW_DAB_20_50_100KHZ_20261202/H2_50k.csv": "425c56df92fe51699f5dfff7582b6349f32b003bfb975c36ffcd5b8819bb13b0",
+    "hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923/LAB38_FOUR_CURRENT_DAB_20261026/closedloop_80us_5ns_four_current.csv": "37cb6f6a636d424bd569048edca4422fd8f6c0c86415661ea848e042a51b5095",
+    "hft-worktrees/experiments/experiments/workflow1_port_online_identification_20260923/LAB42_CM_PAPER_PLAN_AUDIT_20261028/closedloop_80us_5ns_four_current_bus110.csv": "220fcb8efe7302bbb8da5b8a56281e6babdba9ed9c5d27ab4e1778623dc9c0ef"
+  },
+  "closedloop_missing_kHz": [],
+  "replay": {
+    "20000": {
+      "operating": {
+        "H0": {
+          "peak_A": 8.493713946048752,
+          "primary_volt_seconds_mVs": 8.941011876996484,
+          "primary_abs_power_W": 7.429484133623168,
+          "diff_max_dvdt_V_per_ns": [
+            47.655827544604264,
+            64.16376885131079
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.0
+        },
+        "H2": {
+          "peak_A": 5.716031133621486,
+          "primary_volt_seconds_mVs": 9.144247419284605,
+          "primary_abs_power_W": 29.703543447605007,
+          "diff_max_dvdt_V_per_ns": [
+            48.36906304636358,
+            74.88570455506986
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.0
+        }
+      },
+      "event_diagnostic": {
+        "H0": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 1,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 80.0,
+          "min_scored_group_start_gap_us": 25.0
+        },
+        "H2": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 1,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 80.0,
+          "min_scored_group_start_gap_us": 25.0
+        }
+      },
+      "event_fit": {
+        "train_groups_td": 3,
+        "td_rejected": 1,
+        "td_fit": {
+          "rank": 3,
+          "min_absolute_singular_A_per_pF": 0.08094581884028035,
+          "condition": 1.6496018267585084
+        },
+        "fd_fit": {
+          "rank": 3,
+          "condition": 1.7771351342004826,
+          "selected_positive_bins": 30,
+          "time_points": 317,
+          "max_voltage_boundary_V_per_s": 143820124545.292
+        },
+        "fd_rejected": 1,
+        "fd_selected_event": [
+          "secondary_fall",
+          "primary_fall"
+        ],
+        "positive_control_max_pF": 3.065991904804832e-11
+      },
+      "three_cap_pF": {
+        "TD": [
+          5.775188420766261,
+          7.530669129697016,
+          11.04593738585778
+        ],
+        "FD": [
+          8.764798149919221,
+          9.095095678129331,
+          11.072916541197214
+        ]
+      },
+      "harmony_fit": {
+        "native_bins": 96,
+        "odd_over_3mA": 22,
+        "high_odd_over_3mA": 0,
+        "diagonal3": {
+          "rank": 3,
+          "condition": 1.0000000000000004
+        },
+        "six": {
+          "rank": 6,
+          "condition": 8.50935010935844
+        },
+        "six_pF": [
+          14.618555484099724,
+          14.9499257213462,
+          125.23807582415884,
+          -11.128342711845935,
+          -0.629703271761746,
+          0.9514159358059672
+        ],
+        "energy_eigenvalues_pF": [
+          3.6542693353513007,
+          25.901196349992478,
+          125.25109134426104
+        ]
+      },
+      "event_scores": {
+        "H0": {
+          "TD": {
+            "channel_pct_p95": [
+              0.58996043997004,
+              0.4169415652150056
+            ],
+            "rms_mA_p95": [
+              45.6495040983312,
+              32.2746601106923
+            ],
+            "increment_ratio_pct_p95": [
+              57.16010882697362,
+              36.69228440696957
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.5857607909466357,
+                  0.4169415652150007
+                ],
+                "rms_mA": [
+                  45.63844744254037,
+                  32.22957791287692
+                ],
+                "peak_normalized_pct": [
+                  2.1420035675392395,
+                  1.7227972374813696
+                ],
+                "increment_ratio_pct": [
+                  57.13961361074481,
+                  36.61916050670264
+                ],
+                "center_us": 325.06,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5904270676393072,
+                  0.41643518765425874
+                ],
+                "rms_mA": [
+                  45.650732615641296,
+                  32.279669243782855
+                ],
+                "peak_normalized_pct": [
+                  2.175273420535753,
+                  1.7155017265340236
+                ],
+                "increment_ratio_pct": [
+                  57.16238607322126,
+                  36.70040928477701
+                ],
+                "center_us": 350.06,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5857607909466304,
+                  0.41694156521500614
+                ],
+                "rms_mA": [
+                  45.63844744253996,
+                  32.229577912877346
+                ],
+                "peak_normalized_pct": [
+                  2.1420035675391293,
+                  1.7227972374814882
+                ],
+                "increment_ratio_pct": [
+                  57.139613610743815,
+                  36.61916050670253
+                ],
+                "center_us": 375.06000000000006,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              0.6340747066976347,
+              0.44438047175488976
+            ],
+            "rms_mA_p95": [
+              49.06292732722653,
+              34.399911387444504
+            ],
+            "increment_ratio_pct_p95": [
+              61.43423322418325,
+              39.10843153509658
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.6292838263718605,
+                  0.4443804717548898
+                ],
+                "rms_mA": [
+                  49.02946267519855,
+                  34.35060505421142
+                ],
+                "peak_normalized_pct": [
+                  3.9034178706963876,
+                  1.7217839046716994
+                ],
+                "increment_ratio_pct": [
+                  61.38518529427299,
+                  39.029065890433046
+                ],
+                "center_us": 325.06,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.6346070267338317,
+                  0.4438587916801231
+                ],
+                "rms_mA": [
+                  49.066645621896306,
+                  34.405389868914845
+                ],
+                "peak_normalized_pct": [
+                  3.958920700032336,
+                  1.7145235450339955
+                ],
+                "increment_ratio_pct": [
+                  61.43968299417328,
+                  39.117249940059196
+                ],
+                "center_us": 350.06,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.6292838263718497,
+                  0.4443804717548894
+                ],
+                "rms_mA": [
+                  49.029462675197706,
+                  34.3506050542114
+                ],
+                "peak_normalized_pct": [
+                  3.903417870696266,
+                  1.721783904671818
+                ],
+                "increment_ratio_pct": [
+                  61.385185294271416,
+                  39.02906589043238
+                ],
+                "center_us": 375.06000000000006,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              1.0321188905004206,
+              1.1385885406594487
+            ],
+            "rms_mA_p95": [
+              79.87181669348676,
+              88.01288032525542
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.0251395729362902,
+                  1.1385885406594323
+                ],
+                "rms_mA": [
+                  79.87181669348617,
+                  88.01288032525414
+                ],
+                "peak_normalized_pct": [
+                  2.8955632409591763,
+                  8.574815527731722
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 325.06,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.0328943702297675,
+                  1.1346881295598854
+                ],
+                "rms_mA": [
+                  79.86148891189691,
+                  87.95452114255347
+                ],
+                "peak_normalized_pct": [
+                  2.915837490777594,
+                  8.515858171268071
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 350.06,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.0251395729362986,
+                  1.1385885406594505
+                ],
+                "rms_mA": [
+                  79.87181669348683,
+                  88.01288032525557
+                ],
+                "peak_normalized_pct": [
+                  2.8955632409593086,
+                  8.57481552773184
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 375.06000000000006,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              0.5894564923705189,
+              0.417665930006366
+            ],
+            "rms_mA_p95": [
+              45.61050984534752,
+              32.33056677237214
+            ],
+            "increment_ratio_pct_p95": [
+              57.11128210672546,
+              36.75584333284318
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.5852573356555631,
+                  0.4176659300063608
+                ],
+                "rms_mA": [
+                  45.59922167291494,
+                  32.28557130242648
+                ],
+                "peak_normalized_pct": [
+                  2.1617440132016967,
+                  1.7253099957932538
+                ],
+                "increment_ratio_pct": [
+                  57.09050270874046,
+                  36.68278004664115
+                ],
+                "center_us": 325.06,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5899230653388473,
+                  0.4171563068213558
+                ],
+                "rms_mA": [
+                  45.61176408672892,
+                  32.33556626903272
+                ],
+                "peak_normalized_pct": [
+                  2.195248357022398,
+                  1.7179984356004305
+                ],
+                "increment_ratio_pct": [
+                  57.113590928723795,
+                  36.76396147575451
+                ],
+                "center_us": 350.06,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5852573356555575,
+                  0.41766593000636654
+                ],
+                "rms_mA": [
+                  45.5992216729145,
+                  32.28557130242692
+                ],
+                "peak_normalized_pct": [
+                  2.1617440132015755,
+                  1.7253099957933724
+                ],
+                "increment_ratio_pct": [
+                  57.09050270873944,
+                  36.68278004664106
+                ],
+                "center_us": 375.06000000000006,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              0.6338616907234738,
+              0.44619068327541617
+            ],
+            "rms_mA_p95": [
+              49.04644468369984,
+              34.53973783500405
+            ],
+            "increment_ratio_pct_p95": [
+              61.41359445360854,
+              39.267396835995996
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.6290713569204948,
+                  0.4461906832754162
+                ],
+                "rms_mA": [
+                  49.012908518554454,
+                  34.490534382700204
+                ],
+                "peak_normalized_pct": [
+                  3.906901544710095,
+                  1.7249904131268603
+                ],
+                "increment_ratio_pct": [
+                  61.36445938953036,
+                  39.18805322043709
+                ],
+                "center_us": 325.06,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.6343939500349158,
+                  0.44566252430603287
+                ],
+                "rms_mA": [
+                  49.05017092427155,
+                  34.54520488526003
+                ],
+                "peak_normalized_pct": [
+                  3.9624292726036776,
+                  1.717710129713207
+                ],
+                "increment_ratio_pct": [
+                  61.41905390517278,
+                  39.276212793280315
+                ],
+                "center_us": 350.06,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.6290713569204837,
+                  0.4461906832754157
+                ],
+                "rms_mA": [
+                  49.01290851855359,
+                  34.49053438270016
+                ],
+                "peak_normalized_pct": [
+                  3.906901544709974,
+                  1.7249904131269787
+                ],
+                "increment_ratio_pct": [
+                  61.36445938952877,
+                  39.188053220436416
+                ],
+                "center_us": 375.06000000000006,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        },
+        "H2": {
+          "TD": {
+            "channel_pct_p95": [
+              0.984972901670282,
+              0.7124690213557711
+            ],
+            "rms_mA_p95": [
+              48.15903606805558,
+              34.83093101748066
+            ],
+            "increment_ratio_pct_p95": [
+              57.65961225036494,
+              35.996603479864795
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.9717649715690178,
+                  0.7124690213557602
+                ],
+                "rms_mA": [
+                  48.15165671214163,
+                  34.79717877849172
+                ],
+                "peak_normalized_pct": [
+                  3.239079501584961,
+                  2.9494000725987064
+                ],
+                "increment_ratio_pct": [
+                  57.64024883737144,
+                  35.929090525759676
+                ],
+                "center_us": 325.06,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.9864404494593113,
+                  0.709629513349502
+                ],
+                "rms_mA": [
+                  48.159855996490464,
+                  34.83468126625714
+                ],
+                "peak_normalized_pct": [
+                  3.3194924959805303,
+                  2.9314619680462273
+                ],
+                "increment_ratio_pct": [
+                  57.661763740697545,
+                  36.00410491920978
+                ],
+                "center_us": 350.06,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.9717649715690161,
+                  0.7124690213557723
+                ],
+                "rms_mA": [
+                  48.15165671214155,
+                  34.79717877849231
+                ],
+                "peak_normalized_pct": [
+                  3.239079501584961,
+                  2.9494000725989022
+                ],
+                "increment_ratio_pct": [
+                  57.64024883737145,
+                  35.929090525759904
+                ],
+                "center_us": 375.06000000000006,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              1.0364297883964297,
+              0.763017123872268
+            ],
+            "rms_mA_p95": [
+              50.67490973212388,
+              37.28865802881358
+            ],
+            "increment_ratio_pct_p95": [
+              60.67180579544023,
+              38.53658083166351
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.0218816219846674,
+                  0.7630171238722658
+                ],
+                "rms_mA": [
+                  50.63497296347801,
+                  37.26596171144408
+                ],
+                "peak_normalized_pct": [
+                  6.003955104563474,
+                  2.947521350477782
+                ],
+                "increment_ratio_pct": [
+                  60.612918449231834,
+                  38.478180095668215
+                ],
+                "center_us": 325.06,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.03804625133107,
+                  0.7596717076621436
+                ],
+                "rms_mA": [
+                  50.679347150862306,
+                  37.29117984185462
+                ],
+                "peak_normalized_pct": [
+                  6.141626271465703,
+                  2.929651250552007
+                ],
+                "increment_ratio_pct": [
+                  60.67834883390782,
+                  38.543069802329654
+                ],
+                "center_us": 350.06,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.0218816219846667,
+                  0.7630171238722683
+                ],
+                "rms_mA": [
+                  50.634972963477985,
+                  37.265961711444206
+                ],
+                "peak_normalized_pct": [
+                  6.003955104563474,
+                  2.947521350477962
+                ],
+                "increment_ratio_pct": [
+                  60.61291844923191,
+                  38.47818009566793
+                ],
+                "center_us": 375.06000000000006,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              1.708253632987304,
+              1.9829865185286448
+            ],
+            "rms_mA_p95": [
+              83.5382526678514,
+              96.84959532594878
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.685913907677247,
+                  1.982986518528626
+                ],
+                "rms_mA": [
+                  83.53825266785141,
+                  96.84959532594787
+                ],
+                "peak_normalized_pct": [
+                  4.688310193063589,
+                  15.00470520271445
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 325.06,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.7107358246884214,
+                  1.9709683519194594
+                ],
+                "rms_mA": [
+                  83.52130228458368,
+                  96.75197132222361
+                ],
+                "peak_normalized_pct": [
+                  4.752623403226502,
+                  14.866785351289236
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 350.06,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.6859139076772438,
+                  1.982986518528647
+                ],
+                "rms_mA": [
+                  83.53825266785124,
+                  96.84959532594888
+                ],
+                "peak_normalized_pct": [
+                  4.688310193063555,
+                  15.004705202714627
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 375.06000000000006,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              0.9840650486823781,
+              0.7135783431853375
+            ],
+            "rms_mA_p95": [
+              48.11464732154062,
+              34.88507349747152
+            ],
+            "increment_ratio_pct_p95": [
+              57.60646671821337,
+              36.052557914664824
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.9708638924446559,
+                  0.7135783431853286
+                ],
+                "rms_mA": [
+                  48.10700759024882,
+                  34.851358355244294
+                ],
+                "peak_normalized_pct": [
+                  3.2700727878109292,
+                  2.9536712839761488
+                ],
+                "increment_ratio_pct": [
+                  57.58680132025573,
+                  35.98503250111872
+                ],
+                "center_us": 325.06,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.9855318438199028,
+                  0.710732384836644
+                ],
+                "rms_mA": [
+                  48.11549618057305,
+                  34.8888196243856
+                ],
+                "peak_normalized_pct": [
+                  3.3510979748512444,
+                  2.9356972324106887
+                ],
+                "increment_ratio_pct": [
+                  57.60865176243088,
+                  36.06006073839216
+                ],
+                "center_us": 350.06,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.9708638924446534,
+                  0.7135783431853385
+                ],
+                "rms_mA": [
+                  48.107007590248706,
+                  34.85135835524478
+                ],
+                "peak_normalized_pct": [
+                  3.2700727878109292,
+                  2.9536712839763286
+                ],
+                "increment_ratio_pct": [
+                  57.5868013202557,
+                  35.98503250111884
+                ],
+                "center_us": 375.06000000000006,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              1.0361283743380076,
+              0.7660500138112895
+            ],
+            "rms_mA_p95": [
+              50.66017242015193,
+              37.43646217176461
+            ],
+            "increment_ratio_pct_p95": [
+              60.65416118024267,
+              38.68933142658463
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.0215836587702731,
+                  0.766050013811287
+                ],
+                "rms_mA": [
+                  50.62020867084335,
+                  37.41408887242966
+                ],
+                "peak_normalized_pct": [
+                  6.009432352149354,
+                  2.952968772924797
+                ],
+                "increment_ratio_pct": [
+                  60.595244758242195,
+                  38.63112566088928
+                ],
+                "center_us": 325.06,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.0377444538455336,
+                  0.7626819465673067
+                ],
+                "rms_mA": [
+                  50.66461283674177,
+                  37.43894809391292
+                ],
+                "peak_normalized_pct": [
+                  6.147178416891728,
+                  2.9350538396731607
+                ],
+                "increment_ratio_pct": [
+                  60.660707449353815,
+                  38.69579873388411
+                ],
+                "center_us": 350.06,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.0215836587702736,
+                  0.7660500138112897
+                ],
+                "rms_mA": [
+                  50.62020867084337,
+                  37.4140888724298
+                ],
+                "peak_normalized_pct": [
+                  6.00943235214937,
+                  2.9529687729249927
+                ],
+                "increment_ratio_pct": [
+                  60.59524475824234,
+                  38.63112566088901
+                ],
+                "center_us": 375.06000000000006,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "harmonic_H2_scores": {
+        "background": {
+          "high_native": {
+            "pct": 18.51554587559856,
+            "abs_L2_mA": 3.0128301126397647,
+            "port_pct": [
+              7.615950563319498,
+              31.575686070463398,
+              5.408625488673819,
+              26.439202579747363
+            ],
+            "frequency_count": 46
+          },
+          "high_common": {
+            "pct": 18.230775156203705,
+            "abs_L2_mA": 1.3835680579974705,
+            "port_pct": [
+              7.009233666338339,
+              31.191425022820386,
+              6.090787386556801,
+              26.206701868050693
+            ],
+            "frequency_count": 10
+          }
+        },
+        "diagonal3": {
+          "high_native": {
+            "pct": 10.246955186867986,
+            "abs_L2_mA": 1.6673737494584169,
+            "port_pct": [
+              7.939243324736432,
+              13.008317954557375,
+              9.843713223510013,
+              11.287669965870903
+            ],
+            "frequency_count": 46
+          },
+          "high_common": {
+            "pct": 9.959074196933559,
+            "abs_L2_mA": 0.7558130045510019,
+            "port_pct": [
+              7.7622705341947045,
+              12.642032689633508,
+              9.559018852150794,
+              11.001966248437238
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six": {
+          "high_native": {
+            "pct": 0.9847360949463833,
+            "abs_L2_mA": 0.16023521962524065,
+            "port_pct": [
+              1.0777691108342,
+              1.6407059881331345,
+              0.45192343965563003,
+              0.6673546068211155
+            ],
+            "frequency_count": 46
+          },
+          "high_common": {
+            "pct": 0.9406400517808623,
+            "abs_L2_mA": 0.07138695522083843,
+            "port_pct": [
+              0.9932439792892355,
+              1.5384225082256542,
+              0.47140093695948665,
+              0.7269195389169638
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six_from_100k": {
+          "high_native": {
+            "pct": 0.9862450440202358,
+            "abs_L2_mA": 0.16048075422836217,
+            "port_pct": [
+              1.0770228518572977,
+              1.6867767317214388,
+              0.41801373420280197,
+              0.6194572955530728
+            ],
+            "frequency_count": 46
+          },
+          "high_common": {
+            "pct": 0.9463448369398615,
+            "abs_L2_mA": 0.07181990217213927,
+            "port_pct": [
+              0.9976988327937424,
+              1.5834300569026192,
+              0.4583552691774653,
+              0.6869996686145998
+            ],
+            "frequency_count": 10
+          }
+        }
+      }
+    },
+    "50000": {
+      "operating": {
+        "H0": {
+          "peak_A": 3.858029635956931,
+          "primary_volt_seconds_mVs": 3.5709386738522197,
+          "primary_abs_power_W": 57.85433686904512,
+          "diff_max_dvdt_V_per_ns": [
+            47.655827544604264,
+            64.16376885131079
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.0
+        },
+        "H2": {
+          "peak_A": 2.8272884029257055,
+          "primary_volt_seconds_mVs": 3.6516978589690434,
+          "primary_abs_power_W": 69.74443726569912,
+          "diff_max_dvdt_V_per_ns": [
+            48.36906304636358,
+            74.88570455506986
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.0
+        }
+      },
+      "event_diagnostic": {
+        "H0": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 1,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 80.0,
+          "min_scored_group_start_gap_us": 10.0
+        },
+        "H2": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 1,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 80.0,
+          "min_scored_group_start_gap_us": 10.0
+        }
+      },
+      "event_fit": {
+        "train_groups_td": 3,
+        "td_rejected": 1,
+        "td_fit": {
+          "rank": 3,
+          "min_absolute_singular_A_per_pF": 0.08096766153803324,
+          "condition": 1.6494289280110408
+        },
+        "fd_fit": {
+          "rank": 3,
+          "condition": 1.7771666157129242,
+          "selected_positive_bins": 30,
+          "time_points": 317,
+          "max_voltage_boundary_V_per_s": 142350264681.01108
+        },
+        "fd_rejected": 1,
+        "fd_selected_event": [
+          "secondary_fall",
+          "primary_fall"
+        ],
+        "positive_control_max_pF": 3.1107560971577186e-11
+      },
+      "three_cap_pF": {
+        "TD": [
+          5.78758126573817,
+          7.519282000972884,
+          11.074578309286602
+        ],
+        "FD": [
+          8.742296752242588,
+          9.102840583193613,
+          11.108309534638922
+        ]
+      },
+      "harmony_fit": {
+        "native_bins": 39,
+        "odd_over_3mA": 16,
+        "high_odd_over_3mA": 6,
+        "diagonal3": {
+          "rank": 3,
+          "condition": 1.0000000000000004
+        },
+        "six": {
+          "rank": 6,
+          "condition": 7.777961203571285
+        },
+        "six_pF": [
+          14.762062919768162,
+          15.105177587013745,
+          129.31628463211624,
+          -11.27763375098497,
+          0.14970148634497407,
+          0.11645764387203224
+        ],
+        "energy_eigenvalues_pF": [
+          3.654399308128033,
+          26.21255408270095,
+          129.31657174806918
+        ]
+      },
+      "event_scores": {
+        "H0": {
+          "TD": {
+            "channel_pct_p95": [
+              1.486377658432652,
+              1.0416492581901877
+            ],
+            "rms_mA_p95": [
+              45.92002593609343,
+              32.36659987253552
+            ],
+            "increment_ratio_pct_p95": [
+              57.332811334521615,
+              36.76717834129089
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.4612323716898001,
+                  1.0416492581901877
+                ],
+                "rms_mA": [
+                  45.90963432420942,
+                  32.32225470436788
+                ],
+                "peak_normalized_pct": [
+                  5.098083131026729,
+                  3.9441030451926173
+                ],
+                "increment_ratio_pct": [
+                  57.31277360638896,
+                  36.6948033503977
+                ],
+                "center_us": 130.00000000000003,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.4891715791818578,
+                  1.0351339999880242
+                ],
+                "rms_mA": [
+                  45.9211805596361,
+                  32.37152711344303
+                ],
+                "peak_normalized_pct": [
+                  5.228458447295602,
+                  3.913252993445091
+                ],
+                "increment_ratio_pct": [
+                  57.335037748758566,
+                  36.77522000694569
+                ],
+                "center_us": 140.00000000000003,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.4612323716898,
+                  1.0416492581901877
+                ],
+                "rms_mA": [
+                  45.90963432420941,
+                  32.32225470436788
+                ],
+                "peak_normalized_pct": [
+                  5.098083131026808,
+                  3.9441030451927532
+                ],
+                "increment_ratio_pct": [
+                  57.312773606389094,
+                  36.69480335039758
+                ],
+                "center_us": 150.0,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              1.594498639603038,
+              1.1114275172217702
+            ],
+            "rms_mA_p95": [
+              49.26026669467896,
+              34.53608497256013
+            ],
+            "increment_ratio_pct_p95": [
+              61.50322296048156,
+              39.231627776229914
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.5668416268343979,
+                  1.1114275172217707
+                ],
+                "rms_mA": [
+                  49.22771184485298,
+                  34.48746592447168
+                ],
+                "peak_normalized_pct": [
+                  9.22517746308963,
+                  3.942414589003364
+                ],
+                "increment_ratio_pct": [
+                  61.45500276042977,
+                  39.15292394441203
+                ],
+                "center_us": 130.00000000000003,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.5975716410217753,
+                  1.104522118177676
+                ],
+                "rms_mA": [
+                  49.263883900215156,
+                  34.5414870890144
+                ],
+                "peak_normalized_pct": [
+                  9.449032144214833,
+                  3.911647592699534
+                ],
+                "increment_ratio_pct": [
+                  61.50858076048727,
+                  39.2403726464319
+                ],
+                "center_us": 140.00000000000003,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.566841626834404,
+                  1.1114275172217654
+                ],
+                "rms_mA": [
+                  49.22771184485318,
+                  34.4874659244715
+                ],
+                "peak_normalized_pct": [
+                  9.225177463089748,
+                  3.9424145890034996
+                ],
+                "increment_ratio_pct": [
+                  61.45500276043017,
+                  39.15292394441171
+                ],
+                "center_us": 150.0,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              2.5925411073341813,
+              2.8386833095779527
+            ],
+            "rms_mA_p95": [
+              80.10366875542667,
+              88.08401123102807
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.00000000000001
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.549575390863493,
+                  2.838683309577944
+                ],
+                "rms_mA": [
+                  80.10366875542668,
+                  88.0840112310278
+                ],
+                "peak_normalized_pct": [
+                  6.862448793904572,
+                  19.61103902041742
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 130.00000000000003,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.5973150758309247,
+                  2.814759503253876
+                ],
+                "rms_mA": [
+                  80.0927013615342,
+                  88.02537988169497
+                ],
+                "peak_normalized_pct": [
+                  6.978941041735737,
+                  19.406067484008496
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.00000000000001
+                ],
+                "center_us": 140.00000000000003,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.549575390863487,
+                  2.8386833095779536
+                ],
+                "rms_mA": [
+                  80.10366875542648,
+                  88.0840112310281
+                ],
+                "peak_normalized_pct": [
+                  6.862448793904493,
+                  19.61103902041757
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 150.0,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              1.4857699138194584,
+              1.0425144441209222
+            ],
+            "rms_mA_p95": [
+              45.90125007139741,
+              32.3934198530661
+            ],
+            "increment_ratio_pct_p95": [
+              57.30936899147272,
+              36.797644774466754
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.4606305435217024,
+                  1.0425144441209218
+                ],
+                "rms_mA": [
+                  45.89072582501471,
+                  32.34910132265128
+                ],
+                "peak_normalized_pct": [
+                  5.125005799539859,
+                  3.946874970851213
+                ],
+                "increment_ratio_pct": [
+                  57.28916857120331,
+                  36.725281774243534
+                ],
+                "center_us": 130.00000000000003,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.4885631771858756,
+                  1.0359915193101976
+                ],
+                "rms_mA": [
+                  45.9024194321066,
+                  32.3983441342233
+                ],
+                "peak_normalized_pct": [
+                  5.255973973166182,
+                  3.915997382626191
+                ],
+                "increment_ratio_pct": [
+                  57.311613482613744,
+                  36.80568510782489
+                ],
+                "center_us": 140.00000000000003,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.4606305435217035,
+                  1.0425144441209222
+                ],
+                "rms_mA": [
+                  45.89072582501475,
+                  32.34910132265129
+                ],
+                "peak_normalized_pct": [
+                  5.125005799539924,
+                  3.9468749708513364
+                ],
+                "increment_ratio_pct": [
+                  57.2891685712035,
+                  36.72528177424342
+                ],
+                "center_us": 150.0,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              1.5958901295568921,
+              1.1133626715014433
+            ],
+            "rms_mA_p95": [
+              49.303254887013956,
+              34.59608608345222
+            ],
+            "increment_ratio_pct_p95": [
+              61.556895275156705,
+              39.29978665725302
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.5682030293698848,
+                  1.1133626715014437
+                ],
+                "rms_mA": [
+                  49.27048498195505,
+                  34.54751353553465
+                ],
+                "peak_normalized_pct": [
+                  9.261663144821854,
+                  3.9461426063882223
+                ],
+                "increment_ratio_pct": [
+                  61.50839998650771,
+                  39.22109478520796
+                ],
+                "center_us": 130.00000000000003,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.5989664740221146,
+                  1.10644058935427
+                ],
+                "rms_mA": [
+                  49.306895987576034,
+                  34.60148303322084
+                ],
+                "peak_normalized_pct": [
+                  9.486321274423855,
+                  3.915338927712825
+                ],
+                "increment_ratio_pct": [
+                  61.56228364056211,
+                  39.30853019859136
+                ],
+                "center_us": 140.00000000000003,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.568203029369891,
+                  1.1133626715014384
+                ],
+                "rms_mA": [
+                  49.27048498195524,
+                  34.54751353553448
+                ],
+                "peak_normalized_pct": [
+                  9.26166314482196,
+                  3.94614260638837
+                ],
+                "increment_ratio_pct": [
+                  61.50839998650811,
+                  39.22109478520765
+                ],
+                "center_us": 150.0,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        },
+        "H2": {
+          "TD": {
+            "channel_pct_p95": [
+              2.4408327055054535,
+              1.743942472726916
+            ],
+            "rms_mA_p95": [
+              48.42254608962056,
+              34.927136993209096
+            ],
+            "increment_ratio_pct_p95": [
+              57.816277976399135,
+              36.068509478798084
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.3639547460910406,
+                  1.7439424727269064
+                ],
+                "rms_mA": [
+                  48.41587375619044,
+                  34.89408011791343
+                ],
+                "peak_normalized_pct": [
+                  7.394733467775809,
+                  6.308875575628464
+                ],
+                "increment_ratio_pct": [
+                  57.79733771647537,
+                  36.00161203294531
+                ],
+                "center_us": 130.00000000000003,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.4493747009959432,
+                  1.7214625954168845
+                ],
+                "rms_mA": [
+                  48.423287460001674,
+                  34.930809979353036
+                ],
+                "peak_normalized_pct": [
+                  7.7119987487491075,
+                  6.235613967700009
+                ],
+                "increment_ratio_pct": [
+                  57.818382449723984,
+                  36.07594252833725
+                ],
+                "center_us": 140.00000000000003,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.363954746091046,
+                  1.743942472726917
+                ],
+                "rms_mA": [
+                  48.41587375619055,
+                  34.894080117913646
+                ],
+                "peak_normalized_pct": [
+                  7.394733467775829,
+                  6.308875575628446
+                ],
+                "increment_ratio_pct": [
+                  57.797337716475504,
+                  36.0016120329456
+                ],
+                "center_us": 150.0,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              2.5647429265484543,
+              1.8698191438653042
+            ],
+            "rms_mA_p95": [
+              50.88063255622513,
+              37.43459446755593
+            ],
+            "increment_ratio_pct_p95": [
+              60.751221731068966,
+              38.65790592260862
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.4824037425196064,
+                  1.869819143865292
+                ],
+                "rms_mA": [
+                  50.84181345199714,
+                  37.41271288038695
+                ],
+                "peak_normalized_pct": [
+                  13.607605548160915,
+                  6.305855779489195
+                ],
+                "increment_ratio_pct": [
+                  60.69334774377382,
+                  38.60018575266023
+                ],
+                "center_us": 130.00000000000003,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.573891724773881,
+                  1.8449740947609599
+                ],
+                "rms_mA": [
+                  50.88494579002822,
+                  37.43702575501912
+                ],
+                "peak_normalized_pct": [
+                  14.16554071341613,
+                  6.232748640228389
+                ],
+                "increment_ratio_pct": [
+                  60.75765217410174,
+                  38.66431927482507
+                ],
+                "center_us": 140.00000000000003,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.4824037425196144,
+                  1.8698191438653056
+                ],
+                "rms_mA": [
+                  50.841813451997304,
+                  37.41271288038722
+                ],
+                "peak_normalized_pct": [
+                  13.607605548160933,
+                  6.305855779489178
+                ],
+                "increment_ratio_pct": [
+                  60.69334774377401,
+                  38.60018575266059
+                ],
+                "center_us": 150.0,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              4.221700221682425,
+              4.844067735441993
+            ],
+            "rms_mA_p95": [
+              83.76834585996734,
+              96.92366021271943
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  4.090075493939551,
+                  4.844067735441994
+                ],
+                "rms_mA": [
+                  83.76834585996734,
+                  96.92366021271945
+                ],
+                "peak_normalized_pct": [
+                  10.655868449767288,
+                  32.06332173294809
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 130.00000000000003,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.236325191431633,
+                  4.771774414666214
+                ],
+                "rms_mA": [
+                  83.75067825895712,
+                  96.82577233267092
+                ],
+                "peak_normalized_pct": [
+                  10.992847171929549,
+                  31.591875461229794
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 140.00000000000003,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.09007549393955,
+                  4.8440677354419845
+                ],
+                "rms_mA": [
+                  83.76834585996733,
+                  96.92366021271924
+                ],
+                "peak_normalized_pct": [
+                  10.65586844976725,
+                  32.06332173294805
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 150.0,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              2.4397088292394513,
+              1.7452448233127993
+            ],
+            "rms_mA_p95": [
+              48.400249477742555,
+              34.95317482179838
+            ],
+            "increment_ratio_pct_p95": [
+              57.78965593726776,
+              36.09539818435651
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.3628584961464587,
+                  1.7452448233127895
+                ],
+                "rms_mA": [
+                  48.39342159249743,
+                  34.92013850366646
+                ],
+                "peak_normalized_pct": [
+                  7.43526989732419,
+                  6.313277472891798
+                ],
+                "increment_ratio_pct": [
+                  57.770535034074854,
+                  36.028497507241106
+                ],
+                "center_us": 130.00000000000003,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.448247755138672,
+                  1.722745680921219
+                ],
+                "rms_mA": [
+                  48.40100813165867,
+                  34.95684552381301
+                ],
+                "peak_normalized_pct": [
+                  7.754072367152609,
+                  6.239954681081071
+                ],
+                "increment_ratio_pct": [
+                  57.791780482066955,
+                  36.10283159292486
+                ],
+                "center_us": 140.00000000000003,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.3628584961464645,
+                  1.7452448233128004
+                ],
+                "rms_mA": [
+                  48.39342159249755,
+                  34.92013850366668
+                ],
+                "peak_normalized_pct": [
+                  7.43526989732421,
+                  6.3132774728917616
+                ],
+                "increment_ratio_pct": [
+                  57.770535034075,
+                  36.0284975072414
+                ],
+                "center_us": 150.0,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              2.566634352819367,
+              1.8729495559920606
+            ],
+            "rms_mA_p95": [
+              50.91815473514343,
+              37.497114962764314
+            ],
+            "increment_ratio_pct_p95": [
+              60.7960230319836,
+              38.722469486454024
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.484222263991743,
+                  1.8729495559920497
+                ],
+                "rms_mA": [
+                  50.87905837225776,
+                  37.475348462271924
+                ],
+                "peak_normalized_pct": [
+                  13.662540637187803,
+                  6.311774180174805
+                ],
+                "increment_ratio_pct": [
+                  60.73780955077056,
+                  38.66480937680681
+                ],
+                "center_us": 130.00000000000003,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.5757912515779915,
+                  1.8480546039437225
+                ],
+                "rms_mA": [
+                  50.92249877546405,
+                  37.499533462818995
+                ],
+                "peak_normalized_pct": [
+                  14.222559017800169,
+                  6.238585375875493
+                ],
+                "increment_ratio_pct": [
+                  60.80249119656281,
+                  38.72887616530368
+                ],
+                "center_us": 140.00000000000003,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.4842222639917497,
+                  1.8729495559920617
+                ],
+                "rms_mA": [
+                  50.87905837225789,
+                  37.475348462272166
+                ],
+                "peak_normalized_pct": [
+                  13.66254063718782,
+                  6.31177418017477
+                ],
+                "increment_ratio_pct": [
+                  60.73780955077073,
+                  38.664809376807135
+                ],
+                "center_us": 150.0,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "harmonic_H2_scores": {
+        "background": {
+          "high_native": {
+            "pct": 18.451513961103053,
+            "abs_L2_mA": 4.906093155808235,
+            "port_pct": [
+              9.847166329156614,
+              28.881933085806597,
+              8.751418105721525,
+              24.735240050420526
+            ],
+            "frequency_count": 19
+          },
+          "high_common": {
+            "pct": 31.43689703153426,
+            "abs_L2_mA": 0.0034100529929284398,
+            "port_pct": [
+              38.1288051853317,
+              26.83242951121518,
+              32.131342074646255,
+              29.14410803934311
+            ],
+            "frequency_count": 10
+          }
+        },
+        "diagonal3": {
+          "high_native": {
+            "pct": 10.209155991892736,
+            "abs_L2_mA": 2.714523612750165,
+            "port_pct": [
+              8.234960717540405,
+              12.166220117332902,
+              9.997650463978237,
+              11.06555627985043
+            ],
+            "frequency_count": 19
+          },
+          "high_common": {
+            "pct": 11.122161744185233,
+            "abs_L2_mA": 0.001206453706469453,
+            "port_pct": [
+              11.85993403014266,
+              8.666296233280507,
+              12.115443999715339,
+              11.902159709121399
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six": {
+          "high_native": {
+            "pct": 0.9553420092202103,
+            "abs_L2_mA": 0.25401692797522435,
+            "port_pct": [
+              1.0291971063867171,
+              1.5260237514437163,
+              0.4969988120123609,
+              0.6536709646319918
+            ],
+            "frequency_count": 19
+          },
+          "high_common": {
+            "pct": 1.4135437015687702,
+            "abs_L2_mA": 0.0001533312567501348,
+            "port_pct": [
+              1.5195361335810988,
+              1.261589698244951,
+              1.4170441222234067,
+              1.4733607727417728
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six_from_100k": {
+          "high_native": {
+            "pct": 0.9785272179728296,
+            "abs_L2_mA": 0.2601816683979886,
+            "port_pct": [
+              1.0947208382056675,
+              1.5981484197246065,
+              0.416941673231016,
+              0.5940906712216582
+            ],
+            "frequency_count": 19
+          },
+          "high_common": {
+            "pct": 1.3720697934372608,
+            "abs_L2_mA": 0.00014883245954345036,
+            "port_pct": [
+              1.7784552358801802,
+              1.4125529944186053,
+              0.9994983117466545,
+              1.2153151560597568
+            ],
+            "frequency_count": 10
+          }
+        }
+      }
+    },
+    "100000": {
+      "operating": {
+        "H0": {
+          "peak_A": 2.309686345530026,
+          "primary_volt_seconds_mVs": 1.7809132992034067,
+          "primary_abs_power_W": 65.79224360187436,
+          "diff_max_dvdt_V_per_ns": [
+            47.655827544604264,
+            64.16376885131079
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.0
+        },
+        "H2": {
+          "peak_A": 1.8636132471035909,
+          "primary_volt_seconds_mVs": 1.82084698028456,
+          "primary_abs_power_W": 73.97415942793009,
+          "diff_max_dvdt_V_per_ns": [
+            48.36906304636358,
+            74.88570455506986
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.0
+        }
+      },
+      "event_diagnostic": {
+        "H0": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 2,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 80.0,
+          "min_scored_group_start_gap_us": 5.0
+        },
+        "H2": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 2,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 80.0,
+          "min_scored_group_start_gap_us": 5.0
+        }
+      },
+      "event_fit": {
+        "train_groups_td": 3,
+        "td_rejected": 1,
+        "td_fit": {
+          "rank": 3,
+          "min_absolute_singular_A_per_pF": 0.08100422068400212,
+          "condition": 1.649240519819263
+        },
+        "fd_fit": {
+          "rank": 3,
+          "condition": 1.7765538425791034,
+          "selected_positive_bins": 30,
+          "time_points": 319,
+          "max_voltage_boundary_V_per_s": 141949829534.49902
+        },
+        "fd_rejected": 1,
+        "fd_selected_event": [
+          "secondary_fall",
+          "primary_fall"
+        ],
+        "positive_control_max_pF": 2.928146614067373e-11
+      },
+      "three_cap_pF": {
+        "TD": [
+          5.805144637545399,
+          7.512798726313783,
+          11.101415364665419
+        ],
+        "FD": [
+          8.766099332577808,
+          9.102509311538029,
+          11.144669149361947
+        ]
+      },
+      "harmony_fit": {
+        "native_bins": 20,
+        "odd_over_3mA": 10,
+        "high_odd_over_3mA": 5,
+        "diagonal3": {
+          "rank": 3,
+          "condition": 1.0000000000000004
+        },
+        "six": {
+          "rank": 6,
+          "condition": 42.13922884325645
+        },
+        "six_pF": [
+          14.736294751267337,
+          15.078527943289064,
+          127.67314902599368,
+          -11.252150740463648,
+          0.0015524264257853085,
+          0.29740087513528957
+        ],
+        "energy_eigenvalues_pF": [
+          3.6536046561703084,
+          26.16042541040394,
+          127.67394165397582
+        ]
+      },
+      "event_scores": {
+        "H0": {
+          "TD": {
+            "channel_pct_p95": [
+              2.976569476822222,
+              2.076638312303124
+            ],
+            "rms_mA_p95": [
+              45.70896104800436,
+              32.30419675745608
+            ],
+            "increment_ratio_pct_p95": [
+              57.364367918900356,
+              36.93504498764544
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.8812673478844584,
+                  2.0766383123031193
+                ],
+                "rms_mA": [
+                  45.70004698333956,
+                  32.26048459869764
+                ],
+                "peak_normalized_pct": [
+                  9.430142601129873,
+                  6.937429062812701
+                ],
+                "increment_ratio_pct": [
+                  57.34528118078225,
+                  36.86300917959892
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.98715860225975,
+                  2.041626404467921
+                ],
+                "rms_mA": [
+                  45.70995149963376,
+                  32.30905366398479
+                ],
+                "peak_normalized_pct": [
+                  9.804290652126085,
+                  6.837288074502433
+                ],
+                "increment_ratio_pct": [
+                  57.36648866758012,
+                  36.94304896631727
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.881267347884471,
+                  2.0766383123031242
+                ],
+                "rms_mA": [
+                  45.70004698333975,
+                  32.260484598697715
+                ],
+                "peak_normalized_pct": [
+                  9.430142601129933,
+                  6.937429062812722
+                ],
+                "increment_ratio_pct": [
+                  57.34528118078247,
+                  36.86300917959896
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              3.1930655766064544,
+              2.2161829585150885
+            ],
+            "rms_mA_p95": [
+              49.0334540679997,
+              34.476254539811045
+            ],
+            "increment_ratio_pct_p95": [
+              61.536579566910454,
+              39.41847015051965
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  3.089465330487859,
+                  2.2161829585150867
+                ],
+                "rms_mA": [
+                  49.002294375896845,
+                  34.428304523467844
+                ],
+                "peak_normalized_pct": [
+                  17.06942984824217,
+                  6.936142565434308
+                ],
+                "increment_ratio_pct": [
+                  61.48900351270324,
+                  39.340106680786114
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  3.204576715064075,
+                  2.178909653723618
+                ],
+                "rms_mA": [
+                  49.036916256011104,
+                  34.48158231940473
+                ],
+                "peak_normalized_pct": [
+                  17.723918532240763,
+                  6.836139143888835
+                ],
+                "increment_ratio_pct": [
+                  61.54186579515568,
+                  39.42717720271227
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  3.08946533048787,
+                  2.216182958515089
+                ],
+                "rms_mA": [
+                  49.00229437589703,
+                  34.42830452346788
+                ],
+                "peak_normalized_pct": [
+                  17.06942984824222,
+                  6.9361425654343725
+                ],
+                "increment_ratio_pct": [
+                  61.48900351270344,
+                  39.34010668078611
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              5.1888761213467935,
+              5.633393362396454
+            ],
+            "rms_mA_p95": [
+              79.69277688127326,
+              87.51451744355036
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  5.024419252215715,
+                  5.63339336239645
+                ],
+                "rms_mA": [
+                  79.69277688127323,
+                  87.51451744355028
+                ],
+                "peak_normalized_pct": [
+                  12.706343860343265,
+                  34.45906432246724
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  5.207149106805802,
+                  5.526415554734988
+                ],
+                "rms_mA": [
+                  79.68058105230713,
+                  87.45638101890965
+                ],
+                "peak_normalized_pct": [
+                  13.099558284710364,
+                  33.87166917550596
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  5.024419252215717,
+                  5.633393362396455
+                ],
+                "rms_mA": [
+                  79.69277688127326,
+                  87.51451744355037
+                ],
+                "peak_normalized_pct": [
+                  12.706343860343193,
+                  34.45906432246729
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              2.976569476822222,
+              2.076638312303124
+            ],
+            "rms_mA_p95": [
+              45.70896104800436,
+              32.30419675745608
+            ],
+            "increment_ratio_pct_p95": [
+              57.364367918900356,
+              36.93504498764544
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.8812673478844584,
+                  2.0766383123031193
+                ],
+                "rms_mA": [
+                  45.70004698333956,
+                  32.26048459869764
+                ],
+                "peak_normalized_pct": [
+                  9.430142601129873,
+                  6.937429062812701
+                ],
+                "increment_ratio_pct": [
+                  57.34528118078225,
+                  36.86300917959892
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.98715860225975,
+                  2.041626404467921
+                ],
+                "rms_mA": [
+                  45.70995149963376,
+                  32.30905366398479
+                ],
+                "peak_normalized_pct": [
+                  9.804290652126085,
+                  6.837288074502433
+                ],
+                "increment_ratio_pct": [
+                  57.36648866758012,
+                  36.94304896631727
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.881267347884471,
+                  2.0766383123031242
+                ],
+                "rms_mA": [
+                  45.70004698333975,
+                  32.260484598697715
+                ],
+                "peak_normalized_pct": [
+                  9.430142601129933,
+                  6.937429062812722
+                ],
+                "increment_ratio_pct": [
+                  57.34528118078247,
+                  36.86300917959896
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              3.1930655766064544,
+              2.2161829585150885
+            ],
+            "rms_mA_p95": [
+              49.0334540679997,
+              34.476254539811045
+            ],
+            "increment_ratio_pct_p95": [
+              61.536579566910454,
+              39.41847015051965
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  3.089465330487859,
+                  2.2161829585150867
+                ],
+                "rms_mA": [
+                  49.002294375896845,
+                  34.428304523467844
+                ],
+                "peak_normalized_pct": [
+                  17.06942984824217,
+                  6.936142565434308
+                ],
+                "increment_ratio_pct": [
+                  61.48900351270324,
+                  39.340106680786114
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  3.204576715064075,
+                  2.178909653723618
+                ],
+                "rms_mA": [
+                  49.036916256011104,
+                  34.48158231940473
+                ],
+                "peak_normalized_pct": [
+                  17.723918532240763,
+                  6.836139143888835
+                ],
+                "increment_ratio_pct": [
+                  61.54186579515568,
+                  39.42717720271227
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  3.08946533048787,
+                  2.216182958515089
+                ],
+                "rms_mA": [
+                  49.00229437589703,
+                  34.42830452346788
+                ],
+                "peak_normalized_pct": [
+                  17.06942984824222,
+                  6.9361425654343725
+                ],
+                "increment_ratio_pct": [
+                  61.48900351270344,
+                  39.34010668078611
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        },
+        "H2": {
+          "TD": {
+            "channel_pct_p95": [
+              4.745203703345427,
+              3.361465634100399
+            ],
+            "rms_mA_p95": [
+              48.1731715628561,
+              34.85812074702556
+            ],
+            "increment_ratio_pct_p95": [
+              57.82995082928544,
+              36.23427898102926
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  4.473271367544006,
+                  3.3614656341003895
+                ],
+                "rms_mA": [
+                  48.16798293428105,
+                  34.82557805088132
+                ],
+                "peak_normalized_pct": [
+                  12.908608673106665,
+                  10.202722356515311
+                ],
+                "increment_ratio_pct": [
+                  57.8119218849556,
+                  36.167603394138084
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.775418407323363,
+                  3.2583557342698795
+                ],
+                "rms_mA": [
+                  48.173748077142214,
+                  34.86173660215269
+                ],
+                "peak_normalized_pct": [
+                  13.761073186018171,
+                  9.990674503614118
+                ],
+                "increment_ratio_pct": [
+                  57.831954045322085,
+                  36.241687379572724
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.473271367543998,
+                  3.3614656341003997
+                ],
+                "rms_mA": [
+                  48.16798293428096,
+                  34.82557805088142
+                ],
+                "peak_normalized_pct": [
+                  12.908608673106713,
+                  10.202722356515382
+                ],
+                "increment_ratio_pct": [
+                  57.811921884955574,
+                  36.16760339413813
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              4.98683842393111,
+              3.604692753014647
+            ],
+            "rms_mA_p95": [
+              50.62603763377612,
+              37.36690714311583
+            ],
+            "increment_ratio_pct_p95": [
+              60.77451855194339,
+              38.84210794929186
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  4.698078831356882,
+                  3.6046927530146404
+                ],
+                "rms_mA": [
+                  50.588699495097,
+                  37.34546846056154
+                ],
+                "peak_normalized_pct": [
+                  23.7616947379109,
+                  10.20029474132014
+                ],
+                "increment_ratio_pct": [
+                  60.71730152085293,
+                  38.784599350410524
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  5.018922823106025,
+                  3.492724392985446
+                ],
+                "rms_mA": [
+                  50.63018631585158,
+                  37.36928921895519
+                ],
+                "peak_normalized_pct": [
+                  25.28443843425516,
+                  9.988483843856931
+                ],
+                "increment_ratio_pct": [
+                  60.78087599984232,
+                  38.848497793612005
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.698078831356881,
+                  3.604692753014648
+                ],
+                "rms_mA": [
+                  50.58869949509699,
+                  37.34546846056162
+                ],
+                "peak_normalized_pct": [
+                  23.761694737910933,
+                  10.200294741320198
+                ],
+                "increment_ratio_pct": [
+                  60.717301520853006,
+                  38.784599350410545
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              8.205426883948057,
+              9.294134304307288
+            ],
+            "rms_mA_p95": [
+              83.31842527244505,
+              96.28942695308857
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  7.737627848535659,
+                  9.294134304307274
+                ],
+                "rms_mA": [
+                  83.31842527244507,
+                  96.28942695308841
+                ],
+                "peak_normalized_pct": [
+                  18.620822586131013,
+                  51.80019212193513
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  8.257404554549435,
+                  8.990629216967475
+                ],
+                "rms_mA": [
+                  83.29953374805412,
+                  96.19236609220953
+                ],
+                "peak_normalized_pct": [
+                  19.635476055852795,
+                  50.56502594549942
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  7.737627848535648,
+                  9.29413430430729
+                ],
+                "rms_mA": [
+                  83.31842527244494,
+                  96.28942695308858
+                ],
+                "peak_normalized_pct": [
+                  18.62082258613098,
+                  51.80019212193519
+                ],
+                "increment_ratio_pct": [
+                  99.99999999999999,
+                  100.0
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              4.745203703345427,
+              3.361465634100399
+            ],
+            "rms_mA_p95": [
+              48.1731715628561,
+              34.85812074702556
+            ],
+            "increment_ratio_pct_p95": [
+              57.82995082928544,
+              36.23427898102926
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  4.473271367544006,
+                  3.3614656341003895
+                ],
+                "rms_mA": [
+                  48.16798293428105,
+                  34.82557805088132
+                ],
+                "peak_normalized_pct": [
+                  12.908608673106665,
+                  10.202722356515311
+                ],
+                "increment_ratio_pct": [
+                  57.8119218849556,
+                  36.167603394138084
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.775418407323363,
+                  3.2583557342698795
+                ],
+                "rms_mA": [
+                  48.173748077142214,
+                  34.86173660215269
+                ],
+                "peak_normalized_pct": [
+                  13.761073186018171,
+                  9.990674503614118
+                ],
+                "increment_ratio_pct": [
+                  57.831954045322085,
+                  36.241687379572724
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.473271367543998,
+                  3.3614656341003997
+                ],
+                "rms_mA": [
+                  48.16798293428096,
+                  34.82557805088142
+                ],
+                "peak_normalized_pct": [
+                  12.908608673106713,
+                  10.202722356515382
+                ],
+                "increment_ratio_pct": [
+                  57.811921884955574,
+                  36.16760339413813
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              4.98683842393111,
+              3.604692753014647
+            ],
+            "rms_mA_p95": [
+              50.62603763377612,
+              37.36690714311583
+            ],
+            "increment_ratio_pct_p95": [
+              60.77451855194339,
+              38.84210794929186
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  4.698078831356882,
+                  3.6046927530146404
+                ],
+                "rms_mA": [
+                  50.588699495097,
+                  37.34546846056154
+                ],
+                "peak_normalized_pct": [
+                  23.7616947379109,
+                  10.20029474132014
+                ],
+                "increment_ratio_pct": [
+                  60.71730152085293,
+                  38.784599350410524
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  5.018922823106025,
+                  3.492724392985446
+                ],
+                "rms_mA": [
+                  50.63018631585158,
+                  37.36928921895519
+                ],
+                "peak_normalized_pct": [
+                  25.28443843425516,
+                  9.988483843856931
+                ],
+                "increment_ratio_pct": [
+                  60.78087599984232,
+                  38.848497793612005
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.698078831356881,
+                  3.604692753014648
+                ],
+                "rms_mA": [
+                  50.58869949509699,
+                  37.34546846056162
+                ],
+                "peak_normalized_pct": [
+                  23.761694737910933,
+                  10.200294741320198
+                ],
+                "increment_ratio_pct": [
+                  60.717301520853006,
+                  38.784599350410545
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "harmonic_H2_scores": {
+        "background": {
+          "high_native": {
+            "pct": 16.59183023640244,
+            "abs_L2_mA": 6.658650748969124,
+            "port_pct": [
+              6.60123295802645,
+              27.983924805473205,
+              3.626802113076621,
+              23.653496132533732
+            ],
+            "frequency_count": 10
+          },
+          "high_common": {
+            "pct": 16.59183023640244,
+            "abs_L2_mA": 6.658650748969124,
+            "port_pct": [
+              6.60123295802645,
+              27.983924805473205,
+              3.626802113076621,
+              23.653496132533732
+            ],
+            "frequency_count": 10
+          }
+        },
+        "diagonal3": {
+          "high_native": {
+            "pct": 9.629813564774244,
+            "abs_L2_mA": 3.864646901029307,
+            "port_pct": [
+              7.626482478938695,
+              11.772933612603174,
+              9.390084568415917,
+              10.51603264625875
+            ],
+            "frequency_count": 10
+          },
+          "high_common": {
+            "pct": 9.629813564774244,
+            "abs_L2_mA": 3.864646901029307,
+            "port_pct": [
+              7.626482478938695,
+              11.772933612603174,
+              9.390084568415917,
+              10.51603264625875
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six": {
+          "high_native": {
+            "pct": 0.7617994052563091,
+            "abs_L2_mA": 0.3057261379907913,
+            "port_pct": [
+              0.7958458364738682,
+              1.2588275542740626,
+              0.3784501055404325,
+              0.563126302359626
+            ],
+            "frequency_count": 10
+          },
+          "high_common": {
+            "pct": 0.7617994052563091,
+            "abs_L2_mA": 0.3057261379907913,
+            "port_pct": [
+              0.7958458364738682,
+              1.2588275542740626,
+              0.3784501055404325,
+              0.563126302359626
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six_from_100k": {
+          "high_native": {
+            "pct": 0.7617994052563091,
+            "abs_L2_mA": 0.3057261379907913,
+            "port_pct": [
+              0.7958458364738682,
+              1.2588275542740626,
+              0.3784501055404325,
+              0.563126302359626
+            ],
+            "frequency_count": 10
+          },
+          "high_common": {
+            "pct": 0.7617994052563091,
+            "abs_L2_mA": 0.3057261379907913,
+            "port_pct": [
+              0.7958458364738682,
+              1.2588275542740626,
+              0.3784501055404325,
+              0.563126302359626
+            ],
+            "frequency_count": 10
+          }
+        }
+      }
+    }
+  },
+  "closedloop": {
+    "20000": {
+      "operating": {
+        "H0": {
+          "peak_A": 8.95996918297059,
+          "primary_volt_seconds_mVs": 8.889955005807746,
+          "primary_abs_power_W": 253.72612102675387,
+          "diff_max_dvdt_V_per_ns": [
+            40.57674082050814,
+            76.43024860354775
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.45926429016965586
+        },
+        "H2": {
+          "peak_A": 6.08475590789268,
+          "primary_volt_seconds_mVs": 9.092318544531452,
+          "primary_abs_power_W": 292.24214334612844,
+          "diff_max_dvdt_V_per_ns": [
+            42.6462766303958,
+            81.92299416855334
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.9295299012189161
+        }
+      },
+      "event_diagnostic": {
+        "H0": {
+          "detected_edges": 8,
+          "score_groups": 4,
+          "rejected_groups": 4,
+          "single_edge_groups": 4,
+          "median_nearest_other_side_edge_ns": 380.0,
+          "min_scored_group_start_gap_us": 24.995
+        },
+        "H2": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 1,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 362.5,
+          "min_scored_group_start_gap_us": 25.0
+        }
+      },
+      "event_fit": {
+        "train_groups_td": 3,
+        "td_rejected": 1,
+        "td_fit": {
+          "rank": 3,
+          "min_absolute_singular_A_per_pF": 0.07129859664511219,
+          "condition": 1.7359848673901022
+        },
+        "fd_fit": {
+          "rank": 3,
+          "condition": 1.7573076300898032,
+          "selected_positive_bins": 25,
+          "time_points": 263,
+          "max_voltage_boundary_V_per_s": 119971689157.84613
+        },
+        "fd_rejected": 1,
+        "fd_selected_event": [
+          "secondary_fall"
+        ],
+        "positive_control_max_pF": 1.4769341305509442e-10
+      },
+      "three_cap_pF": {
+        "TD": [
+          3.8450387757881033,
+          7.799927567354795,
+          9.675046000451621
+        ],
+        "FD": [
+          11.534336829993974,
+          9.135074567701087,
+          11.71773473354156
+        ]
+      },
+      "harmony_fit": {
+        "native_bins": 96,
+        "odd_over_3mA": 37,
+        "high_odd_over_3mA": 12,
+        "diagonal3": {
+          "rank": 3,
+          "condition": 1.0000000000000004
+        },
+        "six": {
+          "rank": 6,
+          "condition": 61.94960397986788
+        },
+        "six_pF": [
+          27.21851878557831,
+          31.733575229829317,
+          466.9913587713272,
+          -25.980350542704866,
+          63.4915854627376,
+          -66.54261162377003
+        ],
+        "energy_eigenvalues_pF": [
+          3.386713171477139,
+          35.942273891683456,
+          486.6144657235742
+        ]
+      },
+      "event_scores": {
+        "H0": {
+          "TD": {
+            "channel_pct_p95": [
+              0.6030520922522243,
+              0.5062029524425998
+            ],
+            "rms_mA_p95": [
+              44.048359683691125,
+              36.82580608701715
+            ],
+            "increment_ratio_pct_p95": [
+              88.9017096313618,
+              32.28807567933999
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.5727716978352962,
+                  0.4787666113452296
+                ],
+                "rms_mA": [
+                  44.03416551476862,
+                  36.76265221435696
+                ],
+                "peak_normalized_pct": [
+                  1.7081795776148325,
+                  1.7338093988579102
+                ],
+                "increment_ratio_pct": [
+                  88.90208474538868,
+                  32.15712213338194
+                ],
+                "center_us": 324.68,
+                "event_types": [
+                  "secondary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.6031478957016934,
+                  0.5062842495770031
+                ],
+                "rms_mA": [
+                  44.047456210873804,
+                  36.82520041415164
+                ],
+                "peak_normalized_pct": [
+                  1.769695771771844,
+                  1.8133300977497238
+                ],
+                "increment_ratio_pct": [
+                  88.81814126376243,
+                  32.28823749845754
+                ],
+                "center_us": 349.68,
+                "event_types": [
+                  "secondary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5734469740915759,
+                  0.4793349328958259
+                ],
+                "rms_mA": [
+                  44.03295965190978,
+                  36.76180121322012
+                ],
+                "peak_normalized_pct": [
+                  1.7093819138671655,
+                  1.7354651782448183
+                ],
+                "increment_ratio_pct": [
+                  88.89958398520947,
+                  32.15843729257907
+                ],
+                "center_us": 374.675,
+                "event_types": [
+                  "secondary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.6025092060385665,
+                  0.5057422686809808
+                ],
+                "rms_mA": [
+                  44.04851912007065,
+                  36.825912970464
+                ],
+                "peak_normalized_pct": [
+                  1.7685621621450938,
+                  1.8117685006024329
+                ],
+                "increment_ratio_pct": [
+                  88.8201673186926,
+                  32.287158704340534
+                ],
+                "center_us": 399.675,
+                "event_types": [
+                  "secondary_rise"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              0.5150230056013831,
+              0.5806473305638654
+            ],
+            "rms_mA_p95": [
+              37.61832984959122,
+              42.26675984979925
+            ],
+            "increment_ratio_pct_p95": [
+              75.90848816557816,
+              37.03660857847709
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.48905899489191756,
+                  0.5504533972092203
+                ],
+                "rms_mA": [
+                  37.598409294569706,
+                  42.26720561184239
+                ],
+                "peak_normalized_pct": [
+                  0.9226379864962054,
+                  1.824729771632534
+                ],
+                "increment_ratio_pct": [
+                  75.90871611445843,
+                  36.972079304059996
+                ],
+                "center_us": 324.68,
+                "event_types": [
+                  "secondary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5151053399105995,
+                  0.5807373071680461
+                ],
+                "rms_mA": [
+                  37.617771802558075,
+                  42.24063407523679
+                ],
+                "peak_normalized_pct": [
+                  0.9602683614888523,
+                  1.9082566105921575
+                ],
+                "increment_ratio_pct": [
+                  75.85320146507732,
+                  37.03647528779115
+                ],
+                "center_us": 349.68,
+                "event_types": [
+                  "secondary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.48963954799027776,
+                  0.5510808239786218
+                ],
+                "rms_mA": [
+                  37.59768458939014,
+                  42.264233864888126
+                ],
+                "peak_normalized_pct": [
+                  0.923528780943419,
+                  1.8264766234797816
+                ],
+                "increment_ratio_pct": [
+                  75.90719645525662,
+                  36.9718476681749
+                ],
+                "center_us": 374.675,
+                "event_types": [
+                  "secondary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5145564445158243,
+                  0.5801374631401753
+                ],
+                "rms_mA": [
+                  37.618428328479425,
+                  42.24304166670753
+                ],
+                "peak_normalized_pct": [
+                  0.959435236806229,
+                  1.9066094118977361
+                ],
+                "increment_ratio_pct": [
+                  75.85442519177315,
+                  37.03663210036285
+                ],
+                "center_us": 399.675,
+                "event_types": [
+                  "secondary_rise"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              0.6789716854218079,
+              1.5677705764598269
+            ],
+            "rms_mA_p95": [
+              49.59291535944659,
+              114.32086148375322
+            ],
+            "increment_ratio_pct_p95": [
+              100.00000000000001,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.6442725156284996,
+                  1.4888353794826292
+                ],
+                "rms_mA": [
+                  49.531083147127944,
+                  114.32195972597334
+                ],
+                "peak_normalized_pct": [
+                  1.2471034742040785,
+                  9.528290488423876
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 324.68,
+                "event_types": [
+                  "secondary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.679081871248049,
+                  1.5680145117899018
+                ],
+                "rms_mA": [
+                  49.59285972903495,
+                  114.05144184754846
+                ],
+                "peak_normalized_pct": [
+                  1.3061871736859068,
+                  9.930276820330276
+                ],
+                "increment_ratio_pct": [
+                  100.00000000000001,
+                  100.0
+                ],
+                "center_us": 349.68,
+                "event_types": [
+                  "secondary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.6450502335162582,
+                  1.4905417465867905
+                ],
+                "rms_mA": [
+                  49.531120032277876,
+                  114.31463811117254
+                ],
+                "peak_normalized_pct": [
+                  1.2484492780454808,
+                  9.536470653530975
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 374.675,
+                "event_types": [
+                  "secondary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.6783472990731079,
+                  1.5663882762560684
+                ],
+                "rms_mA": [
+                  49.592925176578056,
+                  114.05745952341513
+                ],
+                "peak_normalized_pct": [
+                  1.3049298966215048,
+                  9.922551447404812
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  99.99999999999999
+                ],
+                "center_us": 399.675,
+                "event_types": [
+                  "secondary_rise"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              0.5912610806500977,
+              0.5160097766192151
+            ],
+            "rms_mA_p95": [
+              43.18810930051688,
+              37.5393223532632
+            ],
+            "increment_ratio_pct_p95": [
+              87.19368439413394,
+              32.913602429545676
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.5617680231530789,
+                  0.48819959237100047
+                ],
+                "rms_mA": [
+                  43.18821304529663,
+                  37.4869746557667
+                ],
+                "peak_normalized_pct": [
+                  1.7966661699942634,
+                  1.8258757798555836
+                ],
+                "increment_ratio_pct": [
+                  87.19416233440657,
+                  32.79070333085784
+                ],
+                "center_us": 324.68,
+                "event_types": [
+                  "secondary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5913544100014099,
+                  0.5160924171708503
+                ],
+                "rms_mA": [
+                  43.18618644825206,
+                  37.53860940848789
+                ],
+                "peak_normalized_pct": [
+                  1.8595381286360415,
+                  1.909408949022828
+                ],
+                "increment_ratio_pct": [
+                  87.08146028321897,
+                  32.9137526018
+                ],
+                "center_us": 349.68,
+                "event_types": [
+                  "secondary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.562425594718337,
+                  0.488777239533949
+                ],
+                "rms_mA": [
+                  43.18666701252667,
+                  37.48596332994278
+                ],
+                "peak_normalized_pct": [
+                  1.7978783462385042,
+                  1.8276227505927012
+                ],
+                "increment_ratio_pct": [
+                  87.19097606592236,
+                  32.79191882100625
+                ],
+                "center_us": 374.675,
+                "event_types": [
+                  "secondary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5907322143259954,
+                  0.515541480159949
+                ],
+                "rms_mA": [
+                  43.187521413431625,
+                  37.539448167047084
+                ],
+                "peak_normalized_pct": [
+                  1.8583944431280075,
+                  1.9077616349736235
+                ],
+                "increment_ratio_pct": [
+                  87.08403720825166,
+                  32.912751453437835
+                ],
+                "center_us": 399.675,
+                "event_types": [
+                  "secondary_rise"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              0.5472449937319291,
+              0.5739479773571395
+            ],
+            "rms_mA_p95": [
+              39.972135250529334,
+              41.77315876323612
+            ],
+            "increment_ratio_pct_p95": [
+              80.68520292438674,
+              36.60923416000271
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.5198349862564324,
+                  0.5440248517211581
+                ],
+                "rms_mA": [
+                  39.964439429696654,
+                  41.77358225461252
+                ],
+                "peak_normalized_pct": [
+                  1.2902319305717904,
+                  1.8396247034555377
+                ],
+                "increment_ratio_pct": [
+                  80.68557538098982,
+                  36.540295805585096
+                ],
+                "center_us": 324.68,
+                "event_types": [
+                  "secondary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5473317590064739,
+                  0.5740371036601122
+                ],
+                "rms_mA": [
+                  39.97124396763524,
+                  41.75328662723418
+                ],
+                "peak_normalized_pct": [
+                  1.3319140539019099,
+                  1.9237970382265277
+                ],
+                "increment_ratio_pct": [
+                  80.59878818448821,
+                  36.60917034529508
+                ],
+                "center_us": 349.68,
+                "event_types": [
+                  "secondary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5204464755277591,
+                  0.5446464343780864
+                ],
+                "rms_mA": [
+                  39.963239311177894,
+                  41.77075897876982
+                ],
+                "peak_normalized_pct": [
+                  1.2909866193477733,
+                  1.8413862233796656
+                ],
+                "increment_ratio_pct": [
+                  80.68309233696937,
+                  36.54016639421732
+                ],
+                "center_us": 374.675,
+                "event_types": [
+                  "secondary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.5467533238428419,
+                  0.5734429283069612
+                ],
+                "rms_mA": [
+                  39.972292535745936,
+                  41.75557527836576
+                ],
+                "peak_normalized_pct": [
+                  1.3311997652309424,
+                  1.9221360517148027
+                ],
+                "increment_ratio_pct": [
+                  80.60079616885396,
+                  36.609245421421704
+                ],
+                "center_us": 399.675,
+                "event_types": [
+                  "secondary_rise"
+                ]
+              }
+            ]
+          }
+        },
+        "H2": {
+          "TD": {
+            "channel_pct_p95": [
+              0.7556888514233557,
+              0.5630345543450049
+            ],
+            "rms_mA_p95": [
+              39.22850375869165,
+              29.044025351411335
+            ],
+            "increment_ratio_pct_p95": [
+              69.54364127694292,
+              35.78824385413542
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.7052753984048289,
+                  0.526024474315208
+                ],
+                "rms_mA": [
+                  39.104912576911936,
+                  29.045387625916227
+                ],
+                "peak_normalized_pct": [
+                  2.553694819287833,
+                  2.665944866289445
+                ],
+                "increment_ratio_pct": [
+                  69.22857911122226,
+                  35.6173218495025
+                ],
+                "center_us": 324.70000000000005,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.7611149450604534,
+                  0.5671467854594268
+                ],
+                "rms_mA": [
+                  39.242236112222734,
+                  29.031764880867293
+                ],
+                "peak_normalized_pct": [
+                  2.716711804732368,
+                  2.8616787077560684
+                ],
+                "increment_ratio_pct": [
+                  69.56432923523278,
+                  35.80336264352231
+                ],
+                "center_us": 349.7,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.7068540086894771,
+                  0.5256854889965524
+                ],
+                "rms_mA": [
+                  39.07613346269724,
+                  28.938981648014757
+                ],
+                "peak_normalized_pct": [
+                  2.566260256343027,
+                  2.679253572268433
+                ],
+                "increment_ratio_pct": [
+                  69.35744965233428,
+                  35.652174749653405
+                ],
+                "center_us": 374.7,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              1.000999403798753,
+              0.6358940352461767
+            ],
+            "rms_mA_p95": [
+              51.98956670976191,
+              32.8943278957836
+            ],
+            "increment_ratio_pct_p95": [
+              92.12317721858217,
+              40.41634157344599
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.9376891632128542,
+                  0.5959645533501366
+                ],
+                "rms_mA": [
+                  51.99139631793698,
+                  32.90725490652384
+                ],
+                "peak_normalized_pct": [
+                  7.2383394955274305,
+                  2.8065072145970267
+                ],
+                "increment_ratio_pct": [
+                  92.04190102765455,
+                  40.35299181696865
+                ],
+                "center_us": 324.70000000000005,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.008033874974964,
+                  0.6403306443457367
+                ],
+                "rms_mA": [
+                  51.97310023618628,
+                  32.777984799121455
+                ],
+                "peak_normalized_pct": [
+                  7.874788148504135,
+                  3.0122397989295457
+                ],
+                "increment_ratio_pct": [
+                  92.13220790646302,
+                  40.423380435276805
+                ],
+                "center_us": 349.7,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.9373448607640853,
+                  0.5949117379664264
+                ],
+                "rms_mA": [
+                  51.81807336383298,
+                  32.74988605841446
+                ],
+                "peak_normalized_pct": [
+                  7.286416800318615,
+                  2.8205191676514496
+                ],
+                "increment_ratio_pct": [
+                  91.97351672073378,
+                  40.34712330196764
+                ],
+                "center_us": 374.7,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              1.0866196804206127,
+              1.5733419219673397
+            ],
+            "rms_mA_p95": [
+              56.479138075986,
+              81.5106709314129
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.0187633596693315,
+                  1.4768782350842458
+                ],
+                "rms_mA": [
+                  56.486660681112895,
+                  81.54848853780939
+                ],
+                "peak_normalized_pct": [
+                  2.6105070485610233,
+                  14.51853531492657
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 324.70000000000005,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.09411670237879,
+                  1.5840601093987945
+                ],
+                "rms_mA": [
+                  56.411434629843924,
+                  81.0866989503843
+                ],
+                "peak_normalized_pct": [
+                  2.8200668493685686,
+                  15.534554088252925
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 349.7,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.0191464827970176,
+                  1.4744836540487978
+                ],
+                "rms_mA": [
+                  56.34021097744055,
+                  81.17031247384448
+                ],
+                "peak_normalized_pct": [
+                  2.637452313812067,
+                  14.59068121298528
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 374.7,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              0.7594282975874498,
+              0.5818576665946219
+            ],
+            "rms_mA_p95": [
+              39.42433428381734,
+              30.062461135523147
+            ],
+            "increment_ratio_pct_p95": [
+              69.8877137639833,
+              36.98159633553796
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.7089955986156266,
+                  0.544576144841942
+                ],
+                "rms_mA": [
+                  39.31118392047628,
+                  30.069751487044076
+                ],
+                "peak_normalized_pct": [
+                  3.2999597741925335,
+                  2.8080049924592947
+                ],
+                "increment_ratio_pct": [
+                  69.59374734931096,
+                  36.873462679939735
+                ],
+                "center_us": 324.70000000000005,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.7648906365475088,
+                  0.5860000579004753
+                ],
+                "rms_mA": [
+                  39.43690654641079,
+                  29.99684797183477
+                ],
+                "peak_normalized_pct": [
+                  3.6172416619835634,
+                  3.0137832709011207
+                ],
+                "increment_ratio_pct": [
+                  69.90941961533997,
+                  36.99354932451916
+                ],
+                "center_us": 349.7,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.7102672469469195,
+                  0.5437013891555337
+                ],
+                "rms_mA": [
+                  39.26482327989879,
+                  29.93075679681793
+                ],
+                "peak_normalized_pct": [
+                  3.33137902687903,
+                  2.8220240611337126
+                ],
+                "increment_ratio_pct": [
+                  69.6923611017733,
+                  36.87401943470714
+                ],
+                "center_us": 374.7,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              0.8562526092851163,
+              0.6324526940847995
+            ],
+            "rms_mA_p95": [
+              44.455981906632374,
+              32.71883028716147
+            ],
+            "increment_ratio_pct_p95": [
+              78.79841253189282,
+              40.19763929708551
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  0.8007030098718074,
+                  0.592790608088481
+                ],
+                "rms_mA": [
+                  44.39602072031228,
+                  32.73199980922397
+                ],
+                "peak_normalized_pct": [
+                  5.38987261123869,
+                  2.829467660252986
+                ],
+                "increment_ratio_pct": [
+                  78.5955837802901,
+                  40.13808274821427
+                ],
+                "center_us": 324.70000000000005,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.8623663276201604,
+                  0.636859592528835
+                ],
+                "rms_mA": [
+                  44.46264426066794,
+                  32.60030458859894
+                ],
+                "peak_normalized_pct": [
+                  5.875497937319847,
+                  3.036818622163428
+                ],
+                "increment_ratio_pct": [
+                  78.8184958464882,
+                  40.20425669140454
+                ],
+                "center_us": 349.7,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  0.8012291442697188,
+                  0.591682279799596
+                ],
+                "rms_mA": [
+                  44.293357031013656,
+                  32.57210441410594
+                ],
+                "peak_normalized_pct": [
+                  5.429774957495942,
+                  2.8435943941846697
+                ],
+                "increment_ratio_pct": [
+                  78.61766270053437,
+                  40.12810031327851
+                ],
+                "center_us": 374.7,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "harmonic_H2_scores": {
+        "background": {
+          "high_native": {
+            "pct": 14.752119007942428,
+            "abs_L2_mA": 6.744256007866,
+            "port_pct": [
+              1.050308940942027,
+              23.785115918301223,
+              1.5262015496935568,
+              23.26339937291432
+            ],
+            "frequency_count": 46
+          },
+          "high_common": {
+            "pct": 13.521513314979813,
+            "abs_L2_mA": 3.1324669486561056,
+            "port_pct": [
+              0.9638629760667734,
+              21.45278826111526,
+              1.4538161017968214,
+              21.09596489213279
+            ],
+            "frequency_count": 10
+          }
+        },
+        "diagonal3": {
+          "high_native": {
+            "pct": 5.051421323895888,
+            "abs_L2_mA": 2.3093684774102807,
+            "port_pct": [
+              5.0161263284113025,
+              7.996556961341755,
+              3.0117025990946407,
+              3.681287487511925
+            ],
+            "frequency_count": 46
+          },
+          "high_common": {
+            "pct": 4.646063623007565,
+            "abs_L2_mA": 1.0763322419171366,
+            "port_pct": [
+              4.716283954510203,
+              7.180088471510915,
+              2.81575860776935,
+              3.337606056040193
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six": {
+          "high_native": {
+            "pct": 2.1796500051523306,
+            "abs_L2_mA": 0.9964749900932425,
+            "port_pct": [
+              1.6690333361239436,
+              1.38694409097589,
+              2.2198688229472463,
+              3.202616992696289
+            ],
+            "frequency_count": 46
+          },
+          "high_common": {
+            "pct": 2.010348335077722,
+            "abs_L2_mA": 0.4657281746666826,
+            "port_pct": [
+              1.5444810340142507,
+              1.27086144075508,
+              2.0760460255003967,
+              2.909451139661314
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six_from_100k": {
+          "high_native": {
+            "pct": 1.7309408253558851,
+            "abs_L2_mA": 0.7913377091373665,
+            "port_pct": [
+              1.6998927487334212,
+              1.5668929460453092,
+              1.2417462706443712,
+              2.3990737695852093
+            ],
+            "frequency_count": 46
+          },
+          "high_common": {
+            "pct": 1.5940761973815183,
+            "abs_L2_mA": 0.36929231851623306,
+            "port_pct": [
+              1.5301517806802825,
+              1.4875318416504157,
+              1.1284859703310797,
+              2.21477743961276
+            ],
+            "frequency_count": 10
+          }
+        }
+      }
+    },
+    "50000": {
+      "operating": {
+        "H0": {
+          "peak_A": 3.83927242505885,
+          "primary_volt_seconds_mVs": 3.5565708690703555,
+          "primary_abs_power_W": 116.64010771413521,
+          "diff_max_dvdt_V_per_ns": [
+            44.12668525681569,
+            67.22837121159677
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.9727764251186566
+        },
+        "H2": {
+          "peak_A": 2.81742783777988,
+          "primary_volt_seconds_mVs": 3.635922743041873,
+          "primary_abs_power_W": 134.0870089213078,
+          "diff_max_dvdt_V_per_ns": [
+            45.31431524193059,
+            76.61667287302637
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 1.7448284217563335
+        }
+      },
+      "event_diagnostic": {
+        "H0": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 1,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 150.0,
+          "min_scored_group_start_gap_us": 10.0
+        },
+        "H2": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 1,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 150.0,
+          "min_scored_group_start_gap_us": 10.0
+        }
+      },
+      "event_fit": {
+        "train_groups_td": 3,
+        "td_rejected": 1,
+        "td_fit": {
+          "rank": 3,
+          "min_absolute_singular_A_per_pF": 0.0647663775280449,
+          "condition": 1.799737945122935
+        },
+        "fd_fit": {
+          "rank": 3,
+          "condition": 1.7227534093935104,
+          "selected_positive_bins": 30,
+          "time_points": 310,
+          "max_voltage_boundary_V_per_s": 145144351001.77078
+        },
+        "fd_rejected": 1,
+        "fd_selected_event": [
+          "secondary_fall",
+          "primary_fall"
+        ],
+        "positive_control_max_pF": 5.437783556772047e-11
+      },
+      "three_cap_pF": {
+        "TD": [
+          3.991401010666761,
+          8.20687814128466,
+          8.56848384114007
+        ],
+        "FD": [
+          4.632747283871505,
+          9.372919700956883,
+          10.182681271338833
+        ]
+      },
+      "harmony_fit": {
+        "native_bins": 39,
+        "odd_over_3mA": 18,
+        "high_odd_over_3mA": 8,
+        "diagonal3": {
+          "rank": 3,
+          "condition": 1.0
+        },
+        "six": {
+          "rank": 6,
+          "condition": 45.77500349001954
+        },
+        "six_pF": [
+          18.5580810216196,
+          20.127514445237402,
+          187.80539753179033,
+          -15.665590486878905,
+          11.252210757058632,
+          -11.515744166532125
+        ],
+        "energy_eigenvalues_pF": [
+          3.6572990165134525,
+          33.350036501813726,
+          189.48365748032006
+        ]
+      },
+      "event_scores": {
+        "H0": {
+          "TD": {
+            "channel_pct_p95": [
+              1.417521014378866,
+              1.0340697072037328
+            ],
+            "rms_mA_p95": [
+              44.302644403818455,
+              32.087031062578355
+            ],
+            "increment_ratio_pct_p95": [
+              83.25416549422148,
+              37.013668071249164
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.3156517761374418,
+                  0.9411668517130487
+                ],
+                "rms_mA": [
+                  44.30269006247477,
+                  32.03556164299269
+                ],
+                "peak_normalized_pct": [
+                  4.277812126477462,
+                  3.6779642726948607
+                ],
+                "increment_ratio_pct": [
+                  83.21063871505022,
+                  36.91986067428259
+                ],
+                "center_us": 129.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.4280651586983844,
+                  1.0438441813551718
+                ],
+                "rms_mA": [
+                  44.298973763901984,
+                  32.09274988697676
+                ],
+                "peak_normalized_pct": [
+                  4.654663692207601,
+                  4.029357445405852
+                ],
+                "increment_ratio_pct": [
+                  83.25888539223493,
+                  37.02392352381799
+                ],
+                "center_us": 139.91,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.3226237155032006,
+                  0.9460994398407815
+                ],
+                "rms_mA": [
+                  44.302233475911656,
+                  32.035098661338886
+                ],
+                "peak_normalized_pct": [
+                  4.3011490587872645,
+                  3.694826954615714
+                ],
+                "increment_ratio_pct": [
+                  83.21168641210049,
+                  36.921368998129694
+                ],
+                "center_us": 149.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              1.4380115178746204,
+              1.1397782512460473
+            ],
+            "rms_mA_p95": [
+              44.939660012117066,
+              35.367361132909096
+            ],
+            "increment_ratio_pct_p95": [
+              84.45756253475936,
+              40.79754762880859
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.334546353811789,
+                  1.0377696789626525
+                ],
+                "rms_mA": [
+                  44.93893791601053,
+                  35.32374143981537
+                ],
+                "peak_normalized_pct": [
+                  5.114997718700829,
+                  3.8381290213572625
+                ],
+                "increment_ratio_pct": [
+                  84.40565848019614,
+                  40.70937250877351
+                ],
+                "center_us": 129.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.4487215353318519,
+                  1.150511358101499
+                ],
+                "rms_mA": [
+                  44.939740245017795,
+                  35.37220776547507
+                ],
+                "peak_normalized_pct": [
+                  5.56228390567218,
+                  4.204512414717121
+                ],
+                "increment_ratio_pct": [
+                  84.46319101111317,
+                  40.807282635165905
+                ],
+                "center_us": 139.91,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.3416213607595375,
+                  1.043180289546981
+                ],
+                "rms_mA": [
+                  44.938573279722426,
+                  35.32227384346149
+                ],
+                "peak_normalized_pct": [
+                  5.142746639388042,
+                  3.8557429659183193
+                ],
+                "increment_ratio_pct": [
+                  84.40690624757517,
+                  40.709932571592724
+                ],
+                "center_us": 149.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              1.7026363360528123,
+              2.7936868969459385
+            ],
+            "rms_mA_p95": [
+              53.24149568869609,
+              86.7700578737803
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.5811100557019053,
+                  2.549215610579595
+                ],
+                "rms_mA": [
+                  53.241617594339864,
+                  86.77053774828524
+                ],
+                "peak_normalized_pct": [
+                  3.5897704379624304,
+                  19.909525529292527
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 129.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.7152105171366752,
+                  2.819377532161476
+                ],
+                "rms_mA": [
+                  53.20630171207347,
+                  86.68111543156971
+                ],
+                "peak_normalized_pct": [
+                  3.8699272639674454,
+                  21.74301866920544
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 139.91,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.589468706298046,
+                  2.562471180006103
+                ],
+                "rms_mA": [
+                  53.240398537902124,
+                  86.76573900323595
+                ],
+                "peak_normalized_pct": [
+                  3.6073681371957376,
+                  19.99651868870568
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 149.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              1.5113327853271874,
+              1.1049233322016023
+            ],
+            "rms_mA_p95": [
+              47.23094786486392,
+              34.28566347286961
+            ],
+            "increment_ratio_pct_p95": [
+              88.76377810961853,
+              39.5498851534487
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.4023586819948999,
+                  1.0058495321570946
+                ],
+                "rms_mA": [
+                  47.2224209868359,
+                  34.237239265645506
+                ],
+                "peak_normalized_pct": [
+                  6.644709195623988,
+                  3.9965882556337218
+                ],
+                "increment_ratio_pct": [
+                  88.6945647418799,
+                  39.45721687811265
+                ],
+                "center_us": 129.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.5226136679384352,
+                  1.1153455785427333
+                ],
+                "rms_mA": [
+                  47.23189450966025,
+                  34.29104394033895
+                ],
+                "peak_normalized_pct": [
+                  7.221921219692309,
+                  4.3776424044004045
+                ],
+                "increment_ratio_pct": [
+                  88.77124135643969,
+                  39.559993857497105
+                ],
+                "center_us": 139.91,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.4098048418259574,
+                  1.011123115131423
+                ],
+                "rms_mA": [
+                  47.222428061696995,
+                  34.23681210237963
+                ],
+                "peak_normalized_pct": [
+                  6.68058643715894,
+                  4.014937414750612
+                ],
+                "increment_ratio_pct": [
+                  88.69660888822816,
+                  39.45890681701306
+                ],
+                "center_us": 149.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              1.7697856329140351,
+              1.1883707549560032
+            ],
+            "rms_mA_p95": [
+              55.30777745951582,
+              36.87521775642281
+            ],
+            "increment_ratio_pct_p95": [
+              103.94302055981512,
+              42.536921198726
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  1.6416152914512583,
+                  1.0821225597556068
+                ],
+                "rms_mA": [
+                  55.27904478835791,
+                  36.83343065602696
+                ],
+                "peak_normalized_pct": [
+                  10.263325291905526,
+                  4.028077197339715
+                ],
+                "increment_ratio_pct": [
+                  103.82675674796671,
+                  42.44923635586765
+                ],
+                "center_us": 129.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.7830537501198986,
+                  1.1995490634801318
+                ],
+                "rms_mA": [
+                  55.310817447700956,
+                  36.87986076757791
+                ],
+                "peak_normalized_pct": [
+                  11.150544248849362,
+                  4.412145574496052
+                ],
+                "increment_ratio_pct": [
+                  103.95538811740026,
+                  42.54659228132876
+                ],
+                "center_us": 139.91,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  1.6503725780612644,
+                  1.0877659782388467
+                ],
+                "rms_mA": [
+                  55.28041756584959,
+                  36.83195335068964
+                ],
+                "peak_normalized_pct": [
+                  10.31857511941444,
+                  4.046577435805467
+                ],
+                "increment_ratio_pct": [
+                  103.83171254154897,
+                  42.449881455301124
+                ],
+                "center_us": 149.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        },
+        "H2": {
+          "TD": {
+            "channel_pct_p95": [
+              2.349981609695411,
+              1.7587643132039787
+            ],
+            "rms_mA_p95": [
+              47.192006687451034,
+              34.92443226695825
+            ],
+            "increment_ratio_pct_p95": [
+              84.727557714916,
+              36.3910916142722
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.055180744974948,
+                  1.496128242094799
+                ],
+                "rms_mA": [
+                  47.19206543064541,
+                  34.885216096124424
+                ],
+                "peak_normalized_pct": [
+                  6.280594293772904,
+                  5.86441303621177
+                ],
+                "increment_ratio_pct": [
+                  84.68613356323905,
+                  36.30786049706468
+                ],
+                "center_us": 129.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.3806573257266153,
+                  1.7864550579355725
+                ],
+                "rms_mA": [
+                  47.18099078014018,
+                  34.92878961927312
+                ],
+                "peak_normalized_pct": [
+                  7.235945145870527,
+                  6.853638682647817
+                ],
+                "increment_ratio_pct": [
+                  84.7320453207763,
+                  36.400108640559004
+                ],
+                "center_us": 139.91,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.0739001654145754,
+                  1.5095476106196348
+                ],
+                "rms_mA": [
+                  47.191477998701714,
+                  34.884470868201355
+                ],
+                "peak_normalized_pct": [
+                  6.336017770338367,
+                  5.910504324423474
+                ],
+                "increment_ratio_pct": [
+                  84.68716926217333,
+                  36.309938377690955
+                ],
+                "center_us": 149.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              2.385746558664557,
+              1.9394198004384486
+            ],
+            "rms_mA_p95": [
+              47.90602869448747,
+              38.5122788109845
+            ],
+            "increment_ratio_pct_p95": [
+              86.016951711049,
+              40.12944851475856
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.0862756582388218,
+                  1.6508500108602846
+                ],
+                "rms_mA": [
+                  47.906082037163806,
+                  38.492862945034425
+                ],
+                "peak_normalized_pct": [
+                  7.491210634608127,
+                  6.118552943714376
+                ],
+                "increment_ratio_pct": [
+                  85.96743594223435,
+                  40.06262979968199
+                ],
+                "center_us": 129.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.4169093909940993,
+                  1.9698452187126436
+                ],
+                "rms_mA": [
+                  47.89945132406755,
+                  38.514436129423395
+                ],
+                "peak_normalized_pct": [
+                  8.625324700454339,
+                  7.150069371898369
+                ],
+                "increment_ratio_pct": [
+                  86.0223241038761,
+                  40.13679473643487
+                ],
+                "center_us": 139.91,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.105281067698678,
+                  1.6655910359706936
+                ],
+                "rms_mA": [
+                  47.90554861040043,
+                  38.49051302781163
+                ],
+                "peak_normalized_pct": [
+                  7.557070465855409,
+                  6.1666698676948775
+                ],
+                "increment_ratio_pct": [
+                  85.96860017560512,
+                  40.0633325196717
+                ],
+                "center_us": 149.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              2.7735569200183336,
+              4.832785539150193
+            ],
+            "rms_mA_p95": [
+              55.72570973314571,
+              96.08096281382902
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.426820848350869,
+                  4.120673103874446
+                ],
+                "rms_mA": [
+                  55.72584724913071,
+                  96.08171789396604
+                ],
+                "peak_normalized_pct": [
+                  5.18524389632979,
+                  32.15397847275833
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 129.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.809630425789897,
+                  4.907828917700003
+                ],
+                "rms_mA": [
+                  55.68258219369503,
+                  95.95792684078295
+                ],
+                "peak_normalized_pct": [
+                  5.91168844048437,
+                  37.44482848238846
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 139.91,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.4488953680742647,
+                  4.157395132201904
+                ],
+                "rms_mA": [
+                  55.724472089280745,
+                  96.07416709259574
+                ],
+                "peak_normalized_pct": [
+                  5.22774485747543,
+                  32.39961642440318
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 149.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              2.496463709142638,
+              1.8652504375537866
+            ],
+            "rms_mA_p95": [
+              50.1228802887578,
+              37.03903188805571
+            ],
+            "increment_ratio_pct_p95": [
+              90.00858652974036,
+              38.59449936847374
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.182659834732525,
+                  1.5869075571103648
+                ],
+                "rms_mA": [
+                  50.119302638169955,
+                  37.00191701271304
+                ],
+                "peak_normalized_pct": [
+                  9.71156733382445,
+                  6.370196679701797
+                ],
+                "increment_ratio_pct": [
+                  89.93905900453005,
+                  38.510882011443265
+                ],
+                "center_us": 129.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.5291191754136997,
+                  1.894595652932656
+                ],
+                "rms_mA": [
+                  50.123277805489785,
+                  37.043155763093786
+                ],
+                "peak_normalized_pct": [
+                  11.175631273913687,
+                  7.443304096997873
+                ],
+                "increment_ratio_pct": [
+                  90.01608012921008,
+                  38.603539053690895
+                ],
+                "center_us": 139.91,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.2025645127030815,
+                  1.6011434991439626
+                ],
+                "rms_mA": [
+                  50.11922776001634,
+                  37.0011805912967
+                ],
+                "peak_normalized_pct": [
+                  9.796676170028949,
+                  6.420305407169754
+                ],
+                "increment_ratio_pct": [
+                  89.94114413451277,
+                  38.513142201519344
+                ],
+                "center_us": 149.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              2.8711926348332724,
+              2.0137062915707302
+            ],
+            "rms_mA_p95": [
+              57.64615884623934,
+              39.98746047989151
+            ],
+            "increment_ratio_pct_p95": [
+              103.51859678140198,
+              41.6665784086021
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.509009249067477,
+                  1.7141708347026265
+                ],
+                "rms_mA": [
+                  57.61309750375761,
+                  39.96931433534563
+                ],
+                "peak_normalized_pct": [
+                  14.98195629367429,
+                  6.420073303962425
+                ],
+                "increment_ratio_pct": [
+                  103.38666946810098,
+                  41.59929194798016
+                ],
+                "center_us": 129.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.9088831466188196,
+                  2.045287103448909
+                ],
+                "rms_mA": [
+                  57.64961947189884,
+                  39.98947671817439
+                ],
+                "peak_normalized_pct": [
+                  17.23371530080136,
+                  7.501599956401265
+                ],
+                "increment_ratio_pct": [
+                  103.53258990641159,
+                  41.67396903491512
+                ],
+                "center_us": 139.91,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.531978028763347,
+                  1.7294789846671226
+                ],
+                "rms_mA": [
+                  57.61501321530387,
+                  39.96691381798935
+                ],
+                "peak_normalized_pct": [
+                  15.112989083163543,
+                  6.47058542601407
+                ],
+                "increment_ratio_pct": [
+                  103.39265865631555,
+                  41.60006277178491
+                ],
+                "center_us": 149.91,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "harmonic_H2_scores": {
+        "background": {
+          "high_native": {
+            "pct": 18.721304435110657,
+            "abs_L2_mA": 8.063357046012069,
+            "port_pct": [
+              3.6499303726734977,
+              31.419056330327358,
+              3.6998292159208668,
+              29.206178407371656
+            ],
+            "frequency_count": 19
+          },
+          "high_common": {
+            "pct": 101.01121831800049,
+            "abs_L2_mA": 0.6741681640265802,
+            "port_pct": [
+              101.06167195616881,
+              100.96780600652703,
+              101.04970122356829,
+              100.96676377181421
+            ],
+            "frequency_count": 10
+          }
+        },
+        "diagonal3": {
+          "high_native": {
+            "pct": 10.764776781995982,
+            "abs_L2_mA": 4.636441814976628,
+            "port_pct": [
+              9.029881308397865,
+              14.189468749715296,
+              9.794686382720275,
+              11.281509863543986
+            ],
+            "frequency_count": 19
+          },
+          "high_common": {
+            "pct": 100.97915458399751,
+            "abs_L2_mA": 0.6739541645417253,
+            "port_pct": [
+              101.31851807543669,
+              100.67179967277727,
+              101.2838929073136,
+              100.64838300468567
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six": {
+          "high_native": {
+            "pct": 1.9873403017368345,
+            "abs_L2_mA": 0.8559571519375668,
+            "port_pct": [
+              1.9730685823017053,
+              1.971146891295832,
+              1.6921626010039152,
+              2.395410830441093
+            ],
+            "frequency_count": 19
+          },
+          "high_common": {
+            "pct": 100.92242293558853,
+            "abs_L2_mA": 0.6735755266845946,
+            "port_pct": [
+              101.34275349037479,
+              100.52741882622486,
+              101.3152374291946,
+              100.5111400504209
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six_from_100k": {
+          "high_native": {
+            "pct": 1.8972665949036165,
+            "abs_L2_mA": 0.8171619674902733,
+            "port_pct": [
+              1.941750192158091,
+              2.051965816231609,
+              1.5858871017162506,
+              2.102184016789151
+            ],
+            "frequency_count": 19
+          },
+          "high_common": {
+            "pct": 100.89516791403902,
+            "abs_L2_mA": 0.6733936214651101,
+            "port_pct": [
+              101.23721566184331,
+              100.57715571485892,
+              101.2106263436171,
+              100.56172296304824
+            ],
+            "frequency_count": 10
+          }
+        }
+      }
+    },
+    "100000": {
+      "operating": {
+        "H0": {
+          "peak_A": 2.45278661430835,
+          "primary_volt_seconds_mVs": 1.7809132992034067,
+          "primary_abs_power_W": 65.0899506119131,
+          "diff_max_dvdt_V_per_ns": [
+            47.655827544604264,
+            64.16376885131079
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 0.9199677893743093
+        },
+        "H2": {
+          "peak_A": 2.03418846699722,
+          "primary_volt_seconds_mVs": 1.82084698028456,
+          "primary_abs_power_W": 73.08865228985367,
+          "diff_max_dvdt_V_per_ns": [
+            48.36906304636358,
+            74.88570455506986
+          ],
+          "max_terminal_current_cycle_l2_difference_pct": 1.6888087870044581
+        }
+      },
+      "event_diagnostic": {
+        "H0": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 2,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 80.0,
+          "min_scored_group_start_gap_us": 5.0
+        },
+        "H2": {
+          "detected_edges": 8,
+          "score_groups": 3,
+          "rejected_groups": 2,
+          "single_edge_groups": 0,
+          "median_nearest_other_side_edge_ns": 80.0,
+          "min_scored_group_start_gap_us": 5.0
+        }
+      },
+      "event_fit": {
+        "train_groups_td": 3,
+        "td_rejected": 1,
+        "td_fit": {
+          "rank": 3,
+          "min_absolute_singular_A_per_pF": 0.08101360225613058,
+          "condition": 1.6338429884661323
+        },
+        "fd_fit": {
+          "rank": 3,
+          "condition": 1.6767392907991565,
+          "selected_positive_bins": 30,
+          "time_points": 318,
+          "max_voltage_boundary_V_per_s": 141579328276.88416
+        },
+        "fd_rejected": 1,
+        "fd_selected_event": [
+          "secondary_fall",
+          "primary_fall"
+        ],
+        "positive_control_max_pF": 2.7931434942729538e-11
+      },
+      "three_cap_pF": {
+        "TD": [
+          5.853315861167265,
+          7.350642002663079,
+          11.672961576515966
+        ],
+        "FD": [
+          8.8461989514973,
+          8.91309308312051,
+          12.035121841703297
+        ]
+      },
+      "harmony_fit": {
+        "native_bins": 20,
+        "odd_over_3mA": 10,
+        "high_odd_over_3mA": 5,
+        "diagonal3": {
+          "rank": 3,
+          "condition": 1.0000000000000004
+        },
+        "six": {
+          "rank": 6,
+          "condition": 42.13922884325645
+        },
+        "six_pF": [
+          16.64585289987674,
+          17.438529547741883,
+          132.6330108116625,
+          -13.36870489176936,
+          0.9249868374727099,
+          -0.685806479533809
+        ],
+        "energy_eigenvalues_pF": [
+          3.6673442388213675,
+          30.404138195117067,
+          132.64591082534267
+        ]
+      },
+      "event_scores": {
+        "H0": {
+          "TD": {
+            "channel_pct_p95": [
+              3.0961609070677247,
+              2.282709103105748
+            ],
+            "rms_mA_p95": [
+              45.36192234422319,
+              32.9005541532118
+            ],
+            "increment_ratio_pct_p95": [
+              56.92979159303071,
+              37.61746027250435
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.7050311616884577,
+                  1.9053651004220333
+                ],
+                "rms_mA": [
+                  45.30560732543645,
+                  32.850819699687534
+                ],
+                "peak_normalized_pct": [
+                  9.209111159667435,
+                  6.499443954265824
+                ],
+                "increment_ratio_pct": [
+                  56.89004714362842,
+                  37.53960548715844
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  3.1378209662709313,
+                  2.3235795925804537
+                ],
+                "rms_mA": [
+                  45.36291011717822,
+                  32.905334849539706
+                ],
+                "peak_normalized_pct": [
+                  10.532173070622463,
+                  7.546484861271351
+                ],
+                "increment_ratio_pct": [
+                  56.93200697006199,
+                  37.625485725068735
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.721220374238867,
+                  1.9148746978333986
+                ],
+                "rms_mA": [
+                  45.35303238762792,
+                  32.85752788626065
+                ],
+                "peak_normalized_pct": [
+                  9.242907864067064,
+                  6.522707715047966
+                ],
+                "increment_ratio_pct": [
+                  56.90985319974913,
+                  37.54523119942488
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              3.350177392865064,
+              2.4655445763190866
+            ],
+            "rms_mA_p95": [
+              49.08321896493249,
+              35.535745540617086
+            ],
+            "increment_ratio_pct_p95": [
+              61.60031844708566,
+              40.630455363300705
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.9267264253588143,
+                  2.0580313149667138
+                ],
+                "rms_mA": [
+                  49.01870265092204,
+                  35.48297155716108
+                ],
+                "peak_normalized_pct": [
+                  16.623101634313123,
+                  6.5514044530138715
+                ],
+                "increment_ratio_pct": [
+                  61.55256422674153,
+                  40.547443441131556
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  3.395408495062408,
+                  2.509690735482007
+                ],
+                "rms_mA": [
+                  49.08680642658446,
+                  35.540944792044435
+                ],
+                "peak_normalized_pct": [
+                  18.99432389005473,
+                  7.606848170433758
+                ],
+                "increment_ratio_pct": [
+                  61.60562447156834,
+                  40.63916434958358
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.943097473088966,
+                  2.068229143852804
+                ],
+                "rms_mA": [
+                  49.05093181006482,
+                  35.48895227777092
+                ],
+                "peak_normalized_pct": [
+                  16.690117477268476,
+                  6.574873238605496
+                ],
+                "increment_ratio_pct": [
+                  61.550048181192764,
+                  40.55207448675482
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              5.438534495889447,
+              6.068010476687868
+            ],
+            "rms_mA_p95": [
+              79.69139334966333,
+              87.5140419240577
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  4.754840780601139,
+                  5.07561301110056
+                ],
+                "rms_mA": [
+                  79.6371414687966,
+                  87.50976275156957
+                ],
+                "peak_normalized_pct": [
+                  12.111942764654566,
+                  31.80851862488572
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  5.511523540564751,
+                  6.175547100066597
+                ],
+                "rms_mA": [
+                  79.67909886091415,
+                  87.45491045612165
+                ],
+                "peak_normalized_pct": [
+                  13.753840016571656,
+                  36.83084317499658
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.781633093811711,
+                  5.100180866279312
+                ],
+                "rms_mA": [
+                  79.6927594039688,
+                  87.51451738766748
+                ],
+                "peak_normalized_pct": [
+                  12.171512139559578,
+                  31.921123898925035
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              3.0961609070677247,
+              2.282709103105748
+            ],
+            "rms_mA_p95": [
+              45.36192234422319,
+              32.9005541532118
+            ],
+            "increment_ratio_pct_p95": [
+              56.92979159303071,
+              37.61746027250435
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.7050311616884577,
+                  1.9053651004220333
+                ],
+                "rms_mA": [
+                  45.30560732543645,
+                  32.850819699687534
+                ],
+                "peak_normalized_pct": [
+                  9.209111159667435,
+                  6.499443954265824
+                ],
+                "increment_ratio_pct": [
+                  56.89004714362842,
+                  37.53960548715844
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  3.1378209662709313,
+                  2.3235795925804537
+                ],
+                "rms_mA": [
+                  45.36291011717822,
+                  32.905334849539706
+                ],
+                "peak_normalized_pct": [
+                  10.532173070622463,
+                  7.546484861271351
+                ],
+                "increment_ratio_pct": [
+                  56.93200697006199,
+                  37.625485725068735
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.721220374238867,
+                  1.9148746978333986
+                ],
+                "rms_mA": [
+                  45.35303238762792,
+                  32.85752788626065
+                ],
+                "peak_normalized_pct": [
+                  9.242907864067064,
+                  6.522707715047966
+                ],
+                "increment_ratio_pct": [
+                  56.90985319974913,
+                  37.54523119942488
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              3.350177392865064,
+              2.4655445763190866
+            ],
+            "rms_mA_p95": [
+              49.08321896493249,
+              35.535745540617086
+            ],
+            "increment_ratio_pct_p95": [
+              61.60031844708566,
+              40.630455363300705
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  2.9267264253588143,
+                  2.0580313149667138
+                ],
+                "rms_mA": [
+                  49.01870265092204,
+                  35.48297155716108
+                ],
+                "peak_normalized_pct": [
+                  16.623101634313123,
+                  6.5514044530138715
+                ],
+                "increment_ratio_pct": [
+                  61.55256422674153,
+                  40.547443441131556
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  3.395408495062408,
+                  2.509690735482007
+                ],
+                "rms_mA": [
+                  49.08680642658446,
+                  35.540944792044435
+                ],
+                "peak_normalized_pct": [
+                  18.99432389005473,
+                  7.606848170433758
+                ],
+                "increment_ratio_pct": [
+                  61.60562447156834,
+                  40.63916434958358
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  2.943097473088966,
+                  2.068229143852804
+                ],
+                "rms_mA": [
+                  49.05093181006482,
+                  35.48895227777092
+                ],
+                "peak_normalized_pct": [
+                  16.690117477268476,
+                  6.574873238605496
+                ],
+                "increment_ratio_pct": [
+                  61.550048181192764,
+                  40.55207448675482
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        },
+        "H2": {
+          "TD": {
+            "channel_pct_p95": [
+              5.184094926287205,
+              3.944260631740976
+            ],
+            "rms_mA_p95": [
+              47.851678736832966,
+              35.43735780686535
+            ],
+            "increment_ratio_pct_p95": [
+              57.44510275667901,
+              36.83746535238875
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  4.017242810018976,
+                  2.85676329700176
+                ],
+                "rms_mA": [
+                  47.79336722744786,
+                  35.39785208548703
+                ],
+                "peak_normalized_pct": [
+                  12.174186686470742,
+                  9.165234042652086
+                ],
+                "increment_ratio_pct": [
+                  57.404965379416005,
+                  36.76323466328872
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  5.3094168105599335,
+                  4.062419428670631
+                ],
+                "rms_mA": [
+                  47.85215795480359,
+                  35.440912617290074
+                ],
+                "peak_normalized_pct": [
+                  15.43770930477744,
+                  11.577631027092998
+                ],
+                "increment_ratio_pct": [
+                  57.447100175070446,
+                  36.84499124547548
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.056197967832648,
+                  2.8808314593740816
+                ],
+                "rms_mA": [
+                  47.8473657750974,
+                  35.40536451304287
+                ],
+                "peak_normalized_pct": [
+                  12.25327670431719,
+                  9.2168108282324
+                ],
+                "increment_ratio_pct": [
+                  57.42712599115615,
+                  36.769732314608184
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD": {
+            "channel_pct_p95": [
+              5.491568613308227,
+              4.276274051769636
+            ],
+            "rms_mA_p95": [
+              50.68900426393742,
+              38.420782567016005
+            ],
+            "increment_ratio_pct_p95": [
+              60.851263377780406,
+              39.93876174907398
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  4.254212683187691,
+                  3.098600376629491
+                ],
+                "rms_mA": [
+                  50.61261134730745,
+                  38.39442977970237
+                ],
+                "peak_normalized_pct": [
+                  22.33676396088709,
+                  9.23748391846702
+                ],
+                "increment_ratio_pct": [
+                  60.791180255770584,
+                  39.875397759884684
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  5.624644347474406,
+                  4.40424263378892
+                ],
+                "rms_mA": [
+                  50.69320781514489,
+                  38.42300901473755
+                ],
+                "peak_normalized_pct": [
+                  28.28531904333313,
+                  11.668947060863111
+                ],
+                "increment_ratio_pct": [
+                  60.8578152379846,
+                  39.94523070159808
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.2938870058126275,
+                  3.12455681359608
+                ],
+                "rms_mA": [
+                  50.65117230307018,
+                  38.40074453752206
+                ],
+                "peak_normalized_pct": [
+                  22.490932345757287,
+                  9.28949415303901
+                ],
+                "increment_ratio_pct": [
+                  60.792296635942634,
+                  39.8805411763571
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "zeroC": {
+            "channel_pct_p95": [
+              9.024365011158205,
+              10.706612042348791
+            ],
+            "rms_mA_p95": [
+              83.31634286434522,
+              96.28908527339507
+            ],
+            "increment_ratio_pct_p95": [
+              100.0,
+              100.0
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  6.998075486096294,
+                  7.770707129464008
+                ],
+                "rms_mA": [
+                  83.25650387829583,
+                  96.28601076508335
+                ],
+                "peak_normalized_pct": [
+                  17.125415612166773,
+                  45.85321622533621
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  9.242271227580588,
+                  11.025703335373954
+                ],
+                "rms_mA": [
+                  83.29777797134025,
+                  96.18922795006006
+                ],
+                "peak_normalized_pct": [
+                  21.51165528826958,
+                  57.73436876068437
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  7.06320906335676,
+                  7.834790405122315
+                ],
+                "rms_mA": [
+                  83.31840563023466,
+                  96.2894268854297
+                ],
+                "peak_normalized_pct": [
+                  17.259303442633723,
+                  46.10915895956908
+                ],
+                "increment_ratio_pct": [
+                  100.0,
+                  100.0
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "TD_from_100k": {
+            "channel_pct_p95": [
+              5.184094926287205,
+              3.944260631740976
+            ],
+            "rms_mA_p95": [
+              47.851678736832966,
+              35.43735780686535
+            ],
+            "increment_ratio_pct_p95": [
+              57.44510275667901,
+              36.83746535238875
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  4.017242810018976,
+                  2.85676329700176
+                ],
+                "rms_mA": [
+                  47.79336722744786,
+                  35.39785208548703
+                ],
+                "peak_normalized_pct": [
+                  12.174186686470742,
+                  9.165234042652086
+                ],
+                "increment_ratio_pct": [
+                  57.404965379416005,
+                  36.76323466328872
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  5.3094168105599335,
+                  4.062419428670631
+                ],
+                "rms_mA": [
+                  47.85215795480359,
+                  35.440912617290074
+                ],
+                "peak_normalized_pct": [
+                  15.43770930477744,
+                  11.577631027092998
+                ],
+                "increment_ratio_pct": [
+                  57.447100175070446,
+                  36.84499124547548
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.056197967832648,
+                  2.8808314593740816
+                ],
+                "rms_mA": [
+                  47.8473657750974,
+                  35.40536451304287
+                ],
+                "peak_normalized_pct": [
+                  12.25327670431719,
+                  9.2168108282324
+                ],
+                "increment_ratio_pct": [
+                  57.42712599115615,
+                  36.769732314608184
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          },
+          "FD_from_100k": {
+            "channel_pct_p95": [
+              5.491568613308227,
+              4.276274051769636
+            ],
+            "rms_mA_p95": [
+              50.68900426393742,
+              38.420782567016005
+            ],
+            "increment_ratio_pct_p95": [
+              60.851263377780406,
+              39.93876174907398
+            ],
+            "events": [
+              {
+                "channel_pct": [
+                  4.254212683187691,
+                  3.098600376629491
+                ],
+                "rms_mA": [
+                  50.61261134730745,
+                  38.39442977970237
+                ],
+                "peak_normalized_pct": [
+                  22.33676396088709,
+                  9.23748391846702
+                ],
+                "increment_ratio_pct": [
+                  60.791180255770584,
+                  39.875397759884684
+                ],
+                "center_us": 64.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              },
+              {
+                "channel_pct": [
+                  5.624644347474406,
+                  4.40424263378892
+                ],
+                "rms_mA": [
+                  50.69320781514489,
+                  38.42300901473755
+                ],
+                "peak_normalized_pct": [
+                  28.28531904333313,
+                  11.668947060863111
+                ],
+                "increment_ratio_pct": [
+                  60.8578152379846,
+                  39.94523070159808
+                ],
+                "center_us": 69.98,
+                "event_types": [
+                  "secondary_rise",
+                  "primary_rise"
+                ]
+              },
+              {
+                "channel_pct": [
+                  4.2938870058126275,
+                  3.12455681359608
+                ],
+                "rms_mA": [
+                  50.65117230307018,
+                  38.40074453752206
+                ],
+                "peak_normalized_pct": [
+                  22.490932345757287,
+                  9.28949415303901
+                ],
+                "increment_ratio_pct": [
+                  60.792296635942634,
+                  39.8805411763571
+                ],
+                "center_us": 74.98,
+                "event_types": [
+                  "secondary_fall",
+                  "primary_fall"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "harmonic_H2_scores": {
+        "background": {
+          "high_native": {
+            "pct": 17.65826500370779,
+            "abs_L2_mA": 7.002085129652527,
+            "port_pct": [
+              7.02913716667556,
+              29.79279803980253,
+              4.205467425742117,
+              25.17067458754148
+            ],
+            "frequency_count": 10
+          },
+          "high_common": {
+            "pct": 17.65826500370779,
+            "abs_L2_mA": 7.002085129652527,
+            "port_pct": [
+              7.02913716667556,
+              29.79279803980253,
+              4.205467425742117,
+              25.17067458754148
+            ],
+            "frequency_count": 10
+          }
+        },
+        "diagonal3": {
+          "high_native": {
+            "pct": 10.906988409247237,
+            "abs_L2_mA": 4.324981040529544,
+            "port_pct": [
+              8.782368867480344,
+              13.281545974965887,
+              10.571264163632522,
+              11.9073357387005
+            ],
+            "frequency_count": 10
+          },
+          "high_common": {
+            "pct": 10.906988409247237,
+            "abs_L2_mA": 4.324981040529544,
+            "port_pct": [
+              8.782368867480344,
+              13.281545974965887,
+              10.571264163632522,
+              11.9073357387005
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six": {
+          "high_native": {
+            "pct": 1.562285445007439,
+            "abs_L2_mA": 0.6194977638212024,
+            "port_pct": [
+              1.7256949202679053,
+              1.5565654490438223,
+              1.2425707503504069,
+              1.7223036703012977
+            ],
+            "frequency_count": 10
+          },
+          "high_common": {
+            "pct": 1.562285445007439,
+            "abs_L2_mA": 0.6194977638212024,
+            "port_pct": [
+              1.7256949202679053,
+              1.5565654490438223,
+              1.2425707503504069,
+              1.7223036703012977
+            ],
+            "frequency_count": 10
+          }
+        },
+        "six_from_100k": {
+          "high_native": {
+            "pct": 1.562285445007439,
+            "abs_L2_mA": 0.6194977638212024,
+            "port_pct": [
+              1.7256949202679053,
+              1.5565654490438223,
+              1.2425707503504069,
+              1.7223036703012977
+            ],
+            "frequency_count": 10
+          },
+          "high_common": {
+            "pct": 1.562285445007439,
+            "abs_L2_mA": 0.6194977638212024,
+            "port_pct": [
+              1.7256949202679053,
+              1.5565654490438223,
+              1.2425707503504069,
+              1.7223036703012977
+            ],
+            "frequency_count": 10
+          }
+        }
+      }
+    }
+  }
+}
