@@ -4,7 +4,7 @@
 
 ## 最近研究更新 2026-12-03
 
-- [20 kHz DAB 闭环、20／50／100 kHz 对照与选频汇总](experiments/dab_pwm_frequency_comparison_20261203/REPORT.md)：记录 LAB82B–84 的闭环及回放证据、六系数冻结预测、测量门槛和实机选档。按单端 3 mA 示例门槛，20／50／100 kHz 分别有 37／18／10 条可选奇次线。这是 IW 数值结果，未证明实物可达相同精度。
+- [DAB 20／50／100 kHz 与 SPS／TPS 实验汇总](experiments/dab_pwm_frequency_comparison_20261203/REPORT.md)汇总三档 SPS 的三电容瞬态、六系数周期预测和 100 kHz 的 TPS 对照。平台设计方已确认 20–100 kHz 可调，各档带载工况和 TPS 硬件支持待验证。
 
 ## 最近研究更新 2026-11-28
 
