@@ -2,6 +2,11 @@
 
 高频变压器宽频建模、分段梯形网络、在线参数辨识与物理引导 AI 实验仓库。
 
+## 最近研究更新 2026-12-08
+
+- [测量门槛与目标导向选频](experiments/dab_pwm_frequency_comparison_20261203/REPORT.md)：补全 0.1–2 MHz 的低／高带单线与净共模谱线统计，以及 20 kHz 同预算的选频对照。固定背景的仿真显示，先筛可测性、再按预测目标选线有条件地优于按电流大小选线。
+- [LAB85B：20 kHz 低环流候选](experiments/dab_pwm_frequency_comparison_20261203/LAB85B_DAB_20KHZ_LOW_CIRCULATION_20261203/REPORT.md)：保存给定电压回放、同输入校核和闭环未完成记录；不把回放当成闭环或实测。
+
 ## 最近研究更新 2026-12-03
 
 - [DAB 20／50／100 kHz 与 SPS／TPS 实验汇总](experiments/dab_pwm_frequency_comparison_20261203/REPORT.md)汇总三档 SPS 的三电容瞬态、六系数周期预测和 100 kHz 的 TPS 对照。平台设计方已确认 20–100 kHz 可调，各档带载工况和 TPS 硬件支持待验证。
