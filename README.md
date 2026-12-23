@@ -1,5 +1,9 @@
 # HFT Research
 
+**DAB 实验电脑入口** · [V2.1 控制板部署与工况表](experiments/dab_pwm_ccs_v2/README.md) · [A/B 测量清单](experiments/dab_pwm_ccs_v2/MEASUREMENT.md) · [下载独立源码 ZIP](https://github.com/amonge700-rgb/hft-research/raw/refs/heads/main/experiments/DAB_PWM_V2_1_AB.zip)
+
+F28377D CPU1_RAM，仅隔离逻辑验证。默认关闭 GPIO14 同步，保留编译阻断；不是带功率固件。
+
 高频变压器宽频建模、分段梯形网络、在线参数辨识与物理引导 AI 实验仓库。
 
 ## 最近研究更新 2026-12-18

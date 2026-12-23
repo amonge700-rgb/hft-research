@@ -1,0 +1,13 @@
+/CCS/CPU1_RAM/
+/CCS/CPU1_FLASH/
+/CCS/.settings/
+/CCS/.launches/
+*.launch
+*.out
+*.map
+*.obj
+*.psdata
+*.pssettings
+*.csv
+*.mat
+__pycache__/
